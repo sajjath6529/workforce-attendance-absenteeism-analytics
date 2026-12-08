@@ -1,0 +1,7 @@
+department,total_employees,high_risk_count,watchlist_count,normal_count,avg_bradford_score,max_bradford_score,total_unplanned_days,total_absence_spells,at_risk_pct
+Customer Support,49,21,7,21,1127.6,6156,446,426,57.1
+Sales,44,10,10,24,730.0,4096,319,305,45.5
+Operations,35,5,3,27,412.1,3375,199,190,22.9
+Engineering,79,2,5,72,126.5,1100,297,295,8.9
+HR,19,0,0,19,52.8,216,55,55,0.0
+Finance,24,0,2,22,105.1,729,87,87,8.3

@@ -1,0 +1,9 @@
+metric,category,detected_count,corrected_or_removed,remaining_issues,resolution_action
+Total Raw Attendance Records,Volume,63509,0,0,Loaded from data/raw/attendance_logs_raw.csv
+Duplicate Attendance IDs,Uniqueness,629,629,0,Deduplicated keeping first occurrence by attendance_id
+Invalid / Non-Standard Status Strings,Standardization,1308,1308,0,"Trimmed & mapped casing/abbreviations (e.g., P, wfh, Work From Home) to 6 canonical statuses"
+Negative Overtime Entries,Validity,40,40,0,Reset invalid negative overtime values (<0) to 0.0 hours
+Missing Check-Out Timestamps (Worked Days),Completeness,713,713,0,"Imputed standard shift duration (9.0h full day, 4.5h Half-Day) from check_in"
+Expected Blank Punches (Absent / On Leave),Structural Nulls,3452,0,0,Retained as empty timestamps (valid for non-working statuses)
+Total Actionable Anomalies Resolved,Overall Quality,2690,2690,0,Record-level validity improved from 95.76% to 100.00%
+Final Cleaned Attendance Records,Volume,62880,62880,0,Exported to data/cleaned/fact_attendance.csv

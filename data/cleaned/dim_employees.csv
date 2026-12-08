@@ -1,0 +1,251 @@
+employee_id,full_name,department,role,shift,location,hire_date,employment_type,annual_salary_inr,performance_rating,manager_id,tenure_years,tenure_band
+EMP0001,Rohan Singh,Operations,Supply Coordinator,General,Bengaluru,2019-04-30,Contract,703000,4,EMP0001,6.7,5+ Years
+EMP0002,Pari Kulkarni,Sales,Sales Executive,General,Hyderabad,2018-11-24,Full-Time,525000,4,EMP0001,7.1,5+ Years
+EMP0003,Ishaan Kapoor,Operations,Operations Analyst,Morning,Hyderabad,2019-12-18,Full-Time,603000,3,EMP0001,6.0,5+ Years
+EMP0004,Riya Reddy,Engineering,DevOps Engineer,General,Hyderabad,2020-06-09,Full-Time,804000,3,EMP0001,5.6,5+ Years
+EMP0005,Karthik Rao,Engineering,Senior Engineer,General,Bengaluru,2023-04-28,Full-Time,739000,3,EMP0004,2.7,1-3 Years
+EMP0006,Pooja Joshi,Operations,Process Associate,General,Bengaluru,2022-12-07,Full-Time,692000,4,EMP0001,3.1,3-5 Years
+EMP0007,Ishaan Bhat,Operations,Logistics Lead,General,Bengaluru,2021-11-08,Full-Time,524000,3,EMP0001,4.1,3-5 Years
+EMP0008,Sneha Kapoor,Operations,Logistics Lead,General,Bengaluru,2021-04-04,Full-Time,597000,3,EMP0001,4.7,3-5 Years
+EMP0009,Vivaan Iyer,HR,Payroll Coordinator,Morning,Bengaluru,2024-05-22,Full-Time,603000,4,EMP0001,1.6,1-3 Years
+EMP0010,Aadhya Menon,Sales,Account Manager,Morning,Bengaluru,2023-09-14,Full-Time,768000,3,EMP0002,2.3,1-3 Years
+EMP0011,Myra Malhotra,Engineering,QA Engineer,Morning,Bengaluru,2021-12-08,Full-Time,646000,3,EMP0004,4.1,3-5 Years
+EMP0012,Diya Pandey,Finance,Accountant,Morning,Hyderabad,2020-05-01,Full-Time,813000,3,EMP0001,5.7,5+ Years
+EMP0013,Kiara Pandey,Engineering,Software Engineer,Morning,Bengaluru,2021-11-16,Full-Time,843000,5,EMP0004,4.1,3-5 Years
+EMP0014,Karthik Singh,Operations,Supply Coordinator,General,Mumbai,2020-10-15,Full-Time,712000,2,EMP0001,5.2,5+ Years
+EMP0015,Karthik Reddy,Sales,Business Development Rep,General,Bengaluru,2024-02-08,Contract,610000,3,EMP0002,1.9,1-3 Years
+EMP0016,Arjun Saxena,Engineering,QA Engineer,General,Bengaluru,2021-09-15,Full-Time,1474000,5,EMP0004,4.3,3-5 Years
+EMP0017,Neha Gupta,Sales,Regional Sales Lead,General,Bengaluru,2022-08-30,Full-Time,872000,5,EMP0002,3.3,3-5 Years
+EMP0018,Ananya Patel,Customer Support,Escalation Specialist,Morning,Mumbai,2020-07-04,Full-Time,703000,3,EMP0001,5.5,5+ Years
+EMP0019,Krishna Sharma,Engineering,Software Engineer,Morning,Hyderabad,2021-04-01,Full-Time,787000,5,EMP0004,4.8,3-5 Years
+EMP0020,Rahul Gupta,Customer Support,Team Lead,Morning,Bengaluru,2018-11-02,Full-Time,450000,5,EMP0018,7.2,5+ Years
+EMP0021,Krishna Pandey,HR,HR Generalist,Morning,Hyderabad,2021-06-23,Full-Time,879000,3,EMP0009,4.5,3-5 Years
+EMP0022,Aarav Mishra,Engineering,Tech Lead,Morning,Hyderabad,2023-03-27,Full-Time,881000,4,EMP0004,2.8,1-3 Years
+EMP0023,Manish Bhat,Sales,Account Manager,General,Bengaluru,2018-08-12,Full-Time,933000,3,EMP0002,7.4,5+ Years
+EMP0024,Shaurya Das,Engineering,Tech Lead,General,Bengaluru,2020-05-14,Full-Time,1115000,4,EMP0004,5.6,5+ Years
+EMP0025,Sneha Mishra,Engineering,Software Engineer,Morning,Mumbai,2022-03-30,Full-Time,1191000,3,EMP0004,3.8,3-5 Years
+EMP0026,Kavya Bose,Engineering,Software Engineer,Morning,Bengaluru,2020-09-30,Full-Time,1403000,4,EMP0004,5.3,5+ Years
+EMP0027,Aadhya Rao,Operations,Logistics Lead,Morning,Bengaluru,2019-10-18,Full-Time,562000,3,EMP0001,6.2,5+ Years
+EMP0028,Vikram Desai,Customer Support,Team Lead,General,Bengaluru,2020-12-10,Full-Time,663000,5,EMP0018,5.1,5+ Years
+EMP0029,Ishaan Iyer,Engineering,Tech Lead,General,Bengaluru,2020-01-15,Full-Time,884000,3,EMP0004,6.0,5+ Years
+EMP0030,Vikram Reddy,Sales,Regional Sales Lead,Morning,Bengaluru,2018-12-07,Full-Time,433000,2,EMP0002,7.1,5+ Years
+EMP0031,Pooja Verma,Engineering,QA Engineer,General,Bengaluru,2021-01-07,Full-Time,960000,5,EMP0004,5.0,3-5 Years
+EMP0032,Myra Nair,Engineering,Tech Lead,Morning,Mumbai,2023-04-06,Full-Time,813000,3,EMP0004,2.7,1-3 Years
+EMP0033,Aditya Desai,Engineering,Software Engineer,General,Bengaluru,2024-06-05,Full-Time,1032000,5,EMP0004,1.6,1-3 Years
+EMP0034,Rohan Kapoor,Operations,Logistics Lead,Morning,Mumbai,2019-10-31,Full-Time,945000,3,EMP0001,6.2,5+ Years
+EMP0035,Krishna Gupta,Customer Support,Support Specialist,General,Bengaluru,2023-11-16,Full-Time,404000,3,EMP0018,2.1,1-3 Years
+EMP0036,Sai Malhotra,Sales,Sales Executive,General,Hyderabad,2022-11-18,Full-Time,892000,4,EMP0002,3.1,3-5 Years
+EMP0037,Reyansh Menon,Customer Support,Escalation Specialist,General,Bengaluru,2021-05-22,Full-Time,468000,4,EMP0018,4.6,3-5 Years
+EMP0038,Rohan Patel,Customer Support,Escalation Specialist,Morning,Hyderabad,2020-03-02,Full-Time,469000,4,EMP0018,5.8,5+ Years
+EMP0039,Manish Menon,Operations,Process Associate,Morning,Mumbai,2018-10-10,Full-Time,736000,4,EMP0001,7.2,5+ Years
+EMP0040,Karthik Das,Sales,Business Development Rep,General,Mumbai,2019-12-05,Full-Time,574000,3,EMP0002,6.1,5+ Years
+EMP0041,Myra Kapoor,Engineering,DevOps Engineer,General,Mumbai,2022-02-10,Full-Time,992000,4,EMP0004,3.9,3-5 Years
+EMP0042,Riya Mehta,Sales,Account Manager,Morning,Hyderabad,2023-10-05,Full-Time,657000,4,EMP0002,2.2,1-3 Years
+EMP0043,Diya Bhat,Finance,Senior Accountant,Morning,Hyderabad,2021-09-22,Full-Time,832000,3,EMP0012,4.3,3-5 Years
+EMP0044,Vihaan Patel,Customer Support,Senior Support Rep,General,Bengaluru,2021-01-14,Full-Time,392000,3,EMP0018,5.0,3-5 Years
+EMP0045,Aarav Mehta,Sales,Business Development Rep,General,Bengaluru,2018-12-13,Contract,690000,3,EMP0002,7.0,5+ Years
+EMP0046,Karthik Saxena,Engineering,Software Engineer,General,Bengaluru,2020-07-19,Full-Time,1045000,3,EMP0004,5.5,5+ Years
+EMP0047,Neha Nair,Operations,Operations Analyst,General,Bengaluru,2018-12-31,Full-Time,829000,4,EMP0001,7.0,5+ Years
+EMP0048,Shaurya Desai,Engineering,Senior Engineer,General,Hyderabad,2024-05-24,Full-Time,1146000,4,EMP0004,1.6,1-3 Years
+EMP0049,Nikhil Das,Engineering,QA Engineer,General,Hyderabad,2020-01-17,Full-Time,684000,3,EMP0004,6.0,5+ Years
+EMP0050,Pari Saxena,Operations,Logistics Lead,Morning,Mumbai,2020-11-21,Full-Time,656000,4,EMP0001,5.1,5+ Years
+EMP0051,Priya Nair,Engineering,Senior Engineer,Morning,Hyderabad,2018-07-24,Full-Time,1009000,3,EMP0004,7.4,5+ Years
+EMP0052,Aadhya Bose,Sales,Business Development Rep,General,Hyderabad,2020-05-01,Full-Time,656000,3,EMP0002,5.7,5+ Years
+EMP0053,Manish Reddy,Engineering,Tech Lead,Morning,Bengaluru,2022-12-31,Full-Time,945000,3,EMP0004,3.0,1-3 Years
+EMP0054,Deepak Chatterjee,Engineering,DevOps Engineer,Morning,Bengaluru,2022-10-02,Full-Time,1149000,4,EMP0004,3.2,3-5 Years
+EMP0055,Riya Kapoor,Operations,Logistics Lead,Morning,Hyderabad,2020-08-18,Full-Time,474000,4,EMP0001,5.4,5+ Years
+EMP0056,Neha Agarwal,Customer Support,Escalation Specialist,Night,Mumbai,2019-02-25,Full-Time,540000,3,EMP0018,6.8,5+ Years
+EMP0057,Vivaan Patel,Customer Support,Support Specialist,Night,Bengaluru,2024-04-20,Full-Time,762000,3,EMP0018,1.7,1-3 Years
+EMP0058,Rahul Sharma,Operations,Supply Coordinator,Night,Bengaluru,2019-07-12,Full-Time,550000,3,EMP0001,6.5,5+ Years
+EMP0059,Aditya Saxena,Finance,Accountant,Morning,Mumbai,2019-11-16,Full-Time,626000,4,EMP0012,6.1,5+ Years
+EMP0060,Priya Das,Engineering,QA Engineer,Morning,Hyderabad,2023-09-21,Contract,775000,4,EMP0004,2.3,1-3 Years
+EMP0061,Pari Singh,Engineering,Tech Lead,Morning,Mumbai,2022-04-11,Full-Time,1232000,3,EMP0004,3.7,3-5 Years
+EMP0062,Deepak Verma,HR,HRBP,Morning,Mumbai,2023-04-15,Full-Time,350000,3,EMP0009,2.7,1-3 Years
+EMP0063,Meera Kapoor,HR,HRBP,General,Hyderabad,2020-08-26,Full-Time,498000,4,EMP0009,5.3,5+ Years
+EMP0064,Ananya Rao,HR,HRBP,General,Mumbai,2019-11-24,Contract,544000,5,EMP0009,6.1,5+ Years
+EMP0065,Meera Das,Customer Support,Escalation Specialist,General,Hyderabad,2024-02-04,Full-Time,542000,3,EMP0018,1.9,1-3 Years
+EMP0066,Kavya Mishra,Engineering,DevOps Engineer,Morning,Mumbai,2021-12-03,Full-Time,997000,4,EMP0004,4.1,3-5 Years
+EMP0067,Neha Chatterjee,Finance,Finance Controller,General,Hyderabad,2021-09-26,Full-Time,472000,4,EMP0012,4.3,3-5 Years
+EMP0068,Pari Agarwal,Engineering,Tech Lead,General,Mumbai,2021-12-22,Contract,730000,3,EMP0004,4.0,3-5 Years
+EMP0069,Rohan Kulkarni,Operations,Operations Analyst,Morning,Hyderabad,2023-12-22,Full-Time,826000,3,EMP0001,2.0,1-3 Years
+EMP0070,Aditya Menon,Sales,Business Development Rep,General,Hyderabad,2024-03-22,Contract,817000,2,EMP0002,1.8,1-3 Years
+EMP0071,Diya Patel,Engineering,Tech Lead,General,Hyderabad,2020-06-27,Full-Time,719000,4,EMP0004,5.5,5+ Years
+EMP0072,Vihaan Chatterjee,Engineering,Senior Engineer,Morning,Mumbai,2019-05-01,Full-Time,1035000,3,EMP0004,6.7,5+ Years
+EMP0073,Aadhya Desai,Customer Support,Escalation Specialist,Night,Bengaluru,2022-07-23,Full-Time,624000,3,EMP0018,3.4,3-5 Years
+EMP0074,Karthik Patel,Engineering,DevOps Engineer,General,Hyderabad,2022-08-06,Contract,981000,3,EMP0004,3.4,3-5 Years
+EMP0075,Sai Saxena,Customer Support,Team Lead,General,Bengaluru,2020-04-28,Contract,1013000,3,EMP0018,5.7,5+ Years
+EMP0076,Diya Nair,Engineering,QA Engineer,Morning,Mumbai,2024-08-24,Full-Time,892000,5,EMP0004,1.4,1-3 Years
+EMP0077,Manish Gupta,Customer Support,Senior Support Rep,Morning,Bengaluru,2019-01-31,Contract,586000,4,EMP0018,6.9,5+ Years
+EMP0078,Meera Iyer,Customer Support,Senior Support Rep,Morning,Hyderabad,2022-09-20,Full-Time,756000,4,EMP0018,3.3,3-5 Years
+EMP0079,Meera Rao,Sales,Regional Sales Lead,General,Hyderabad,2018-06-20,Contract,602000,3,EMP0002,7.5,5+ Years
+EMP0080,Aadhya Kapoor,Engineering,Senior Engineer,Morning,Bengaluru,2018-09-19,Full-Time,545000,3,EMP0004,7.3,5+ Years
+EMP0081,Sneha Verma,Engineering,Tech Lead,Morning,Bengaluru,2021-11-17,Full-Time,764000,3,EMP0004,4.1,3-5 Years
+EMP0082,Kiara Nair,Customer Support,Team Lead,General,Bengaluru,2022-11-06,Full-Time,806000,5,EMP0018,3.2,3-5 Years
+EMP0083,Ishaan Rao,Customer Support,Support Specialist,General,Hyderabad,2022-08-26,Full-Time,663000,3,EMP0018,3.3,3-5 Years
+EMP0084,Meera Malhotra,Sales,Account Manager,Morning,Hyderabad,2023-04-25,Full-Time,478000,4,EMP0002,2.7,1-3 Years
+EMP0085,Ananya Reddy,Engineering,Software Engineer,Morning,Bengaluru,2018-12-12,Full-Time,658000,4,EMP0004,7.1,5+ Years
+EMP0086,Krishna Chatterjee,Customer Support,Escalation Specialist,Morning,Hyderabad,2019-05-21,Full-Time,773000,4,EMP0018,6.6,5+ Years
+EMP0087,Krishna Mishra,Engineering,QA Engineer,General,Hyderabad,2021-11-19,Full-Time,784000,3,EMP0004,4.1,3-5 Years
+EMP0088,Shaurya Iyer,Customer Support,Escalation Specialist,Morning,Bengaluru,2022-02-20,Full-Time,359000,2,EMP0018,3.9,3-5 Years
+EMP0089,Shaurya Agarwal,Operations,Process Associate,Night,Mumbai,2022-10-02,Full-Time,717000,4,EMP0001,3.2,3-5 Years
+EMP0090,Vihaan Saxena,Customer Support,Senior Support Rep,Morning,Hyderabad,2024-09-24,Full-Time,682000,5,EMP0018,1.3,1-3 Years
+EMP0091,Sai Chatterjee,Customer Support,Support Specialist,Morning,Mumbai,2023-01-11,Full-Time,750000,4,EMP0018,3.0,1-3 Years
+EMP0092,Sai Iyer,Customer Support,Team Lead,Morning,Mumbai,2019-03-26,Full-Time,742000,4,EMP0018,6.8,5+ Years
+EMP0093,Nikhil Saxena,Customer Support,Support Specialist,General,Bengaluru,2022-02-08,Full-Time,726000,3,EMP0018,3.9,3-5 Years
+EMP0094,Karthik Joshi,HR,HR Generalist,Morning,Hyderabad,2020-06-10,Full-Time,939000,5,EMP0009,5.6,5+ Years
+EMP0095,Rahul Agarwal,Engineering,DevOps Engineer,Morning,Mumbai,2019-03-15,Full-Time,469000,4,EMP0004,6.8,5+ Years
+EMP0096,Priya Pandey,Engineering,DevOps Engineer,General,Bengaluru,2019-04-14,Full-Time,1281000,2,EMP0004,6.7,5+ Years
+EMP0097,Vikram Pandey,Sales,Business Development Rep,Morning,Mumbai,2022-04-06,Full-Time,553000,4,EMP0002,3.7,3-5 Years
+EMP0098,Aditya Nair,Sales,Account Manager,Morning,Bengaluru,2022-05-16,Full-Time,756000,3,EMP0002,3.6,3-5 Years
+EMP0099,Reyansh Patel,Engineering,QA Engineer,General,Bengaluru,2019-12-29,Full-Time,708000,4,EMP0004,6.0,5+ Years
+EMP0100,Arjun Verma,Engineering,Software Engineer,General,Mumbai,2021-09-17,Full-Time,597000,3,EMP0004,4.3,3-5 Years
+EMP0101,Shaurya Pandey,Operations,Process Associate,Night,Hyderabad,2019-01-21,Contract,483000,3,EMP0001,6.9,5+ Years
+EMP0102,Aadhya Patel,Customer Support,Team Lead,General,Mumbai,2019-05-30,Full-Time,687000,3,EMP0018,6.6,5+ Years
+EMP0103,Siddharth Mehta,Customer Support,Team Lead,General,Hyderabad,2022-05-30,Full-Time,966000,5,EMP0018,3.6,3-5 Years
+EMP0104,Siddharth Patel,HR,Talent Acquisition Specialist,General,Bengaluru,2023-01-31,Full-Time,780000,3,EMP0009,2.9,1-3 Years
+EMP0105,Sneha Desai,HR,HRBP,Morning,Bengaluru,2022-08-12,Full-Time,623000,5,EMP0009,3.4,3-5 Years
+EMP0106,Ananya Das,Operations,Supply Coordinator,Morning,Mumbai,2021-08-27,Full-Time,694000,3,EMP0001,4.3,3-5 Years
+EMP0107,Pooja Mishra,Customer Support,Support Specialist,General,Bengaluru,2023-09-22,Full-Time,849000,3,EMP0018,2.3,1-3 Years
+EMP0108,Vikram Chatterjee,Sales,Sales Executive,General,Mumbai,2021-10-25,Full-Time,350000,4,EMP0002,4.2,3-5 Years
+EMP0109,Pooja Reddy,Sales,Regional Sales Lead,Morning,Bengaluru,2018-12-08,Full-Time,593000,4,EMP0002,7.1,5+ Years
+EMP0110,Pooja Iyer,Operations,Operations Analyst,Morning,Mumbai,2018-12-01,Full-Time,434000,3,EMP0001,7.1,5+ Years
+EMP0111,Neha Reddy,Sales,Account Manager,General,Bengaluru,2023-10-18,Contract,500000,4,EMP0002,2.2,1-3 Years
+EMP0112,Karthik Chatterjee,Customer Support,Support Specialist,Night,Bengaluru,2021-10-07,Full-Time,812000,4,EMP0018,4.2,3-5 Years
+EMP0113,Siddharth Agarwal,Sales,Account Manager,General,Mumbai,2018-06-26,Full-Time,946000,3,EMP0002,7.5,5+ Years
+EMP0114,Rahul Bose,Sales,Sales Executive,General,Hyderabad,2020-03-16,Full-Time,669000,3,EMP0002,5.8,5+ Years
+EMP0115,Ishaan Reddy,Sales,Regional Sales Lead,General,Mumbai,2024-03-06,Full-Time,748000,3,EMP0002,1.8,1-3 Years
+EMP0116,Deepak Desai,Operations,Process Associate,General,Bengaluru,2023-03-14,Full-Time,619000,3,EMP0001,2.8,1-3 Years
+EMP0117,Siddharth Nair,HR,Payroll Coordinator,General,Hyderabad,2021-04-30,Full-Time,686000,4,EMP0009,4.7,3-5 Years
+EMP0118,Pari Joshi,Finance,Accountant,Morning,Bengaluru,2020-06-03,Full-Time,858000,3,EMP0012,5.6,5+ Years
+EMP0119,Ananya Mehta,HR,Payroll Coordinator,Morning,Mumbai,2021-04-25,Full-Time,525000,5,EMP0009,4.7,3-5 Years
+EMP0120,Vikram Saxena,HR,HR Generalist,General,Hyderabad,2020-01-18,Full-Time,432000,3,EMP0009,6.0,5+ Years
+EMP0121,Shaurya Gupta,Sales,Account Manager,General,Bengaluru,2021-01-19,Full-Time,884000,3,EMP0002,4.9,3-5 Years
+EMP0122,Kiara Menon,Sales,Sales Executive,Morning,Hyderabad,2019-06-14,Full-Time,639000,5,EMP0002,6.5,5+ Years
+EMP0123,Aarav Singh,Engineering,QA Engineer,General,Hyderabad,2020-11-02,Full-Time,923000,4,EMP0004,5.2,5+ Years
+EMP0124,Krishna Kapoor,HR,Talent Acquisition Specialist,General,Bengaluru,2024-01-19,Full-Time,573000,4,EMP0009,1.9,1-3 Years
+EMP0125,Aarav Saxena,Customer Support,Support Specialist,General,Bengaluru,2018-06-09,Full-Time,855000,3,EMP0018,7.6,5+ Years
+EMP0126,Reyansh Verma,Sales,Account Manager,Morning,Hyderabad,2020-07-04,Full-Time,537000,3,EMP0002,5.5,5+ Years
+EMP0127,Nikhil Menon,Operations,Operations Analyst,Night,Bengaluru,2021-08-26,Full-Time,884000,3,EMP0001,4.3,3-5 Years
+EMP0128,Pari Verma,Engineering,Senior Engineer,Morning,Hyderabad,2024-10-02,Full-Time,901000,4,EMP0004,1.2,1-3 Years
+EMP0129,Ishaan Menon,Engineering,QA Engineer,General,Bengaluru,2021-05-08,Full-Time,1182000,3,EMP0004,4.6,3-5 Years
+EMP0130,Riya Bhat,Customer Support,Escalation Specialist,General,Bengaluru,2021-10-26,Full-Time,683000,3,EMP0018,4.2,3-5 Years
+EMP0131,Sai Nair,Engineering,Software Engineer,Morning,Hyderabad,2019-07-21,Full-Time,849000,3,EMP0004,6.4,5+ Years
+EMP0132,Deepak Saxena,HR,Payroll Coordinator,Morning,Bengaluru,2019-03-28,Full-Time,634000,4,EMP0009,6.8,5+ Years
+EMP0133,Saanvi Menon,Customer Support,Senior Support Rep,Morning,Bengaluru,2020-04-06,Full-Time,350000,3,EMP0018,5.7,5+ Years
+EMP0134,Vihaan Menon,Operations,Supply Coordinator,Morning,Bengaluru,2021-03-17,Full-Time,442000,4,EMP0001,4.8,3-5 Years
+EMP0135,Diya Sharma,Engineering,Software Engineer,General,Mumbai,2023-06-01,Full-Time,925000,3,EMP0004,2.6,1-3 Years
+EMP0136,Myra Verma,Finance,Accountant,Morning,Bengaluru,2023-05-25,Full-Time,947000,3,EMP0012,2.6,1-3 Years
+EMP0137,Pari Nair,Sales,Sales Executive,General,Bengaluru,2023-11-27,Full-Time,522000,3,EMP0002,2.1,1-3 Years
+EMP0138,Aadhya Nair,Customer Support,Team Lead,Night,Bengaluru,2019-02-20,Full-Time,354000,4,EMP0018,6.9,5+ Years
+EMP0139,Deepak Bhat,HR,HR Generalist,Morning,Hyderabad,2019-07-29,Full-Time,774000,3,EMP0009,6.4,5+ Years
+EMP0140,Vikram Menon,Customer Support,Team Lead,Night,Mumbai,2023-09-06,Full-Time,350000,3,EMP0018,2.3,1-3 Years
+EMP0141,Myra Reddy,Customer Support,Escalation Specialist,Morning,Bengaluru,2022-09-23,Full-Time,500000,3,EMP0018,3.3,3-5 Years
+EMP0142,Neha Kapoor,Sales,Account Manager,General,Bengaluru,2018-11-24,Full-Time,854000,4,EMP0002,7.1,5+ Years
+EMP0143,Diya Bose,Customer Support,Senior Support Rep,Morning,Bengaluru,2022-09-24,Full-Time,593000,4,EMP0018,3.3,3-5 Years
+EMP0144,Priya Bose,Engineering,DevOps Engineer,Morning,Hyderabad,2019-12-24,Contract,1067000,4,EMP0004,6.0,5+ Years
+EMP0145,Meera Joshi,Finance,Financial Analyst,Morning,Bengaluru,2018-11-30,Full-Time,972000,4,EMP0012,7.1,5+ Years
+EMP0146,Arjun Desai,Operations,Operations Analyst,Morning,Bengaluru,2021-08-14,Full-Time,441000,5,EMP0001,4.4,3-5 Years
+EMP0147,Vivaan Gupta,Customer Support,Escalation Specialist,Night,Mumbai,2023-09-29,Full-Time,832000,5,EMP0018,2.3,1-3 Years
+EMP0148,Deepak Pandey,Engineering,QA Engineer,Morning,Hyderabad,2022-05-22,Full-Time,905000,5,EMP0004,3.6,3-5 Years
+EMP0149,Vikram Kulkarni,Sales,Sales Executive,Morning,Hyderabad,2022-02-12,Full-Time,753000,3,EMP0002,3.9,3-5 Years
+EMP0150,Deepak Das,Engineering,QA Engineer,General,Bengaluru,2021-10-28,Full-Time,946000,4,EMP0004,4.2,3-5 Years
+EMP0151,Vikram Iyer,Sales,Account Manager,Morning,Bengaluru,2023-11-16,Full-Time,838000,3,EMP0002,2.1,1-3 Years
+EMP0152,Krishna Verma,Finance,Senior Accountant,General,Mumbai,2020-08-20,Full-Time,757000,2,EMP0012,5.4,5+ Years
+EMP0153,Myra Saxena,Finance,Senior Accountant,General,Bengaluru,2024-07-02,Contract,634000,5,EMP0012,1.5,1-3 Years
+EMP0154,Shaurya Verma,Engineering,Software Engineer,Morning,Mumbai,2019-06-24,Contract,876000,3,EMP0004,6.5,5+ Years
+EMP0155,Shaurya Mehta,Engineering,DevOps Engineer,Morning,Hyderabad,2023-07-24,Full-Time,1174000,4,EMP0004,2.4,1-3 Years
+EMP0156,Kavya Desai,Finance,Accountant,Morning,Hyderabad,2018-10-16,Full-Time,712000,5,EMP0012,7.2,5+ Years
+EMP0157,Priya Rao,Operations,Supply Coordinator,Morning,Bengaluru,2021-11-14,Full-Time,905000,2,EMP0001,4.1,3-5 Years
+EMP0158,Reyansh Mishra,Sales,Regional Sales Lead,Morning,Bengaluru,2020-11-19,Full-Time,1015000,3,EMP0002,5.1,5+ Years
+EMP0159,Meera Saxena,Finance,Financial Analyst,Morning,Bengaluru,2023-04-07,Full-Time,575000,4,EMP0012,2.7,1-3 Years
+EMP0160,Karthik Kapoor,Customer Support,Team Lead,Night,Mumbai,2023-06-25,Full-Time,907000,3,EMP0018,2.5,1-3 Years
+EMP0161,Aadhya Singh,Engineering,DevOps Engineer,Morning,Hyderabad,2018-10-11,Full-Time,1020000,3,EMP0004,7.2,5+ Years
+EMP0162,Sai Singh,Customer Support,Team Lead,Night,Bengaluru,2023-04-24,Contract,513000,3,EMP0018,2.7,1-3 Years
+EMP0163,Vivaan Das,Customer Support,Team Lead,Night,Mumbai,2021-12-30,Full-Time,560000,2,EMP0018,4.0,3-5 Years
+EMP0164,Siddharth Kapoor,Engineering,DevOps Engineer,General,Bengaluru,2024-06-08,Full-Time,843000,2,EMP0004,1.6,1-3 Years
+EMP0165,Siddharth Bhat,Customer Support,Team Lead,General,Hyderabad,2022-01-18,Full-Time,1001000,4,EMP0018,4.0,3-5 Years
+EMP0166,Nikhil Kulkarni,Finance,Senior Accountant,General,Mumbai,2022-01-26,Full-Time,435000,3,EMP0012,3.9,3-5 Years
+EMP0167,Saanvi Nair,Engineering,Senior Engineer,General,Hyderabad,2020-10-17,Full-Time,1327000,5,EMP0004,5.2,5+ Years
+EMP0168,Saanvi Gupta,Engineering,Senior Engineer,General,Hyderabad,2021-05-30,Full-Time,804000,3,EMP0004,4.6,3-5 Years
+EMP0169,Krishna Mehta,Engineering,Senior Engineer,General,Mumbai,2023-12-14,Full-Time,751000,4,EMP0004,2.0,1-3 Years
+EMP0170,Reyansh Singh,Operations,Supply Coordinator,Morning,Bengaluru,2019-07-27,Full-Time,642000,3,EMP0001,6.4,5+ Years
+EMP0171,Sai Mehta,Operations,Operations Analyst,Morning,Bengaluru,2023-01-12,Full-Time,350000,3,EMP0001,3.0,1-3 Years
+EMP0172,Diya Rao,Finance,Senior Accountant,General,Hyderabad,2020-09-09,Full-Time,638000,5,EMP0012,5.3,5+ Years
+EMP0173,Priya Verma,Sales,Business Development Rep,General,Mumbai,2024-08-28,Full-Time,736000,4,EMP0002,1.3,1-3 Years
+EMP0174,Nikhil Iyer,Engineering,Software Engineer,General,Hyderabad,2019-09-29,Full-Time,903000,3,EMP0004,6.3,5+ Years
+EMP0175,Pooja Chatterjee,Engineering,DevOps Engineer,Morning,Mumbai,2018-10-27,Full-Time,1021000,3,EMP0004,7.2,5+ Years
+EMP0176,Priya Joshi,Finance,Financial Analyst,Morning,Bengaluru,2019-06-26,Full-Time,826000,3,EMP0012,6.5,5+ Years
+EMP0177,Shaurya Malhotra,Engineering,Tech Lead,Morning,Bengaluru,2019-08-10,Contract,979000,3,EMP0004,6.4,5+ Years
+EMP0178,Priya Bhat,Engineering,DevOps Engineer,Morning,Hyderabad,2019-11-17,Full-Time,955000,4,EMP0004,6.1,5+ Years
+EMP0179,Reyansh Nair,Engineering,Tech Lead,General,Bengaluru,2021-06-23,Full-Time,658000,3,EMP0004,4.5,3-5 Years
+EMP0180,Sneha Joshi,Engineering,QA Engineer,General,Mumbai,2021-09-22,Full-Time,1018000,3,EMP0004,4.3,3-5 Years
+EMP0181,Aditya Iyer,Finance,Finance Controller,General,Bengaluru,2020-02-22,Full-Time,424000,3,EMP0012,5.9,5+ Years
+EMP0182,Reyansh Pandey,Sales,Business Development Rep,Morning,Bengaluru,2019-09-06,Full-Time,694000,5,EMP0002,6.3,5+ Years
+EMP0183,Saanvi Desai,Engineering,DevOps Engineer,Morning,Bengaluru,2022-03-26,Full-Time,1087000,3,EMP0004,3.8,3-5 Years
+EMP0184,Krishna Desai,HR,HR Generalist,Morning,Hyderabad,2023-04-27,Full-Time,530000,4,EMP0009,2.7,1-3 Years
+EMP0185,Sai Mishra,Operations,Operations Analyst,Morning,Hyderabad,2020-02-25,Full-Time,415000,4,EMP0001,5.8,5+ Years
+EMP0186,Manish Iyer,Engineering,Senior Engineer,Morning,Mumbai,2021-07-30,Full-Time,825000,5,EMP0004,4.4,3-5 Years
+EMP0187,Ishaan Das,Operations,Process Associate,General,Hyderabad,2023-07-26,Full-Time,703000,5,EMP0001,2.4,1-3 Years
+EMP0188,Krishna Patel,Customer Support,Escalation Specialist,Night,Bengaluru,2022-02-24,Full-Time,664000,5,EMP0018,3.8,3-5 Years
+EMP0189,Krishna Bhat,Sales,Sales Executive,General,Mumbai,2022-08-17,Full-Time,629000,3,EMP0002,3.4,3-5 Years
+EMP0190,Kavya Rao,Customer Support,Senior Support Rep,Morning,Hyderabad,2024-05-29,Full-Time,655000,5,EMP0018,1.6,1-3 Years
+EMP0191,Riya Gupta,Operations,Logistics Lead,General,Hyderabad,2019-04-12,Full-Time,754000,4,EMP0001,6.7,5+ Years
+EMP0192,Aadhya Sharma,Engineering,Senior Engineer,General,Mumbai,2018-09-11,Full-Time,993000,3,EMP0004,7.3,5+ Years
+EMP0193,Shaurya Nair,Customer Support,Support Specialist,Night,Bengaluru,2019-02-21,Full-Time,660000,5,EMP0018,6.9,5+ Years
+EMP0194,Pooja Mehta,Finance,Finance Controller,Morning,Bengaluru,2023-09-09,Full-Time,561000,5,EMP0012,2.3,1-3 Years
+EMP0195,Pari Menon,Engineering,DevOps Engineer,General,Mumbai,2021-02-01,Full-Time,944000,4,EMP0004,4.9,3-5 Years
+EMP0196,Sai Rao,Sales,Sales Executive,General,Bengaluru,2023-09-07,Full-Time,946000,4,EMP0002,2.3,1-3 Years
+EMP0197,Rohan Desai,Customer Support,Team Lead,Night,Bengaluru,2024-04-07,Full-Time,541000,5,EMP0018,1.7,1-3 Years
+EMP0198,Ananya Bose,Customer Support,Senior Support Rep,General,Mumbai,2020-10-28,Full-Time,468000,4,EMP0018,5.2,5+ Years
+EMP0199,Priya Singh,Engineering,Software Engineer,Morning,Bengaluru,2022-03-04,Full-Time,1456000,3,EMP0004,3.8,3-5 Years
+EMP0200,Vivaan Bhat,Customer Support,Team Lead,General,Mumbai,2021-10-08,Contract,438000,4,EMP0018,4.2,3-5 Years
+EMP0201,Vihaan Verma,Operations,Supply Coordinator,Morning,Hyderabad,2021-06-30,Full-Time,898000,5,EMP0001,4.5,3-5 Years
+EMP0202,Aadhya Iyer,Engineering,Software Engineer,Morning,Bengaluru,2024-02-27,Full-Time,617000,2,EMP0004,1.8,1-3 Years
+EMP0203,Vihaan Mishra,Engineering,Tech Lead,General,Bengaluru,2023-09-13,Full-Time,876000,4,EMP0004,2.3,1-3 Years
+EMP0204,Sai Bhat,HR,Talent Acquisition Specialist,General,Bengaluru,2019-05-21,Full-Time,679000,3,EMP0009,6.6,5+ Years
+EMP0205,Vihaan Das,Finance,Accountant,General,Hyderabad,2020-09-18,Full-Time,796000,4,EMP0012,5.3,5+ Years
+EMP0206,Krishna Saxena,Sales,Account Manager,General,Hyderabad,2018-07-12,Full-Time,479000,4,EMP0002,7.5,5+ Years
+EMP0207,Aadhya Joshi,Customer Support,Escalation Specialist,Morning,Bengaluru,2020-01-08,Full-Time,838000,5,EMP0018,6.0,5+ Years
+EMP0208,Vihaan Bhat,Engineering,Tech Lead,Morning,Bengaluru,2021-04-03,Full-Time,992000,3,EMP0004,4.7,3-5 Years
+EMP0209,Vikram Bose,Engineering,Tech Lead,General,Bengaluru,2024-08-14,Full-Time,1068000,3,EMP0004,1.4,1-3 Years
+EMP0210,Rohan Pandey,Operations,Operations Analyst,Morning,Hyderabad,2024-09-08,Full-Time,722000,3,EMP0001,1.3,1-3 Years
+EMP0211,Reyansh Chatterjee,Operations,Process Associate,Morning,Bengaluru,2018-09-24,Full-Time,937000,3,EMP0001,7.3,5+ Years
+EMP0212,Myra Agarwal,Sales,Account Manager,General,Mumbai,2024-08-22,Full-Time,716000,4,EMP0002,1.4,1-3 Years
+EMP0213,Kavya Chatterjee,Engineering,DevOps Engineer,Morning,Bengaluru,2023-03-16,Full-Time,1032000,3,EMP0004,2.8,1-3 Years
+EMP0214,Riya Sharma,Finance,Accountant,General,Bengaluru,2018-11-28,Full-Time,595000,5,EMP0012,7.1,5+ Years
+EMP0215,Neha Verma,Customer Support,Support Specialist,General,Mumbai,2019-05-20,Full-Time,865000,3,EMP0018,6.6,5+ Years
+EMP0216,Nikhil Agarwal,Engineering,Software Engineer,Morning,Mumbai,2019-05-22,Full-Time,845000,4,EMP0004,6.6,5+ Years
+EMP0217,Saanvi Iyer,Engineering,DevOps Engineer,General,Mumbai,2021-10-28,Full-Time,1239000,3,EMP0004,4.2,3-5 Years
+EMP0218,Sneha Chatterjee,Engineering,QA Engineer,Morning,Mumbai,2018-11-24,Contract,882000,3,EMP0004,7.1,5+ Years
+EMP0219,Arjun Gupta,Sales,Business Development Rep,General,Mumbai,2022-08-22,Full-Time,843000,5,EMP0002,3.4,3-5 Years
+EMP0220,Nikhil Rao,Engineering,Senior Engineer,Morning,Mumbai,2023-11-11,Full-Time,993000,3,EMP0004,2.1,1-3 Years
+EMP0221,Riya Das,Sales,Account Manager,Morning,Mumbai,2022-12-28,Full-Time,819000,3,EMP0002,3.0,1-3 Years
+EMP0222,Ananya Singh,Engineering,Senior Engineer,General,Bengaluru,2022-04-07,Full-Time,809000,2,EMP0004,3.7,3-5 Years
+EMP0223,Meera Singh,Sales,Business Development Rep,General,Hyderabad,2024-02-15,Full-Time,854000,4,EMP0002,1.9,1-3 Years
+EMP0224,Pari Kapoor,Operations,Supply Coordinator,Night,Bengaluru,2018-11-18,Full-Time,758000,3,EMP0001,7.1,5+ Years
+EMP0225,Reyansh Sharma,Finance,Financial Analyst,General,Bengaluru,2021-11-23,Full-Time,1000000,3,EMP0012,4.1,3-5 Years
+EMP0226,Neha Das,Finance,Financial Analyst,Morning,Hyderabad,2024-03-08,Full-Time,538000,3,EMP0012,1.8,1-3 Years
+EMP0227,Krishna Nair,HR,HRBP,Morning,Bengaluru,2022-11-07,Full-Time,597000,3,EMP0009,3.1,3-5 Years
+EMP0228,Saanvi Kulkarni,Engineering,Senior Engineer,Morning,Bengaluru,2020-03-23,Full-Time,1069000,3,EMP0004,5.8,5+ Years
+EMP0229,Siddharth Sharma,Sales,Business Development Rep,Morning,Bengaluru,2021-08-18,Full-Time,690000,4,EMP0002,4.4,3-5 Years
+EMP0230,Arjun Agarwal,Customer Support,Senior Support Rep,Night,Bengaluru,2020-03-30,Full-Time,748000,4,EMP0018,5.8,5+ Years
+EMP0231,Aditya Mishra,Customer Support,Escalation Specialist,Morning,Bengaluru,2023-01-31,Full-Time,633000,2,EMP0018,2.9,1-3 Years
+EMP0232,Vikram Joshi,Engineering,QA Engineer,Morning,Bengaluru,2022-04-28,Full-Time,1020000,3,EMP0004,3.7,3-5 Years
+EMP0233,Diya Mishra,Finance,Financial Analyst,Morning,Bengaluru,2021-07-27,Full-Time,715000,4,EMP0012,4.4,3-5 Years
+EMP0234,Priya Mehta,Sales,Sales Executive,Morning,Hyderabad,2018-11-18,Full-Time,371000,4,EMP0002,7.1,5+ Years
+EMP0235,Siddharth Menon,Operations,Process Associate,Night,Bengaluru,2020-12-12,Full-Time,750000,2,EMP0001,5.1,5+ Years
+EMP0236,Manish Joshi,Engineering,Tech Lead,General,Bengaluru,2022-01-26,Full-Time,1089000,3,EMP0004,3.9,3-5 Years
+EMP0237,Kiara Gupta,Sales,Account Manager,Morning,Bengaluru,2021-07-30,Full-Time,756000,4,EMP0002,4.4,3-5 Years
+EMP0238,Aarav Bhat,Finance,Accountant,General,Bengaluru,2018-08-21,Full-Time,832000,4,EMP0012,7.4,5+ Years
+EMP0239,Deepak Patel,Engineering,Senior Engineer,General,Bengaluru,2021-03-11,Full-Time,1119000,2,EMP0004,4.8,3-5 Years
+EMP0240,Aditya Kapoor,Engineering,Senior Engineer,General,Hyderabad,2024-01-03,Full-Time,1010000,4,EMP0004,2.0,1-3 Years
+EMP0241,Nikhil Patel,Sales,Business Development Rep,General,Hyderabad,2018-06-08,Full-Time,789000,3,EMP0002,7.6,5+ Years
+EMP0242,Rohan Mishra,Finance,Accountant,Morning,Bengaluru,2022-10-08,Full-Time,461000,5,EMP0012,3.2,3-5 Years
+EMP0243,Kavya Verma,Operations,Logistics Lead,General,Bengaluru,2024-07-06,Full-Time,350000,5,EMP0001,1.5,1-3 Years
+EMP0244,Meera Mehta,HR,Payroll Coordinator,Morning,Bengaluru,2022-06-06,Full-Time,500000,3,EMP0009,3.6,3-5 Years
+EMP0245,Nikhil Gupta,Engineering,Senior Engineer,Morning,Bengaluru,2020-10-16,Full-Time,918000,3,EMP0004,5.2,5+ Years
+EMP0246,Vihaan Pandey,Finance,Finance Controller,Morning,Bengaluru,2019-09-27,Full-Time,856000,3,EMP0012,6.3,5+ Years
+EMP0247,Aarav Reddy,Customer Support,Escalation Specialist,General,Mumbai,2020-01-02,Full-Time,697000,4,EMP0018,6.0,5+ Years
+EMP0248,Pari Desai,HR,HR Generalist,Morning,Bengaluru,2024-07-11,Full-Time,730000,3,EMP0009,1.5,1-3 Years
+EMP0249,Nikhil Malhotra,Sales,Account Manager,Morning,Hyderabad,2023-06-19,Full-Time,518000,3,EMP0002,2.5,1-3 Years
+EMP0250,Reyansh Mehta,Operations,Logistics Lead,Morning,Mumbai,2022-11-13,Full-Time,670000,4,EMP0001,3.1,3-5 Years

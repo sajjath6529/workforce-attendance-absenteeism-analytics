@@ -1,0 +1,5 @@
+prev_month_ot_bucket,employee_months,avg_prev_month_ot,avg_next_month_unplanned_pct,avg_next_month_absent_days
+0 hrs (No OT),188,0.0,1.96,0.415
+1-10 hrs (Moderate),2247,4.76,2.25,0.467
+11-18 hrs (Elevated),287,12.62,2.27,0.481
+>18 hrs (Heavy OT),28,21.4,3.09,0.643

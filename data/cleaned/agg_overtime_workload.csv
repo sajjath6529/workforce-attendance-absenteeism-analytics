@@ -1,0 +1,251 @@
+employee_id,full_name,department,role,shift,location,worked_days,total_net_hours,total_overtime_hours,absent_days,bradford_score,risk_tier,ot_z_score,ot_share_of_hours_pct,is_high_overtime,workload_flag
+EMP0069,Rohan Kulkarni,Operations,Operations Analyst,Morning,Hyderabad,251,2069.4,144.4,2,8,Normal,3.12,6.98,True,High Overtime Outlier
+EMP0250,Reyansh Mehta,Operations,Logistics Lead,Morning,Mumbai,251,2050.4,139.6,6,216,Normal,2.93,6.81,True,High Overtime Outlier
+EMP0170,Reyansh Singh,Operations,Supply Coordinator,Morning,Bengaluru,255,2073.8,125.8,0,0,Normal,2.38,6.07,True,High Overtime Outlier
+EMP0210,Rohan Pandey,Operations,Operations Analyst,Morning,Hyderabad,243,1997.7,119.6,2,8,Normal,2.13,5.99,True,High Overtime Outlier
+EMP0093,Nikhil Saxena,Customer Support,Support Specialist,General,Bengaluru,245,1959.6,117.9,12,1728,High Risk,2.07,6.02,True,High Overtime Outlier
+EMP0014,Karthik Singh,Operations,Supply Coordinator,General,Mumbai,232,1853.0,117.0,6,216,Normal,2.03,6.31,True,High Overtime Outlier
+EMP0047,Neha Nair,Operations,Operations Analyst,General,Bengaluru,250,2032.0,115.4,1,1,Normal,1.97,5.68,True,High Overtime Outlier
+EMP0034,Rohan Kapoor,Operations,Logistics Lead,Morning,Mumbai,243,1964.2,110.9,4,64,Normal,1.79,5.65,True,High Overtime Outlier
+EMP0055,Riya Kapoor,Operations,Logistics Lead,Morning,Hyderabad,216,1732.2,110.8,12,1452,High Risk,1.78,6.4,True,High Overtime Outlier
+EMP0007,Ishaan Bhat,Operations,Logistics Lead,General,Bengaluru,252,2028.5,110.4,2,8,Normal,1.77,5.44,True,High Overtime Outlier
+EMP0171,Sai Mehta,Operations,Operations Analyst,Morning,Bengaluru,248,2006.2,108.9,4,64,Normal,1.71,5.43,True,High Overtime Outlier
+EMP0027,Aadhya Rao,Operations,Logistics Lead,Morning,Bengaluru,244,1987.8,108.5,5,125,Normal,1.69,5.46,True,High Overtime Outlier
+EMP0157,Priya Rao,Operations,Supply Coordinator,Morning,Bengaluru,233,1901.9,107.4,4,64,Normal,1.65,5.65,True,High Overtime Outlier
+EMP0185,Sai Mishra,Operations,Operations Analyst,Morning,Hyderabad,251,2051.6,107.0,1,1,Normal,1.63,5.22,True,High Overtime Outlier
+EMP0147,Vivaan Gupta,Customer Support,Escalation Specialist,Night,Mumbai,232,1836.4,105.7,11,1100,High Risk,1.58,5.76,True,High Overtime Outlier
+EMP0088,Shaurya Iyer,Customer Support,Escalation Specialist,Morning,Bengaluru,237,1901.7,104.7,10,1000,High Risk,1.54,5.51,True,High Overtime Outlier
+EMP0235,Siddharth Menon,Operations,Process Associate,Night,Bengaluru,231,1890.2,104.6,13,1573,High Risk,1.54,5.53,True,High Overtime Outlier
+EMP0039,Manish Menon,Operations,Process Associate,Morning,Mumbai,239,1927.9,104.4,6,216,Normal,1.53,5.42,True,High Overtime Outlier
+EMP0077,Manish Gupta,Customer Support,Senior Support Rep,Morning,Bengaluru,232,1828.3,103.0,10,1000,High Risk,1.47,5.63,True,High Overtime Outlier
+EMP0001,Rohan Singh,Operations,Supply Coordinator,General,Bengaluru,238,1933.8,102.8,5,125,Normal,1.47,5.32,True,High Overtime Outlier
+EMP0127,Nikhil Menon,Operations,Operations Analyst,Night,Bengaluru,230,1876.3,101.5,10,810,Watchlist,1.41,5.41,True,High Overtime Outlier
+EMP0193,Shaurya Nair,Customer Support,Support Specialist,Night,Bengaluru,229,1854.0,100.2,13,1300,High Risk,1.36,5.4,True,High Overtime Outlier
+EMP0003,Ishaan Kapoor,Operations,Operations Analyst,Morning,Hyderabad,240,1971.4,99.8,5,80,Normal,1.35,5.06,True,High Overtime Outlier
+EMP0110,Pooja Iyer,Operations,Operations Analyst,Morning,Mumbai,242,1973.3,99.6,5,125,Normal,1.34,5.05,True,High Overtime Outlier
+EMP0200,Vivaan Bhat,Customer Support,Team Lead,General,Mumbai,247,1986.1,99.1,5,125,Normal,1.32,4.99,True,High Overtime Outlier
+EMP0065,Meera Das,Customer Support,Escalation Specialist,General,Hyderabad,227,1817.1,98.3,18,5202,High Risk,1.29,5.41,False,Above Average
+EMP0243,Kavya Verma,Operations,Logistics Lead,General,Bengaluru,242,1987.4,98.1,6,216,Normal,1.28,4.94,False,Above Average
+EMP0082,Kiara Nair,Customer Support,Team Lead,General,Bengaluru,231,1860.1,98.0,10,1000,High Risk,1.28,5.27,False,Above Average
+EMP0006,Pooja Joshi,Operations,Process Associate,General,Bengaluru,241,1952.3,96.6,3,27,Normal,1.22,4.95,False,Above Average
+EMP0224,Pari Kapoor,Operations,Supply Coordinator,Night,Bengaluru,246,2007.9,96.5,1,1,Normal,1.22,4.81,False,Above Average
+EMP0138,Aadhya Nair,Customer Support,Team Lead,Night,Bengaluru,242,1933.2,95.4,7,343,Normal,1.17,4.93,False,Above Average
+EMP0187,Ishaan Das,Operations,Process Associate,General,Hyderabad,238,1949.3,94.7,3,27,Normal,1.14,4.86,False,Above Average
+EMP0134,Vihaan Menon,Operations,Supply Coordinator,Morning,Bengaluru,238,1940.5,94.5,6,150,Normal,1.14,4.87,False,Above Average
+EMP0143,Diya Bose,Customer Support,Senior Support Rep,Morning,Bengaluru,234,1857.4,94.2,11,1100,High Risk,1.12,5.07,False,Above Average
+EMP0073,Aadhya Desai,Customer Support,Escalation Specialist,Night,Bengaluru,228,1838.9,93.8,14,2366,High Risk,1.11,5.1,False,Above Average
+EMP0089,Shaurya Agarwal,Operations,Process Associate,Night,Mumbai,233,1874.1,93.7,10,810,Watchlist,1.1,5.0,False,Above Average
+EMP0125,Aarav Saxena,Customer Support,Support Specialist,General,Bengaluru,215,1737.4,93.5,18,5832,High Risk,1.1,5.38,False,Above Average
+EMP0198,Ananya Bose,Customer Support,Senior Support Rep,General,Mumbai,244,1960.5,93.4,8,512,Watchlist,1.09,4.76,False,Above Average
+EMP0165,Siddharth Bhat,Customer Support,Team Lead,General,Hyderabad,231,1846.3,91.9,5,125,Normal,1.03,4.98,False,Above Average
+EMP0083,Ishaan Rao,Customer Support,Support Specialist,General,Hyderabad,253,2032.6,91.7,1,1,Normal,1.03,4.51,False,Above Average
+EMP0146,Arjun Desai,Operations,Operations Analyst,Morning,Bengaluru,237,1917.3,90.9,8,512,Watchlist,0.99,4.74,False,Above Average
+EMP0163,Vivaan Das,Customer Support,Team Lead,Night,Mumbai,240,1923.4,90.4,5,125,Normal,0.97,4.7,False,Above Average
+EMP0133,Saanvi Menon,Customer Support,Senior Support Rep,Morning,Bengaluru,236,1918.2,90.4,7,343,Normal,0.97,4.71,False,Above Average
+EMP0035,Krishna Gupta,Customer Support,Support Specialist,General,Bengaluru,239,1918.8,90.3,6,216,Normal,0.97,4.71,False,Above Average
+EMP0201,Vihaan Verma,Operations,Supply Coordinator,Morning,Hyderabad,250,2022.5,90.1,2,8,Normal,0.96,4.45,False,Above Average
+EMP0211,Reyansh Chatterjee,Operations,Process Associate,Morning,Bengaluru,233,1878.8,90.0,6,216,Normal,0.96,4.79,False,Above Average
+EMP0162,Sai Singh,Customer Support,Team Lead,Night,Bengaluru,246,1979.5,89.9,5,125,Normal,0.95,4.54,False,Above Average
+EMP0106,Ananya Das,Operations,Supply Coordinator,Morning,Mumbai,235,1906.0,87.4,4,64,Normal,0.85,4.59,False,Above Average
+EMP0168,Saanvi Gupta,Engineering,Senior Engineer,General,Hyderabad,246,2023.0,87.0,2,8,Normal,0.84,4.3,False,Above Average
+EMP0239,Deepak Patel,Engineering,Senior Engineer,General,Bengaluru,239,1955.9,87.0,5,125,Normal,0.84,4.45,False,Above Average
+EMP0092,Sai Iyer,Customer Support,Team Lead,Morning,Mumbai,233,1867.0,86.7,9,576,Watchlist,0.83,4.64,False,Above Average
+EMP0019,Krishna Sharma,Engineering,Software Engineer,Morning,Hyderabad,246,1997.2,86.0,1,1,Normal,0.8,4.31,False,Above Average
+EMP0071,Diya Patel,Engineering,Tech Lead,General,Hyderabad,241,1969.5,86.0,2,8,Normal,0.8,4.37,False,Above Average
+EMP0101,Shaurya Pandey,Operations,Process Associate,Night,Hyderabad,231,1858.9,85.2,11,1331,High Risk,0.77,4.58,False,Above Average
+EMP0130,Riya Bhat,Customer Support,Escalation Specialist,General,Bengaluru,235,1892.4,85.1,9,576,Watchlist,0.76,4.5,False,Above Average
+EMP0148,Deepak Pandey,Engineering,QA Engineer,Morning,Hyderabad,243,1998.0,84.5,0,0,Normal,0.74,4.23,False,Above Average
+EMP0024,Shaurya Das,Engineering,Tech Lead,General,Bengaluru,238,1956.3,84.0,2,8,Normal,0.72,4.29,False,Above Average
+EMP0044,Vihaan Patel,Customer Support,Senior Support Rep,General,Bengaluru,247,2003.6,83.4,2,8,Normal,0.7,4.16,False,Above Average
+EMP0190,Kavya Rao,Customer Support,Senior Support Rep,Morning,Hyderabad,235,1889.0,83.2,7,343,Normal,0.69,4.4,False,Above Average
+EMP0161,Aadhya Singh,Engineering,DevOps Engineer,Morning,Hyderabad,243,1989.4,83.0,4,64,Normal,0.68,4.17,False,Above Average
+EMP0031,Pooja Verma,Engineering,QA Engineer,General,Bengaluru,246,2011.8,83.0,2,8,Normal,0.68,4.13,False,Above Average
+EMP0086,Krishna Chatterjee,Customer Support,Escalation Specialist,Morning,Hyderabad,245,1969.0,82.8,6,216,Normal,0.67,4.21,False,Above Average
+EMP0191,Riya Gupta,Operations,Logistics Lead,General,Hyderabad,216,1726.2,82.6,15,3375,High Risk,0.66,4.79,False,Above Average
+EMP0054,Deepak Chatterjee,Engineering,DevOps Engineer,Morning,Bengaluru,244,1981.7,81.5,1,1,Normal,0.62,4.11,False,Above Average
+EMP0131,Sai Nair,Engineering,Software Engineer,Morning,Hyderabad,240,1953.5,81.5,5,125,Normal,0.62,4.17,False,Above Average
+EMP0090,Vihaan Saxena,Customer Support,Senior Support Rep,Morning,Hyderabad,228,1845.5,80.4,11,1100,High Risk,0.58,4.36,False,Above Average
+EMP0231,Aditya Mishra,Customer Support,Escalation Specialist,Morning,Bengaluru,240,1931.3,80.2,5,125,Normal,0.57,4.15,False,Above Average
+EMP0195,Pari Menon,Engineering,DevOps Engineer,General,Mumbai,246,2023.5,80.0,1,1,Normal,0.56,3.95,False,Above Average
+EMP0180,Sneha Joshi,Engineering,QA Engineer,General,Mumbai,234,1897.9,80.0,4,64,Normal,0.56,4.22,False,Above Average
+EMP0230,Arjun Agarwal,Customer Support,Senior Support Rep,Night,Bengaluru,229,1840.6,79.8,11,891,Watchlist,0.55,4.34,False,Above Average
+EMP0050,Pari Saxena,Operations,Logistics Lead,Morning,Mumbai,233,1892.0,79.6,7,343,Normal,0.54,4.21,False,Above Average
+EMP0228,Saanvi Kulkarni,Engineering,Senior Engineer,Morning,Bengaluru,241,1974.6,79.5,1,1,Normal,0.54,4.03,False,Above Average
+EMP0058,Rahul Sharma,Operations,Supply Coordinator,Night,Bengaluru,241,1968.1,79.4,4,64,Normal,0.54,4.03,False,Above Average
+EMP0154,Shaurya Verma,Engineering,Software Engineer,Morning,Mumbai,241,1988.5,79.0,5,125,Normal,0.52,3.97,False,Above Average
+EMP0076,Diya Nair,Engineering,QA Engineer,Morning,Mumbai,239,1948.6,78.5,4,64,Normal,0.5,4.03,False,Above Average
+EMP0208,Vihaan Bhat,Engineering,Tech Lead,Morning,Bengaluru,239,1962.3,78.5,3,27,Normal,0.5,4.0,False,Above Average
+EMP0128,Pari Verma,Engineering,Senior Engineer,Morning,Hyderabad,243,1990.6,78.0,2,8,Normal,0.48,3.92,False,Above Average
+EMP0057,Vivaan Patel,Customer Support,Support Specialist,Night,Bengaluru,221,1764.3,77.6,10,1000,High Risk,0.46,4.4,False,Above Average
+EMP0028,Vikram Desai,Customer Support,Team Lead,General,Bengaluru,246,1983.9,77.6,2,8,Normal,0.46,3.91,False,Above Average
+EMP0025,Sneha Mishra,Engineering,Software Engineer,Morning,Mumbai,244,1978.3,77.5,3,27,Normal,0.46,3.92,False,Above Average
+EMP0020,Rahul Gupta,Customer Support,Team Lead,Morning,Bengaluru,215,1708.1,77.4,19,6156,High Risk,0.46,4.53,False,Above Average
+EMP0197,Rohan Desai,Customer Support,Team Lead,Night,Bengaluru,235,1875.2,77.1,7,343,Normal,0.44,4.11,False,Above Average
+EMP0213,Kavya Chatterjee,Engineering,DevOps Engineer,Morning,Bengaluru,246,2012.2,77.0,2,8,Normal,0.44,3.83,False,Above Average
+EMP0037,Reyansh Menon,Customer Support,Escalation Specialist,General,Bengaluru,240,1927.4,76.8,8,392,Normal,0.43,3.98,False,Above Average
+EMP0103,Siddharth Mehta,Customer Support,Team Lead,General,Hyderabad,212,1724.6,76.6,13,2197,High Risk,0.42,4.44,False,Above Average
+EMP0202,Aadhya Iyer,Engineering,Software Engineer,Morning,Bengaluru,240,1940.5,76.5,3,27,Normal,0.42,3.94,False,Above Average
+EMP0160,Karthik Kapoor,Customer Support,Team Lead,Night,Mumbai,241,1891.2,75.6,6,216,Normal,0.39,4.0,False,Above Average
+EMP0199,Priya Singh,Engineering,Software Engineer,Morning,Bengaluru,243,1987.4,75.5,3,27,Normal,0.38,3.8,False,Above Average
+EMP0072,Vihaan Chatterjee,Engineering,Senior Engineer,Morning,Mumbai,246,1997.4,75.5,0,0,Normal,0.38,3.78,False,Above Average
+EMP0203,Vihaan Mishra,Engineering,Tech Lead,General,Bengaluru,248,2030.7,74.5,1,1,Normal,0.34,3.67,False,Above Average
+EMP0005,Karthik Rao,Engineering,Senior Engineer,General,Bengaluru,239,1949.6,74.5,4,64,Normal,0.34,3.82,False,Above Average
+EMP0099,Reyansh Patel,Engineering,QA Engineer,General,Bengaluru,245,1995.0,74.0,2,8,Normal,0.32,3.71,False,Above Average
+EMP0013,Kiara Pandey,Engineering,Software Engineer,Morning,Bengaluru,242,1948.4,74.0,2,8,Normal,0.32,3.8,False,Above Average
+EMP0080,Aadhya Kapoor,Engineering,Senior Engineer,Morning,Bengaluru,246,2007.8,74.0,1,1,Normal,0.32,3.69,False,Above Average
+EMP0174,Nikhil Iyer,Engineering,Software Engineer,General,Hyderabad,239,1953.2,74.0,5,125,Normal,0.32,3.79,False,Above Average
+EMP0066,Kavya Mishra,Engineering,DevOps Engineer,Morning,Mumbai,236,1918.8,73.5,7,343,Normal,0.3,3.83,False,Above Average
+EMP0155,Shaurya Mehta,Engineering,DevOps Engineer,Morning,Hyderabad,245,2002.4,73.5,1,1,Normal,0.3,3.67,False,Above Average
+EMP0107,Pooja Mishra,Customer Support,Support Specialist,General,Bengaluru,228,1862.6,73.0,8,392,Normal,0.28,3.92,False,Above Average
+EMP0048,Shaurya Desai,Engineering,Senior Engineer,General,Hyderabad,239,1947.8,73.0,2,8,Normal,0.28,3.75,False,Above Average
+EMP0123,Aarav Singh,Engineering,QA Engineer,General,Hyderabad,245,1994.2,73.0,4,64,Normal,0.28,3.66,False,Above Average
+EMP0116,Deepak Desai,Operations,Process Associate,General,Bengaluru,239,1894.7,72.7,7,252,Normal,0.27,3.84,False,Above Average
+EMP0008,Sneha Kapoor,Operations,Logistics Lead,General,Bengaluru,227,1853.0,72.5,13,1872,High Risk,0.26,3.91,False,Above Average
+EMP0167,Saanvi Nair,Engineering,Senior Engineer,General,Hyderabad,243,1975.6,72.5,3,27,Normal,0.26,3.67,False,Above Average
+EMP0022,Aarav Mishra,Engineering,Tech Lead,Morning,Hyderabad,241,1964.2,72.5,4,64,Normal,0.26,3.69,False,Above Average
+EMP0179,Reyansh Nair,Engineering,Tech Lead,General,Bengaluru,242,1982.0,72.5,3,27,Normal,0.26,3.66,False,Above Average
+EMP0215,Neha Verma,Customer Support,Support Specialist,General,Mumbai,239,1917.8,72.4,9,729,Watchlist,0.26,3.78,False,Above Average
+EMP0102,Aadhya Patel,Customer Support,Team Lead,General,Mumbai,224,1791.3,72.1,11,1331,High Risk,0.25,4.03,False,Above Average
+EMP0247,Aarav Reddy,Customer Support,Escalation Specialist,General,Mumbai,237,1906.1,71.8,7,343,Normal,0.23,3.77,False,Above Average
+EMP0240,Aditya Kapoor,Engineering,Senior Engineer,General,Hyderabad,239,1938.2,71.5,6,216,Normal,0.22,3.69,False,Above Average
+EMP0046,Karthik Saxena,Engineering,Software Engineer,General,Bengaluru,245,1980.3,71.5,1,1,Normal,0.22,3.61,False,Above Average
+EMP0095,Rahul Agarwal,Engineering,DevOps Engineer,Morning,Mumbai,241,1947.5,71.5,2,8,Normal,0.22,3.67,False,Above Average
+EMP0218,Sneha Chatterjee,Engineering,QA Engineer,Morning,Mumbai,247,2004.7,71.5,1,1,Normal,0.22,3.57,False,Above Average
+EMP0068,Pari Agarwal,Engineering,Tech Lead,General,Mumbai,238,1944.8,71.0,7,343,Normal,0.2,3.65,False,Above Average
+EMP0209,Vikram Bose,Engineering,Tech Lead,General,Bengaluru,241,1941.3,70.5,3,27,Normal,0.18,3.63,False,Above Average
+EMP0177,Shaurya Malhotra,Engineering,Tech Lead,Morning,Bengaluru,246,2015.4,70.0,2,8,Normal,0.16,3.47,False,Above Average
+EMP0091,Sai Chatterjee,Customer Support,Support Specialist,Morning,Mumbai,233,1855.2,69.5,9,729,Watchlist,0.14,3.75,False,Above Average
+EMP0087,Krishna Mishra,Engineering,QA Engineer,General,Hyderabad,241,1953.7,69.0,3,27,Normal,0.12,3.53,False,Above Average
+EMP0078,Meera Iyer,Customer Support,Senior Support Rep,Morning,Hyderabad,235,1897.7,68.6,6,216,Normal,0.11,3.61,False,Above Average
+EMP0178,Priya Bhat,Engineering,DevOps Engineer,Morning,Hyderabad,247,2008.8,68.5,2,8,Normal,0.1,3.41,False,Above Average
+EMP0041,Myra Kapoor,Engineering,DevOps Engineer,General,Mumbai,240,1941.0,68.5,3,27,Normal,0.1,3.53,False,Above Average
+EMP0026,Kavya Bose,Engineering,Software Engineer,Morning,Bengaluru,249,2046.7,68.5,0,0,Normal,0.1,3.35,False,Above Average
+EMP0004,Riya Reddy,Engineering,DevOps Engineer,General,Hyderabad,236,1907.2,68.5,6,216,Normal,0.1,3.59,False,Above Average
+EMP0033,Aditya Desai,Engineering,Software Engineer,General,Bengaluru,242,1960.4,67.5,5,125,Normal,0.06,3.44,False,Above Average
+EMP0188,Krishna Patel,Customer Support,Escalation Specialist,Night,Bengaluru,223,1793.7,67.0,11,1331,High Risk,0.04,3.74,False,Above Average
+EMP0074,Karthik Patel,Engineering,DevOps Engineer,General,Hyderabad,238,1926.7,67.0,4,64,Normal,0.04,3.48,False,Above Average
+EMP0186,Manish Iyer,Engineering,Senior Engineer,Morning,Mumbai,236,1905.7,67.0,10,1000,High Risk,0.04,3.52,False,Above Average
+EMP0121,Shaurya Gupta,Sales,Account Manager,General,Bengaluru,238,1919.9,66.0,5,125,Normal,0.0,3.44,False,Above Average
+EMP0100,Arjun Verma,Engineering,Software Engineer,General,Mumbai,242,1963.8,66.0,4,64,Normal,0.0,3.36,False,Above Average
+EMP0135,Diya Sharma,Engineering,Software Engineer,General,Mumbai,239,1953.0,65.5,6,216,Normal,-0.02,3.35,False,Balanced
+EMP0085,Ananya Reddy,Engineering,Software Engineer,Morning,Bengaluru,237,1913.7,65.5,2,8,Normal,-0.02,3.42,False,Balanced
+EMP0029,Ishaan Iyer,Engineering,Tech Lead,General,Bengaluru,227,1848.9,64.5,9,729,Watchlist,-0.06,3.49,False,Balanced
+EMP0096,Priya Pandey,Engineering,DevOps Engineer,General,Bengaluru,240,1931.2,64.5,7,343,Normal,-0.06,3.34,False,Balanced
+EMP0216,Nikhil Agarwal,Engineering,Software Engineer,Morning,Mumbai,235,1908.8,64.0,8,512,Watchlist,-0.08,3.35,False,Balanced
+EMP0245,Nikhil Gupta,Engineering,Senior Engineer,Morning,Bengaluru,235,1907.6,63.5,6,216,Normal,-0.1,3.33,False,Balanced
+EMP0169,Krishna Mehta,Engineering,Senior Engineer,General,Mumbai,244,1980.0,63.5,1,1,Normal,-0.1,3.21,False,Balanced
+EMP0220,Nikhil Rao,Engineering,Senior Engineer,Morning,Mumbai,239,1937.5,63.5,5,125,Normal,-0.1,3.28,False,Balanced
+EMP0207,Aadhya Joshi,Customer Support,Escalation Specialist,Morning,Bengaluru,242,1921.1,63.3,2,8,Normal,-0.1,3.29,False,Balanced
+EMP0219,Arjun Gupta,Sales,Business Development Rep,General,Mumbai,241,1961.0,63.0,0,0,Normal,-0.12,3.21,False,Balanced
+EMP0018,Ananya Patel,Customer Support,Escalation Specialist,Morning,Mumbai,235,1857.3,63.0,9,729,Watchlist,-0.12,3.39,False,Balanced
+EMP0164,Siddharth Kapoor,Engineering,DevOps Engineer,General,Bengaluru,245,1991.5,62.5,2,8,Normal,-0.14,3.14,False,Balanced
+EMP0060,Priya Das,Engineering,QA Engineer,Morning,Hyderabad,237,1909.6,62.5,5,125,Normal,-0.14,3.27,False,Balanced
+EMP0032,Myra Nair,Engineering,Tech Lead,Morning,Mumbai,233,1873.7,62.5,11,1100,High Risk,-0.14,3.34,False,Balanced
+EMP0222,Ananya Singh,Engineering,Senior Engineer,General,Bengaluru,239,1932.2,62.0,5,125,Normal,-0.16,3.21,False,Balanced
+EMP0053,Manish Reddy,Engineering,Tech Lead,Morning,Bengaluru,244,1968.0,62.0,4,64,Normal,-0.16,3.15,False,Balanced
+EMP0175,Pooja Chatterjee,Engineering,DevOps Engineer,Morning,Mumbai,243,1972.5,61.5,2,8,Normal,-0.18,3.12,False,Balanced
+EMP0098,Aditya Nair,Sales,Account Manager,Morning,Bengaluru,236,1896.5,60.5,2,8,Normal,-0.21,3.19,False,Balanced
+EMP0016,Arjun Saxena,Engineering,QA Engineer,General,Bengaluru,244,1982.7,60.0,3,27,Normal,-0.23,3.03,False,Balanced
+EMP0183,Saanvi Desai,Engineering,DevOps Engineer,Morning,Bengaluru,241,1935.6,59.5,3,27,Normal,-0.25,3.07,False,Balanced
+EMP0151,Vikram Iyer,Sales,Account Manager,Morning,Bengaluru,229,1847.5,59.0,9,576,Watchlist,-0.27,3.19,False,Balanced
+EMP0192,Aadhya Sharma,Engineering,Senior Engineer,General,Mumbai,236,1903.0,59.0,7,343,Normal,-0.27,3.1,False,Balanced
+EMP0042,Riya Mehta,Sales,Account Manager,Morning,Hyderabad,235,1894.7,59.0,9,729,Watchlist,-0.27,3.11,False,Balanced
+EMP0236,Manish Joshi,Engineering,Tech Lead,General,Bengaluru,239,1914.7,58.5,8,512,Watchlist,-0.29,3.06,False,Balanced
+EMP0056,Neha Agarwal,Customer Support,Escalation Specialist,Night,Mumbai,232,1829.4,58.2,10,1000,High Risk,-0.31,3.18,False,Balanced
+EMP0144,Priya Bose,Engineering,DevOps Engineer,Morning,Hyderabad,231,1858.4,57.5,8,512,Watchlist,-0.33,3.09,False,Balanced
+EMP0081,Sneha Verma,Engineering,Tech Lead,Morning,Bengaluru,239,1920.5,57.5,7,343,Normal,-0.33,2.99,False,Balanced
+EMP0075,Sai Saxena,Customer Support,Team Lead,General,Bengaluru,221,1764.6,56.7,12,1452,High Risk,-0.37,3.21,False,Balanced
+EMP0112,Karthik Chatterjee,Customer Support,Support Specialist,Night,Bengaluru,217,1713.3,56.6,16,3600,High Risk,-0.37,3.3,False,Balanced
+EMP0114,Rahul Bose,Sales,Sales Executive,General,Hyderabad,239,1936.0,55.5,4,64,Normal,-0.41,2.87,False,Balanced
+EMP0129,Ishaan Menon,Engineering,QA Engineer,General,Bengaluru,237,1901.9,55.5,4,64,Normal,-0.41,2.92,False,Balanced
+EMP0140,Vikram Menon,Customer Support,Team Lead,Night,Mumbai,218,1726.2,55.4,17,4352,High Risk,-0.42,3.21,False,Balanced
+EMP0173,Priya Verma,Sales,Business Development Rep,General,Mumbai,245,1973.5,55.0,3,27,Normal,-0.43,2.79,False,Balanced
+EMP0217,Saanvi Iyer,Engineering,DevOps Engineer,General,Mumbai,246,2001.1,55.0,2,8,Normal,-0.43,2.75,False,Balanced
+EMP0108,Vikram Chatterjee,Sales,Sales Executive,General,Mumbai,244,1975.9,55.0,2,8,Normal,-0.43,2.78,False,Balanced
+EMP0172,Diya Rao,Finance,Senior Accountant,General,Hyderabad,247,1990.9,54.5,3,27,Normal,-0.45,2.74,False,Balanced
+EMP0159,Meera Saxena,Finance,Financial Analyst,Morning,Bengaluru,239,1904.6,54.5,4,64,Normal,-0.45,2.86,False,Balanced
+EMP0153,Myra Saxena,Finance,Senior Accountant,General,Bengaluru,245,1973.9,54.5,3,27,Normal,-0.45,2.76,False,Balanced
+EMP0232,Vikram Joshi,Engineering,QA Engineer,Morning,Bengaluru,238,1920.5,53.0,6,150,Normal,-0.51,2.76,False,Balanced
+EMP0097,Vikram Pandey,Sales,Business Development Rep,Morning,Mumbai,235,1896.2,52.5,8,512,Watchlist,-0.53,2.77,False,Balanced
+EMP0214,Riya Sharma,Finance,Accountant,General,Bengaluru,241,1944.3,52.0,1,1,Normal,-0.55,2.67,False,Balanced
+EMP0238,Aarav Bhat,Finance,Accountant,General,Bengaluru,232,1857.1,52.0,6,216,Normal,-0.55,2.8,False,Balanced
+EMP0061,Pari Singh,Engineering,Tech Lead,Morning,Mumbai,244,1968.9,51.5,1,1,Normal,-0.57,2.62,False,Balanced
+EMP0051,Priya Nair,Engineering,Senior Engineer,Morning,Hyderabad,231,1842.9,51.5,8,512,Watchlist,-0.57,2.79,False,Balanced
+EMP0011,Myra Malhotra,Engineering,QA Engineer,Morning,Bengaluru,241,1944.6,51.5,5,125,Normal,-0.57,2.65,False,Balanced
+EMP0142,Neha Kapoor,Sales,Account Manager,General,Bengaluru,237,1913.7,51.5,7,343,Normal,-0.57,2.69,False,Balanced
+EMP0141,Myra Reddy,Customer Support,Escalation Specialist,Morning,Bengaluru,233,1870.2,51.2,7,252,Normal,-0.58,2.74,False,Balanced
+EMP0038,Rohan Patel,Customer Support,Escalation Specialist,Morning,Hyderabad,223,1747.8,51.1,11,1100,High Risk,-0.59,2.92,False,Balanced
+EMP0045,Aarav Mehta,Sales,Business Development Rep,General,Bengaluru,229,1835.1,51.0,10,810,Watchlist,-0.59,2.78,False,Balanced
+EMP0017,Neha Gupta,Sales,Regional Sales Lead,General,Bengaluru,236,1883.2,51.0,6,150,Normal,-0.59,2.71,False,Balanced
+EMP0158,Reyansh Mishra,Sales,Regional Sales Lead,Morning,Bengaluru,236,1907.5,51.0,8,512,Watchlist,-0.59,2.67,False,Balanced
+EMP0233,Diya Mishra,Finance,Financial Analyst,Morning,Bengaluru,246,1977.6,50.5,2,8,Normal,-0.61,2.55,False,Balanced
+EMP0194,Pooja Mehta,Finance,Finance Controller,Morning,Bengaluru,237,1914.9,50.0,9,729,Watchlist,-0.63,2.61,False,Balanced
+EMP0212,Myra Agarwal,Sales,Account Manager,General,Mumbai,225,1828.8,50.0,9,729,Watchlist,-0.63,2.73,False,Balanced
+EMP0156,Kavya Desai,Finance,Accountant,Morning,Hyderabad,237,1870.7,49.5,5,125,Normal,-0.65,2.65,False,Balanced
+EMP0181,Aditya Iyer,Finance,Finance Controller,General,Bengaluru,240,1915.5,49.5,3,27,Normal,-0.65,2.58,False,Balanced
+EMP0079,Meera Rao,Sales,Regional Sales Lead,General,Hyderabad,223,1786.2,49.0,12,1452,High Risk,-0.67,2.74,False,Balanced
+EMP0150,Deepak Das,Engineering,QA Engineer,General,Bengaluru,244,1981.0,49.0,5,125,Normal,-0.67,2.47,False,Balanced
+EMP0166,Nikhil Kulkarni,Finance,Senior Accountant,General,Mumbai,245,1978.5,48.5,1,1,Normal,-0.69,2.45,False,Balanced
+EMP0234,Priya Mehta,Sales,Sales Executive,Morning,Hyderabad,224,1814.3,48.5,10,640,Watchlist,-0.69,2.67,False,Balanced
+EMP0246,Vihaan Pandey,Finance,Finance Controller,Morning,Bengaluru,239,1914.2,48.5,3,27,Normal,-0.69,2.53,False,Balanced
+EMP0043,Diya Bhat,Finance,Senior Accountant,Morning,Hyderabad,241,1926.0,48.5,5,125,Normal,-0.69,2.52,False,Balanced
+EMP0002,Pari Kulkarni,Sales,Sales Executive,General,Hyderabad,241,1933.3,48.5,3,27,Normal,-0.69,2.51,False,Balanced
+EMP0113,Siddharth Agarwal,Sales,Account Manager,General,Mumbai,229,1823.9,48.0,3,27,Normal,-0.71,2.63,False,Balanced
+EMP0182,Reyansh Pandey,Sales,Business Development Rep,Morning,Bengaluru,235,1876.9,47.5,7,343,Normal,-0.73,2.53,False,Balanced
+EMP0126,Reyansh Verma,Sales,Account Manager,Morning,Hyderabad,235,1867.8,47.5,6,216,Normal,-0.73,2.54,False,Balanced
+EMP0070,Aditya Menon,Sales,Business Development Rep,General,Hyderabad,247,1988.4,47.5,1,1,Normal,-0.73,2.39,False,Balanced
+EMP0136,Myra Verma,Finance,Accountant,Morning,Bengaluru,246,1992.5,47.5,1,1,Normal,-0.73,2.38,False,Balanced
+EMP0196,Sai Rao,Sales,Sales Executive,General,Bengaluru,243,1973.3,46.5,3,27,Normal,-0.77,2.36,False,Balanced
+EMP0149,Vikram Kulkarni,Sales,Sales Executive,Morning,Hyderabad,216,1723.9,45.5,14,2366,High Risk,-0.81,2.64,False,Balanced
+EMP0122,Kiara Menon,Sales,Sales Executive,Morning,Hyderabad,246,1976.0,45.0,2,8,Normal,-0.83,2.28,False,Balanced
+EMP0205,Vihaan Das,Finance,Accountant,General,Hyderabad,238,1909.3,43.5,5,125,Normal,-0.89,2.28,False,Balanced
+EMP0189,Krishna Bhat,Sales,Sales Executive,General,Mumbai,239,1919.7,43.5,4,64,Normal,-0.89,2.27,False,Balanced
+EMP0115,Ishaan Reddy,Sales,Regional Sales Lead,General,Mumbai,219,1754.0,43.0,13,2197,High Risk,-0.91,2.45,False,Balanced
+EMP0206,Krishna Saxena,Sales,Account Manager,General,Hyderabad,234,1878.6,42.5,3,27,Normal,-0.93,2.26,False,Balanced
+EMP0229,Siddharth Sharma,Sales,Business Development Rep,Morning,Bengaluru,234,1867.4,42.0,7,343,Normal,-0.95,2.25,False,Balanced
+EMP0145,Meera Joshi,Finance,Financial Analyst,Morning,Bengaluru,241,1931.6,41.0,3,27,Normal,-0.99,2.12,False,Balanced
+EMP0052,Aadhya Bose,Sales,Business Development Rep,General,Hyderabad,221,1750.8,41.0,15,2940,High Risk,-0.99,2.34,False,Balanced
+EMP0067,Neha Chatterjee,Finance,Finance Controller,General,Hyderabad,242,1951.3,40.5,4,64,Normal,-1.01,2.08,False,Balanced
+EMP0137,Pari Nair,Sales,Sales Executive,General,Bengaluru,234,1866.3,40.5,3,27,Normal,-1.01,2.17,False,Balanced
+EMP0241,Nikhil Patel,Sales,Business Development Rep,General,Hyderabad,218,1752.7,39.5,10,810,Watchlist,-1.05,2.25,False,Balanced
+EMP0237,Kiara Gupta,Sales,Account Manager,Morning,Bengaluru,234,1875.8,39.0,4,64,Normal,-1.07,2.08,False,Balanced
+EMP0176,Priya Joshi,Finance,Financial Analyst,Morning,Bengaluru,243,1939.5,38.5,1,1,Normal,-1.09,1.99,False,Balanced
+EMP0030,Vikram Reddy,Sales,Regional Sales Lead,Morning,Bengaluru,236,1890.6,38.5,6,216,Normal,-1.09,2.04,False,Balanced
+EMP0023,Manish Bhat,Sales,Account Manager,General,Bengaluru,226,1812.5,38.0,12,1452,High Risk,-1.11,2.1,False,Balanced
+EMP0111,Neha Reddy,Sales,Account Manager,General,Bengaluru,222,1787.1,38.0,15,2535,High Risk,-1.11,2.13,False,Balanced
+EMP0012,Diya Pandey,Finance,Accountant,Morning,Hyderabad,244,1949.7,37.0,3,27,Normal,-1.15,1.9,False,Balanced
+EMP0226,Neha Das,Finance,Financial Analyst,Morning,Hyderabad,239,1926.5,37.0,9,729,Watchlist,-1.15,1.92,False,Balanced
+EMP0049,Nikhil Das,Engineering,QA Engineer,General,Hyderabad,239,1898.1,36.5,4,64,Normal,-1.17,1.92,False,Balanced
+EMP0036,Sai Malhotra,Sales,Sales Executive,General,Hyderabad,220,1763.1,36.5,16,4096,High Risk,-1.17,2.07,False,Balanced
+EMP0120,Vikram Saxena,HR,HR Generalist,General,Hyderabad,244,1938.2,36.0,6,216,Normal,-1.19,1.86,False,Balanced
+EMP0109,Pooja Reddy,Sales,Regional Sales Lead,Morning,Bengaluru,237,1885.0,35.5,6,216,Normal,-1.21,1.88,False,Balanced
+EMP0059,Aditya Saxena,Finance,Accountant,Morning,Mumbai,243,1932.6,35.0,3,27,Normal,-1.23,1.81,False,Balanced
+EMP0009,Vivaan Iyer,HR,Payroll Coordinator,Morning,Bengaluru,244,1917.0,34.5,1,1,Normal,-1.25,1.8,False,Balanced
+EMP0223,Meera Singh,Sales,Business Development Rep,General,Hyderabad,226,1803.8,32.5,12,1452,High Risk,-1.33,1.8,False,Balanced
+EMP0010,Aadhya Menon,Sales,Account Manager,Morning,Bengaluru,236,1869.2,31.5,9,729,Watchlist,-1.37,1.69,False,Balanced
+EMP0242,Rohan Mishra,Finance,Accountant,Morning,Bengaluru,243,1928.0,31.5,3,27,Normal,-1.37,1.63,False,Balanced
+EMP0040,Karthik Das,Sales,Business Development Rep,General,Mumbai,243,1939.4,30.5,4,64,Normal,-1.41,1.57,False,Balanced
+EMP0225,Reyansh Sharma,Finance,Financial Analyst,General,Bengaluru,243,1943.8,30.0,3,27,Normal,-1.43,1.54,False,Balanced
+EMP0021,Krishna Pandey,HR,HR Generalist,Morning,Hyderabad,241,1919.7,30.0,1,1,Normal,-1.43,1.56,False,Balanced
+EMP0015,Karthik Reddy,Sales,Business Development Rep,General,Bengaluru,223,1775.1,28.0,12,1728,High Risk,-1.51,1.58,False,Balanced
+EMP0249,Nikhil Malhotra,Sales,Account Manager,Morning,Hyderabad,218,1733.5,28.0,15,2940,High Risk,-1.51,1.62,False,Balanced
+EMP0062,Deepak Verma,HR,HRBP,Morning,Mumbai,244,1926.1,27.5,3,27,Normal,-1.53,1.43,False,Balanced
+EMP0084,Meera Malhotra,Sales,Account Manager,Morning,Hyderabad,238,1889.5,27.5,2,8,Normal,-1.53,1.46,False,Balanced
+EMP0248,Pari Desai,HR,HR Generalist,Morning,Bengaluru,246,1969.8,27.5,2,8,Normal,-1.53,1.4,False,Balanced
+EMP0063,Meera Kapoor,HR,HRBP,General,Hyderabad,239,1893.2,26.5,6,216,Normal,-1.57,1.4,False,Balanced
+EMP0152,Krishna Verma,Finance,Senior Accountant,General,Mumbai,244,1922.2,26.0,3,27,Normal,-1.59,1.35,False,Balanced
+EMP0139,Deepak Bhat,HR,HR Generalist,Morning,Hyderabad,248,1987.8,25.5,0,0,Normal,-1.61,1.28,False,Balanced
+EMP0105,Sneha Desai,HR,HRBP,Morning,Bengaluru,243,1922.4,24.0,4,64,Normal,-1.67,1.25,False,Balanced
+EMP0244,Meera Mehta,HR,Payroll Coordinator,Morning,Bengaluru,244,1949.6,23.5,3,27,Normal,-1.69,1.21,False,Balanced
+EMP0094,Karthik Joshi,HR,HR Generalist,Morning,Hyderabad,239,1897.8,23.5,5,125,Normal,-1.69,1.24,False,Balanced
+EMP0064,Ananya Rao,HR,HRBP,General,Mumbai,244,1940.8,23.5,1,1,Normal,-1.69,1.21,False,Balanced
+EMP0184,Krishna Desai,HR,HR Generalist,Morning,Hyderabad,243,1936.8,22.5,2,8,Normal,-1.72,1.16,False,Balanced
+EMP0221,Riya Das,Sales,Account Manager,Morning,Mumbai,233,1854.1,22.5,8,512,Watchlist,-1.72,1.21,False,Balanced
+EMP0227,Krishna Nair,HR,HRBP,Morning,Bengaluru,244,1940.0,22.0,2,8,Normal,-1.74,1.13,False,Balanced
+EMP0118,Pari Joshi,Finance,Accountant,Morning,Bengaluru,240,1900.6,21.5,4,64,Normal,-1.76,1.13,False,Balanced
+EMP0204,Sai Bhat,HR,Talent Acquisition Specialist,General,Bengaluru,239,1880.4,19.5,5,125,Normal,-1.84,1.04,False,Balanced
+EMP0117,Siddharth Nair,HR,Payroll Coordinator,General,Hyderabad,242,1922.3,17.0,2,8,Normal,-1.94,0.88,False,Balanced
+EMP0104,Siddharth Patel,HR,Talent Acquisition Specialist,General,Bengaluru,236,1851.4,16.5,3,27,Normal,-1.96,0.89,False,Balanced
+EMP0132,Deepak Saxena,HR,Payroll Coordinator,Morning,Bengaluru,244,1932.4,15.5,2,8,Normal,-2.0,0.8,False,Balanced
+EMP0119,Ananya Mehta,HR,Payroll Coordinator,Morning,Mumbai,242,1926.1,14.5,2,8,Normal,-2.04,0.75,False,Balanced
+EMP0124,Krishna Kapoor,HR,Talent Acquisition Specialist,General,Bengaluru,241,1911.1,13.5,5,125,Normal,-2.08,0.71,False,Balanced

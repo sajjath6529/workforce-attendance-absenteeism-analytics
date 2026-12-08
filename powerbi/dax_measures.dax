@@ -1,0 +1,87 @@
+// ============================================================================
+// Power BI DAX Measures - Workforce Attendance & Employee Absenteeism Analytics
+// Create a blank table named "_Measures" (Home -> Enter Data) and add each
+// measure below. Format percentages as 0.00% and hours as #,##0.0.
+// Note: Dataset is synthetic/simulated FY 2025 workforce data.
+// ============================================================================
+
+// --- Core Volume & Headcount ---
+Total Employees = DISTINCTCOUNT(dim_employees[employee_id])
+
+Total Attendance Records = COUNTROWS(fact_attendance)
+
+Present Days = SUM(fact_attendance[is_worked_day])
+
+Absent Days = SUM(fact_attendance[is_absent]) + SUM(fact_attendance[is_on_leave])
+
+Unplanned Absent Days = SUM(fact_attendance[is_absent])
+
+Approved Leave Days = SUM(fact_attendance[is_on_leave])
+
+Late Arrivals = SUM(fact_attendance[is_late])
+
+WFH Days = SUM(fact_attendance[is_wfh])
+
+// --- Attendance & Absenteeism Rates ---
+Overall Attendance Rate = DIVIDE([Present Days], [Total Attendance Records], 0)
+
+Absenteeism Rate = DIVIDE([Absent Days], [Total Attendance Records], 0)
+
+Unplanned Absenteeism Rate = DIVIDE([Unplanned Absent Days], [Total Attendance Records], 0)
+
+Late Arrival Rate = DIVIDE([Late Arrivals], [Present Days], 0)
+
+WFH Share % = DIVIDE([WFH Days], [Present Days], 0)
+
+Department Attendance Rate =
+CALCULATE([Overall Attendance Rate], ALLEXCEPT(dim_employees, dim_employees[department]))
+
+Shift Attendance Rate =
+CALCULATE([Overall Attendance Rate], ALLEXCEPT(dim_employees, dim_employees[shift]))
+
+// --- Leave Measures ---
+Total Leave Requests = COUNTROWS(fact_leaves)
+
+Approved Leave =
+CALCULATE(COUNTROWS(fact_leaves), fact_leaves[approval_status] = "Approved")
+
+Leave Approval Rate = DIVIDE([Approved Leave], [Total Leave Requests], 0)
+
+// --- Working Hours & Overtime ---
+Average Working Hours =
+CALCULATE(
+    AVERAGE(fact_attendance[net_working_hours]),
+    fact_attendance[net_working_hours] > 0
+)
+
+Total Overtime Hours = SUM(fact_attendance[overtime_hours])
+
+Overtime Hours per Employee = DIVIDE([Total Overtime Hours], [Total Employees], 0)
+
+// --- Bradford Factor Risk Categories (Rule-Based Indicator, Not ML) ---
+High Risk Employees =
+CALCULATE(COUNTROWS(agg_employee_summary), agg_employee_summary[risk_tier] = "High Risk")
+
+Watchlist Employees =
+CALCULATE(COUNTROWS(agg_employee_summary), agg_employee_summary[risk_tier] = "Watchlist")
+
+Normal Risk Employees =
+CALCULATE(COUNTROWS(agg_employee_summary), agg_employee_summary[risk_tier] = "Normal")
+
+Avg Bradford Score = AVERAGE(agg_employee_summary[bradford_score])
+
+// --- Daily Calendar Heatmap Measure (on fact_attendance_calendar) ---
+Calendar Daily Absenteeism % =
+VAR WorkLogs =
+    CALCULATE(
+        COUNTROWS(fact_attendance_calendar),
+        fact_attendance_calendar[is_weekend] = FALSE(),
+        fact_attendance_calendar[is_holiday] = FALSE()
+    )
+VAR AbsLogs =
+    CALCULATE(
+        COUNTROWS(fact_attendance_calendar),
+        fact_attendance_calendar[calendar_status] IN {"Absent", "Leave"}
+    )
+RETURN
+DIVIDE(AbsLogs, WorkLogs, BLANK())

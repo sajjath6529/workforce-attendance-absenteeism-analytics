@@ -1,0 +1,146 @@
+﻿+-----------------+------------+---------------------+-----------------------+-----------------------+-----------------------+----------------------+---------------+
+| total_employees | total_logs | attendance_rate_pct | total_absenteeism_pct | unplanned_absence_pct | avg_net_hours_per_day | total_overtime_hours | wfh_share_pct |
++-----------------+------------+---------------------+-----------------------+-----------------------+-----------------------+----------------------+---------------+
+|             250 |      62880 |               94.58 |                  5.42 |                  2.23 |                  8.06 |              16476.3 |         14.90 |
++-----------------+------------+---------------------+-----------------------+-----------------------+-----------------------+----------------------+---------------+
++------------------+-----------+----------------+-------------+--------------------+------------+---------------------+----------------------+---------------+----------------+------------------+
+| department       | headcount | scheduled_logs | worked_days | unplanned_absences | leave_days | attendance_rate_pct | absenteeism_rate_pct | late_rate_pct | total_ot_hours | ot_hours_per_emp |
++------------------+-----------+----------------+-------------+--------------------+------------+---------------------+----------------------+---------------+----------------+------------------+
+| HR               |        19 |           4750 |        4607 |                 55 |         88 |               96.99 |                 3.01 |          4.28 |          443.0 |             23.3 |
+| Finance          |        24 |           6000 |        5795 |                 87 |        118 |               96.58 |                 3.42 |          6.14 |         1041.5 |             43.4 |
+| Engineering      |        79 |          19750 |       19033 |                297 |        420 |               96.37 |                 3.63 |          8.38 |         5485.5 |             69.4 |
+| Operations       |        35 |           8883 |        8369 |                199 |        315 |               94.21 |                 5.79 |          8.48 |         3543.1 |            101.2 |
+| Sales            |        44 |          11000 |       10235 |                319 |        446 |               93.05 |                 6.95 |         13.42 |         1971.5 |             44.8 |
+| Customer Support |        49 |          12497 |       11430 |                446 |        621 |               91.46 |                 8.54 |         14.29 |         3991.7 |             81.5 |
++------------------+-----------+----------------+-------------+--------------------+------------+---------------------+----------------------+---------------+----------------+------------------+
++---------+-----------+-----------+---------------------+-----------------------+------------------+---------------+
+| shift   | location  | headcount | attendance_rate_pct | unplanned_absence_pct | late_arrival_pct | avg_net_hours |
++---------+-----------+-----------+---------------------+-----------------------+------------------+---------------+
+| General | Mumbai    |        26 |               95.05 |                  1.90 |             9.70 |          8.06 |
+| General | Bengaluru |        52 |               94.71 |                  2.27 |            10.10 |          8.07 |
+| General | Hyderabad |        32 |               94.01 |                  2.47 |            10.88 |          8.06 |
+| Morning | Bengaluru |        56 |               95.35 |                  1.83 |             9.00 |          8.05 |
+| Morning | Mumbai    |        27 |               95.23 |                  2.09 |             9.20 |          8.07 |
+| Morning | Hyderabad |        37 |               94.73 |                  2.08 |             9.48 |          8.06 |
+| Night   | Bengaluru |        13 |               91.29 |                  3.69 |            11.66 |          8.06 |
+| Night   | Mumbai    |         6 |               91.12 |                  3.85 |            12.25 |          7.94 |
+| Night   | Hyderabad |         1 |               90.94 |                  4.33 |            12.99 |          8.05 |
++---------+-----------+-----------+---------------------+-----------------------+------------------+---------------+
++-----------------+-----------+----------------+--------------------+------------+----------------------+---------------+
+| day_of_week_num | day_name  | scheduled_logs | unplanned_absences | leave_days | absenteeism_rate_pct | late_rate_pct |
++-----------------+-----------+----------------+--------------------+------------+----------------------+---------------+
+|               1 | Monday    |          12500 |                340 |        476 |                 6.53 |         10.79 |
+|               2 | Tuesday   |          12750 |                254 |        368 |                 4.88 |          8.96 |
+|               3 | Wednesday |          12750 |                237 |        359 |                 4.67 |          9.03 |
+|               4 | Thursday  |          12250 |                238 |        330 |                 4.64 |          8.94 |
+|               5 | Friday    |          12250 |                334 |        475 |                 6.60 |          9.21 |
++-----------------+-----------+----------------+--------------------+------------+----------------------+---------------+
++-----------+------------+---------------------+----------------------+--------------------------+----------------+---------------+
+| month_num | month_name | attendance_rate_pct | absenteeism_rate_pct | mom_absenteeism_delta_pp | total_ot_hours | wfh_share_pct |
++-----------+------------+---------------------+----------------------+--------------------------+----------------+---------------+
+|         1 | Jan        |               95.30 |                 4.70 |                     NULL |         1378.1 |         14.43 |
+|         2 | Feb        |               95.16 |                 4.84 |                     0.14 |         1259.9 |         15.24 |
+|         3 | Mar        |               94.32 |                 5.68 |                     0.84 |         1361.9 |         15.42 |
+|         4 | Apr        |               94.98 |                 5.02 |                    -0.66 |         1300.1 |         15.86 |
+|         5 | May        |               95.23 |                 4.77 |                    -0.25 |         1298.3 |         14.65 |
+|         6 | Jun        |               94.65 |                 5.35 |                     0.58 |         1270.3 |         13.91 |
+|         7 | Jul        |               94.50 |                 5.50 |                     0.15 |         1476.9 |         14.67 |
+|         8 | Aug        |               93.15 |                 6.85 |                     1.35 |         1200.5 |         15.42 |
+|         9 | Sep        |               94.52 |                 5.48 |                    -1.37 |         1456.2 |         14.27 |
+|        10 | Oct        |               94.76 |                 5.24 |                    -0.24 |         1363.2 |         14.52 |
+|        11 | Nov        |               94.10 |                 5.90 |                     0.66 |         1542.2 |         15.38 |
+|        12 | Dec        |               94.10 |                 5.90 |                     0.00 |         1568.8 |         15.17 |
++-----------+------------+---------------------+----------------------+--------------------------+----------------+---------------+
++-------------+--------------------+------------------+---------+----------------+-------------+----------------+-----------+
+| employee_id | full_name          | department       | shift   | absence_spells | absent_days | bradford_score | risk_tier |
++-------------+--------------------+------------------+---------+----------------+-------------+----------------+-----------+
+| EMP0020     | Rahul Gupta        | Customer Support | Morning |             18 |          19 |           6156 | High Risk |
+| EMP0125     | Aarav Saxena       | Customer Support | General |             18 |          18 |           5832 | High Risk |
+| EMP0065     | Meera Das          | Customer Support | General |             17 |          18 |           5202 | High Risk |
+| EMP0140     | Vikram Menon       | Customer Support | Night   |             16 |          17 |           4352 | High Risk |
+| EMP0036     | Sai Malhotra       | Sales            | General |             16 |          16 |           4096 | High Risk |
+| EMP0112     | Karthik Chatterjee | Customer Support | Night   |             15 |          16 |           3600 | High Risk |
+| EMP0191     | Riya Gupta         | Operations       | General |             15 |          15 |           3375 | High Risk |
+| EMP0052     | Aadhya Bose        | Sales            | General |             14 |          15 |           2940 | High Risk |
+| EMP0249     | Nikhil Malhotra    | Sales            | Morning |             14 |          15 |           2940 | High Risk |
+| EMP0111     | Neha Reddy         | Sales            | General |             13 |          15 |           2535 | High Risk |
+| EMP0073     | Aadhya Desai       | Customer Support | Night   |             13 |          14 |           2366 | High Risk |
+| EMP0149     | Vikram Kulkarni    | Sales            | Morning |             13 |          14 |           2366 | High Risk |
+| EMP0103     | Siddharth Mehta    | Customer Support | General |             13 |          13 |           2197 | High Risk |
+| EMP0115     | Ishaan Reddy       | Sales            | General |             13 |          13 |           2197 | High Risk |
+| EMP0008     | Sneha Kapoor       | Operations       | General |             12 |          13 |           1872 | High Risk |
+| EMP0015     | Karthik Reddy      | Sales            | General |             12 |          12 |           1728 | High Risk |
+| EMP0093     | Nikhil Saxena      | Customer Support | General |             12 |          12 |           1728 | High Risk |
+| EMP0235     | Siddharth Menon    | Operations       | Night   |             11 |          13 |           1573 | High Risk |
+| EMP0023     | Manish Bhat        | Sales            | General |             11 |          12 |           1452 | High Risk |
+| EMP0055     | Riya Kapoor        | Operations       | Morning |             11 |          12 |           1452 | High Risk |
+| EMP0075     | Sai Saxena         | Customer Support | General |             11 |          12 |           1452 | High Risk |
+| EMP0079     | Meera Rao          | Sales            | General |             11 |          12 |           1452 | High Risk |
+| EMP0223     | Meera Singh        | Sales            | General |             11 |          12 |           1452 | High Risk |
+| EMP0101     | Shaurya Pandey     | Operations       | Night   |             11 |          11 |           1331 | High Risk |
+| EMP0102     | Aadhya Patel       | Customer Support | General |             11 |          11 |           1331 | High Risk |
++-------------+--------------------+------------------+---------+----------------+-------------+----------------+-----------+
++----------------------------+-----------------+------------------------------+
+| prior_month_ot_bucket      | employee_months | avg_next_month_unplanned_pct |
++----------------------------+-----------------+------------------------------+
+| 0. First Month (N/A)       |             250 |                         2.17 |
+| 1. No Prior OT (0 hrs)     |             188 |                         1.96 |
+| 2. Moderate OT (1-10 hrs)  |            2247 |                         2.25 |
+| 3. Elevated OT (11-18 hrs) |             287 |                         2.27 |
+| 4. Heavy OT (>18 hrs)      |              28 |                         3.09 |
++----------------------------+-----------------+------------------------------+
++------------------+--------------+----------------+--------------+-------------+--------------+-------------------+
+| department       | leave_type   | total_requests | approved_cnt | pending_cnt | rejected_cnt | approval_rate_pct |
++------------------+--------------+----------------+--------------+-------------+--------------+-------------------+
+| Customer Support | Sick Leave   |            276 |          246 |          16 |           14 |              89.1 |
+| Customer Support | Casual Leave |            236 |          205 |          17 |           14 |              86.9 |
+| Customer Support | Earned Leave |            149 |          129 |          12 |            8 |              86.6 |
+| Customer Support | Unpaid Leave |             44 |           41 |           2 |            1 |              93.2 |
+| Engineering      | Casual Leave |            186 |          158 |          17 |           11 |              84.9 |
+| Engineering      | Sick Leave   |            184 |          163 |          12 |            9 |              88.6 |
+| Engineering      | Earned Leave |            100 |           79 |          10 |           11 |              79.0 |
+| Engineering      | Unpaid Leave |             25 |           20 |           3 |            2 |              80.0 |
+| Finance          | Sick Leave   |             61 |           53 |           6 |            2 |              86.9 |
+| Finance          | Earned Leave |             36 |           31 |           3 |            2 |              86.1 |
+| Finance          | Casual Leave |             31 |           27 |           3 |            1 |              87.1 |
+| Finance          | Unpaid Leave |              8 |            7 |           1 |            0 |              87.5 |
+| HR               | Sick Leave   |             42 |           35 |           6 |            1 |              83.3 |
+| HR               | Casual Leave |             40 |           35 |           4 |            1 |              87.5 |
+| HR               | Earned Leave |             19 |           12 |           5 |            2 |              63.2 |
+| HR               | Unpaid Leave |              8 |            6 |           1 |            1 |              75.0 |
+| Operations       | Sick Leave   |            149 |          128 |          13 |            8 |              85.9 |
+| Operations       | Casual Leave |            112 |           97 |          11 |            4 |              86.6 |
+| Operations       | Earned Leave |             80 |           71 |           4 |            5 |              88.8 |
+| Operations       | Unpaid Leave |             23 |           19 |           4 |            0 |              82.6 |
+| Sales            | Sick Leave   |            182 |          163 |          13 |            6 |              89.6 |
+| Sales            | Casual Leave |            161 |          145 |          13 |            3 |              90.1 |
+| Sales            | Earned Leave |            119 |          107 |           5 |            7 |              89.9 |
+| Sales            | Unpaid Leave |             38 |           31 |           6 |            1 |              81.6 |
++------------------+--------------+----------------+--------------+-------------+--------------+-------------------+
++-------------+-----------------+------------------+---------+-----------+------------------+----------+
+| employee_id | full_name       | department       | shift   | late_days | avg_late_minutes | late_pct |
++-------------+-----------------+------------------+---------+-----------+------------------+----------+
+| EMP0241     | Nikhil Patel    | Sales            | General |        62 |             49.2 |    28.44 |
+| EMP0103     | Siddharth Mehta | Customer Support | General |        61 |             52.2 |    28.77 |
+| EMP0075     | Sai Saxena      | Customer Support | General |        54 |             51.1 |    24.43 |
+| EMP0102     | Aadhya Patel    | Customer Support | General |        51 |             49.6 |    22.77 |
+| EMP0020     | Rahul Gupta     | Customer Support | Morning |        51 |             44.8 |    23.72 |
+| EMP0125     | Aarav Saxena    | Customer Support | General |        50 |             52.2 |    23.26 |
+| EMP0052     | Aadhya Bose     | Sales            | General |        50 |             51.1 |    22.62 |
+| EMP0115     | Ishaan Reddy    | Sales            | General |        49 |             47.7 |    22.37 |
+| EMP0092     | Sai Iyer        | Customer Support | Morning |        48 |             51.3 |    20.60 |
+| EMP0077     | Manish Gupta    | Customer Support | Morning |        47 |             51.0 |    20.26 |
+| EMP0247     | Aarav Reddy     | Customer Support | General |        46 |             49.8 |    19.41 |
+| EMP0065     | Meera Das       | Customer Support | General |        46 |             48.8 |    20.26 |
+| EMP0130     | Riya Bhat       | Customer Support | General |        45 |             48.0 |    19.15 |
+| EMP0036     | Sai Malhotra    | Sales            | General |        45 |             47.8 |    20.45 |
+| EMP0165     | Siddharth Bhat  | Customer Support | General |        44 |             48.2 |    19.05 |
++-------------+-----------------+------------------+---------+-----------+------------------+----------+
++--------------------+-----------+---------------------+-----------------------+---------------+----------------------+
+| performance_rating | headcount | attendance_rate_pct | unplanned_absence_pct | avg_net_hours | avg_ot_hours_per_emp |
++--------------------+-----------+---------------------+-----------------------+---------------+----------------------+
+|                  5 |        38 |               94.66 |                  2.15 |          8.05 |                 66.8 |
+|                  4 |        79 |               94.52 |                  2.19 |          8.06 |                 65.7 |
+|                  3 |       119 |               94.58 |                  2.29 |          8.06 |                 64.6 |
+|                  2 |        14 |               94.65 |                  2.12 |          8.06 |                 76.3 |
++--------------------+-----------+---------------------+-----------------------+---------------+----------------------+

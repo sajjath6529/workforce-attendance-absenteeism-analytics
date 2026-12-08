@@ -1,0 +1,2310 @@
+leave_id,employee_id,department,leave_date,leave_type,duration_days,approval_status,reason_category
+LV00001,EMP0001,Operations,2025-02-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV00002,EMP0001,Operations,2025-03-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV00003,EMP0001,Operations,2025-03-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV00004,EMP0001,Operations,2025-05-02,Casual Leave,1.0,Approved,Personal / Vacation
+LV00005,EMP0001,Operations,2025-05-21,Earned Leave,1.0,Approved,Personal / Vacation
+LV00006,EMP0001,Operations,2025-07-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV00007,EMP0001,Operations,2025-07-25,Sick Leave,1.0,Approved,Medical
+LV00008,EMP0001,Operations,2025-08-29,Sick Leave,1.0,Approved,Medical
+LV00009,EMP0001,Operations,2025-09-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV00010,EMP0001,Operations,2025-10-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV00011,EMP0001,Operations,2025-12-15,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV00012,EMP0002,Sales,2025-01-23,Earned Leave,1.0,Approved,Personal / Vacation
+LV00013,EMP0002,Sales,2025-02-12,Sick Leave,1.0,Approved,Medical
+LV00014,EMP0002,Sales,2025-02-18,Earned Leave,1.0,Approved,Personal / Vacation
+LV00015,EMP0002,Sales,2025-03-05,Earned Leave,1.0,Approved,Personal / Vacation
+LV00016,EMP0002,Sales,2025-03-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV00017,EMP0002,Sales,2025-05-19,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV00018,EMP0002,Sales,2025-09-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV00019,EMP0003,Operations,2025-02-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV00020,EMP0003,Operations,2025-02-07,Sick Leave,1.0,Approved,Medical
+LV00021,EMP0003,Operations,2025-05-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV00022,EMP0003,Operations,2025-09-24,Sick Leave,1.0,Rejected,Medical
+LV00023,EMP0003,Operations,2025-09-30,Sick Leave,1.0,Approved,Medical
+LV00024,EMP0003,Operations,2025-10-15,Sick Leave,1.0,Approved,Medical
+LV00025,EMP0003,Operations,2025-11-03,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV00026,EMP0003,Operations,2025-12-16,Sick Leave,1.0,Approved,Medical
+LV00027,EMP0004,Engineering,2025-01-27,Earned Leave,1.0,Rejected,Personal / Vacation
+LV00028,EMP0004,Engineering,2025-01-29,Sick Leave,1.0,Approved,Medical
+LV00029,EMP0004,Engineering,2025-02-28,Earned Leave,1.0,Approved,Personal / Vacation
+LV00030,EMP0004,Engineering,2025-04-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV00031,EMP0004,Engineering,2025-08-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV00032,EMP0004,Engineering,2025-08-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV00033,EMP0004,Engineering,2025-09-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV00034,EMP0004,Engineering,2025-09-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV00035,EMP0004,Engineering,2025-10-10,Sick Leave,1.0,Approved,Medical
+LV00036,EMP0005,Engineering,2025-04-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV00037,EMP0005,Engineering,2025-07-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV00038,EMP0005,Engineering,2025-07-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV00039,EMP0005,Engineering,2025-08-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00040,EMP0005,Engineering,2025-09-03,Sick Leave,1.0,Approved,Medical
+LV00041,EMP0005,Engineering,2025-09-30,Sick Leave,1.0,Approved,Medical
+LV00042,EMP0005,Engineering,2025-10-14,Sick Leave,1.0,Approved,Medical
+LV00043,EMP0006,Operations,2025-01-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV00044,EMP0006,Operations,2025-06-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV00045,EMP0006,Operations,2025-07-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00046,EMP0006,Operations,2025-07-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV00047,EMP0006,Operations,2025-08-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV00048,EMP0006,Operations,2025-08-18,Sick Leave,1.0,Approved,Medical
+LV00049,EMP0006,Operations,2025-09-05,Sick Leave,1.0,Pending,Medical
+LV00050,EMP0006,Operations,2025-09-25,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00051,EMP0006,Operations,2025-11-13,Sick Leave,1.0,Approved,Medical
+LV00052,EMP0006,Operations,2025-11-28,Sick Leave,1.0,Approved,Medical
+LV00053,EMP0007,Operations,2025-05-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV00054,EMP0007,Operations,2025-09-24,Sick Leave,1.0,Approved,Medical
+LV00055,EMP0008,Operations,2025-01-02,Earned Leave,1.0,Approved,Personal / Vacation
+LV00056,EMP0008,Operations,2025-01-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV00057,EMP0008,Operations,2025-02-20,Sick Leave,1.0,Approved,Medical
+LV00058,EMP0008,Operations,2025-03-05,Sick Leave,1.0,Approved,Medical
+LV00059,EMP0008,Operations,2025-04-07,Sick Leave,1.0,Approved,Medical
+LV00060,EMP0008,Operations,2025-04-21,Casual Leave,1.0,Pending,Personal / Vacation
+LV00061,EMP0008,Operations,2025-04-25,Sick Leave,1.0,Approved,Medical
+LV00062,EMP0008,Operations,2025-05-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV00063,EMP0008,Operations,2025-06-03,Earned Leave,1.0,Pending,Personal / Vacation
+LV00064,EMP0008,Operations,2025-06-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV00065,EMP0008,Operations,2025-07-24,Sick Leave,1.0,Approved,Medical
+LV00066,EMP0008,Operations,2025-08-28,Casual Leave,1.0,Pending,Personal / Vacation
+LV00067,EMP0008,Operations,2025-10-03,Sick Leave,1.0,Approved,Medical
+LV00068,EMP0008,Operations,2025-10-27,Sick Leave,1.0,Pending,Medical
+LV00069,EMP0009,HR,2025-06-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00070,EMP0009,HR,2025-07-09,Sick Leave,1.0,Approved,Medical
+LV00071,EMP0009,HR,2025-08-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV00072,EMP0009,HR,2025-10-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00073,EMP0009,HR,2025-11-12,Sick Leave,1.0,Approved,Medical
+LV00074,EMP0010,Sales,2025-02-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV00075,EMP0010,Sales,2025-09-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV00076,EMP0010,Sales,2025-10-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV00077,EMP0010,Sales,2025-11-28,Earned Leave,1.0,Approved,Personal / Vacation
+LV00078,EMP0010,Sales,2025-12-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV00079,EMP0011,Engineering,2025-01-16,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00080,EMP0011,Engineering,2025-08-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV00081,EMP0011,Engineering,2025-10-01,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00082,EMP0011,Engineering,2025-11-05,Casual Leave,1.0,Pending,Personal / Vacation
+LV00083,EMP0011,Engineering,2025-11-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV00084,EMP0012,Finance,2025-03-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV00085,EMP0012,Finance,2025-04-04,Earned Leave,1.0,Approved,Personal / Vacation
+LV00086,EMP0012,Finance,2025-08-14,Sick Leave,1.0,Approved,Medical
+LV00087,EMP0013,Engineering,2025-02-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV00088,EMP0013,Engineering,2025-03-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV00089,EMP0013,Engineering,2025-05-28,Sick Leave,1.0,Approved,Medical
+LV00090,EMP0013,Engineering,2025-08-28,Sick Leave,1.0,Approved,Medical
+LV00091,EMP0013,Engineering,2025-09-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV00092,EMP0013,Engineering,2025-12-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV00093,EMP0014,Operations,2025-01-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV00094,EMP0014,Operations,2025-01-30,Sick Leave,1.0,Approved,Medical
+LV00095,EMP0014,Operations,2025-02-17,Sick Leave,1.0,Approved,Medical
+LV00096,EMP0014,Operations,2025-03-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV00097,EMP0014,Operations,2025-03-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00098,EMP0014,Operations,2025-05-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV00099,EMP0014,Operations,2025-06-19,Earned Leave,1.0,Rejected,Personal / Vacation
+LV00100,EMP0014,Operations,2025-06-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV00101,EMP0014,Operations,2025-07-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV00102,EMP0014,Operations,2025-07-30,Casual Leave,1.0,Pending,Personal / Vacation
+LV00103,EMP0014,Operations,2025-08-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00104,EMP0014,Operations,2025-09-05,Sick Leave,1.0,Approved,Medical
+LV00105,EMP0014,Operations,2025-09-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV00106,EMP0014,Operations,2025-09-11,Sick Leave,1.0,Approved,Medical
+LV00107,EMP0014,Operations,2025-09-18,Sick Leave,1.0,Approved,Medical
+LV00108,EMP0014,Operations,2025-09-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV00109,EMP0014,Operations,2025-10-22,Earned Leave,1.0,Approved,Personal / Vacation
+LV00110,EMP0014,Operations,2025-11-07,Earned Leave,1.0,Rejected,Personal / Vacation
+LV00111,EMP0014,Operations,2025-11-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV00112,EMP0014,Operations,2025-12-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV00113,EMP0014,Operations,2025-12-30,Sick Leave,1.0,Approved,Medical
+LV00114,EMP0015,Sales,2025-01-09,Sick Leave,1.0,Approved,Medical
+LV00115,EMP0015,Sales,2025-04-01,Sick Leave,1.0,Approved,Medical
+LV00116,EMP0015,Sales,2025-04-16,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00117,EMP0015,Sales,2025-04-22,Earned Leave,1.0,Approved,Personal / Vacation
+LV00118,EMP0015,Sales,2025-04-25,Sick Leave,1.0,Approved,Medical
+LV00119,EMP0015,Sales,2025-05-06,Sick Leave,1.0,Approved,Medical
+LV00120,EMP0015,Sales,2025-06-19,Earned Leave,1.0,Approved,Personal / Vacation
+LV00121,EMP0015,Sales,2025-06-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV00122,EMP0015,Sales,2025-07-11,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV00123,EMP0015,Sales,2025-07-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV00124,EMP0015,Sales,2025-07-30,Sick Leave,1.0,Approved,Medical
+LV00125,EMP0015,Sales,2025-09-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV00126,EMP0015,Sales,2025-10-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV00127,EMP0015,Sales,2025-10-08,Casual Leave,1.0,Pending,Personal / Vacation
+LV00128,EMP0015,Sales,2025-10-23,Sick Leave,1.0,Approved,Medical
+LV00129,EMP0015,Sales,2025-10-31,Sick Leave,1.0,Approved,Medical
+LV00130,EMP0015,Sales,2025-11-10,Sick Leave,1.0,Approved,Medical
+LV00131,EMP0016,Engineering,2025-01-08,Sick Leave,1.0,Approved,Medical
+LV00132,EMP0016,Engineering,2025-02-28,Sick Leave,1.0,Approved,Medical
+LV00133,EMP0016,Engineering,2025-10-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV00134,EMP0016,Engineering,2025-10-22,Casual Leave,1.0,Pending,Personal / Vacation
+LV00135,EMP0017,Sales,2025-01-23,Sick Leave,1.0,Pending,Medical
+LV00136,EMP0017,Sales,2025-04-11,Sick Leave,1.0,Approved,Medical
+LV00137,EMP0017,Sales,2025-04-14,Sick Leave,1.0,Approved,Medical
+LV00138,EMP0017,Sales,2025-05-19,Sick Leave,1.0,Approved,Medical
+LV00139,EMP0017,Sales,2025-06-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00140,EMP0017,Sales,2025-06-27,Sick Leave,1.0,Approved,Medical
+LV00141,EMP0017,Sales,2025-07-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00142,EMP0017,Sales,2025-10-29,Sick Leave,1.0,Approved,Medical
+LV00143,EMP0017,Sales,2025-11-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV00144,EMP0017,Sales,2025-11-07,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV00145,EMP0017,Sales,2025-12-05,Sick Leave,1.0,Pending,Medical
+LV00146,EMP0018,Customer Support,2025-02-10,Sick Leave,1.0,Pending,Medical
+LV00147,EMP0018,Customer Support,2025-02-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV00148,EMP0018,Customer Support,2025-02-26,Sick Leave,1.0,Approved,Medical
+LV00149,EMP0018,Customer Support,2025-03-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV00150,EMP0018,Customer Support,2025-03-12,Sick Leave,1.0,Approved,Medical
+LV00151,EMP0018,Customer Support,2025-06-16,Sick Leave,1.0,Pending,Medical
+LV00152,EMP0018,Customer Support,2025-06-17,Sick Leave,1.0,Approved,Medical
+LV00153,EMP0018,Customer Support,2025-07-02,Sick Leave,1.0,Approved,Medical
+LV00154,EMP0018,Customer Support,2025-10-01,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00155,EMP0018,Customer Support,2025-11-10,Sick Leave,1.0,Approved,Medical
+LV00156,EMP0018,Customer Support,2025-11-14,Sick Leave,1.0,Approved,Medical
+LV00157,EMP0018,Customer Support,2025-12-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV00158,EMP0019,Engineering,2025-03-25,Sick Leave,1.0,Approved,Medical
+LV00159,EMP0019,Engineering,2025-07-08,Sick Leave,1.0,Pending,Medical
+LV00160,EMP0019,Engineering,2025-12-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV00161,EMP0019,Engineering,2025-12-09,Earned Leave,1.0,Approved,Personal / Vacation
+LV00162,EMP0020,Customer Support,2025-02-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00163,EMP0020,Customer Support,2025-02-17,Sick Leave,1.0,Approved,Medical
+LV00164,EMP0020,Customer Support,2025-02-19,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00165,EMP0020,Customer Support,2025-02-26,Casual Leave,1.0,Pending,Personal / Vacation
+LV00166,EMP0020,Customer Support,2025-03-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV00167,EMP0020,Customer Support,2025-03-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV00168,EMP0020,Customer Support,2025-04-08,Sick Leave,1.0,Approved,Medical
+LV00169,EMP0020,Customer Support,2025-05-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV00170,EMP0020,Customer Support,2025-06-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00171,EMP0020,Customer Support,2025-06-19,Sick Leave,1.0,Approved,Medical
+LV00172,EMP0020,Customer Support,2025-06-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV00173,EMP0020,Customer Support,2025-07-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV00174,EMP0020,Customer Support,2025-07-15,Sick Leave,1.0,Approved,Medical
+LV00175,EMP0020,Customer Support,2025-07-17,Sick Leave,1.0,Pending,Medical
+LV00176,EMP0020,Customer Support,2025-07-23,Sick Leave,1.0,Approved,Medical
+LV00177,EMP0020,Customer Support,2025-07-28,Casual Leave,1.0,Rejected,Personal / Vacation
+LV00178,EMP0020,Customer Support,2025-08-05,Earned Leave,1.0,Approved,Personal / Vacation
+LV00179,EMP0020,Customer Support,2025-09-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV00180,EMP0020,Customer Support,2025-09-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV00181,EMP0020,Customer Support,2025-09-23,Sick Leave,1.0,Approved,Medical
+LV00182,EMP0020,Customer Support,2025-09-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00183,EMP0020,Customer Support,2025-11-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV00184,EMP0020,Customer Support,2025-11-28,Earned Leave,1.0,Pending,Personal / Vacation
+LV00185,EMP0020,Customer Support,2025-12-19,Earned Leave,1.0,Approved,Personal / Vacation
+LV00186,EMP0020,Customer Support,2025-12-30,Sick Leave,1.0,Approved,Medical
+LV00187,EMP0021,HR,2025-01-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV00188,EMP0021,HR,2025-02-26,Casual Leave,1.0,Pending,Personal / Vacation
+LV00189,EMP0021,HR,2025-03-24,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00190,EMP0021,HR,2025-04-02,Sick Leave,1.0,Approved,Medical
+LV00191,EMP0021,HR,2025-05-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV00192,EMP0021,HR,2025-06-24,Sick Leave,1.0,Approved,Medical
+LV00193,EMP0021,HR,2025-07-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00194,EMP0021,HR,2025-08-20,Sick Leave,1.0,Approved,Medical
+LV00195,EMP0021,HR,2025-12-02,Earned Leave,1.0,Approved,Personal / Vacation
+LV00196,EMP0022,Engineering,2025-01-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV00197,EMP0022,Engineering,2025-03-24,Sick Leave,1.0,Rejected,Medical
+LV00198,EMP0022,Engineering,2025-08-01,Earned Leave,1.0,Pending,Personal / Vacation
+LV00199,EMP0022,Engineering,2025-08-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00200,EMP0022,Engineering,2025-08-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV00201,EMP0022,Engineering,2025-08-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV00202,EMP0022,Engineering,2025-10-08,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00203,EMP0023,Sales,2025-01-09,Sick Leave,1.0,Approved,Medical
+LV00204,EMP0023,Sales,2025-02-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV00205,EMP0023,Sales,2025-03-20,Casual Leave,1.0,Rejected,Personal / Vacation
+LV00206,EMP0023,Sales,2025-06-09,Sick Leave,1.0,Approved,Medical
+LV00207,EMP0023,Sales,2025-06-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV00208,EMP0023,Sales,2025-07-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV00209,EMP0023,Sales,2025-07-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV00210,EMP0023,Sales,2025-10-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV00211,EMP0023,Sales,2025-11-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV00212,EMP0023,Sales,2025-11-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV00213,EMP0023,Sales,2025-12-01,Sick Leave,1.0,Approved,Medical
+LV00214,EMP0023,Sales,2025-12-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV00215,EMP0023,Sales,2025-12-12,Sick Leave,1.0,Pending,Medical
+LV00216,EMP0023,Sales,2025-12-18,Earned Leave,1.0,Approved,Personal / Vacation
+LV00217,EMP0024,Engineering,2025-02-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV00218,EMP0024,Engineering,2025-04-03,Earned Leave,1.0,Pending,Personal / Vacation
+LV00219,EMP0024,Engineering,2025-04-11,Sick Leave,1.0,Approved,Medical
+LV00220,EMP0024,Engineering,2025-04-28,Sick Leave,1.0,Approved,Medical
+LV00221,EMP0024,Engineering,2025-06-09,Sick Leave,1.0,Approved,Medical
+LV00222,EMP0024,Engineering,2025-06-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV00223,EMP0024,Engineering,2025-06-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV00224,EMP0024,Engineering,2025-11-17,Sick Leave,1.0,Approved,Medical
+LV00225,EMP0024,Engineering,2025-12-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV00226,EMP0024,Engineering,2025-12-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV00227,EMP0024,Engineering,2025-12-22,Sick Leave,1.0,Approved,Medical
+LV00228,EMP0025,Engineering,2025-03-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV00229,EMP0025,Engineering,2025-06-02,Sick Leave,1.0,Approved,Medical
+LV00230,EMP0025,Engineering,2025-07-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV00231,EMP0026,Engineering,2025-02-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00232,EMP0027,Operations,2025-04-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV00233,EMP0027,Operations,2025-09-03,Sick Leave,1.0,Pending,Medical
+LV00234,EMP0027,Operations,2025-10-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV00235,EMP0027,Operations,2025-11-05,Sick Leave,1.0,Approved,Medical
+LV00236,EMP0027,Operations,2025-12-15,Earned Leave,1.0,Approved,Personal / Vacation
+LV00237,EMP0027,Operations,2025-12-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00238,EMP0028,Customer Support,2025-01-28,Sick Leave,1.0,Approved,Medical
+LV00239,EMP0028,Customer Support,2025-03-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV00240,EMP0028,Customer Support,2025-09-30,Sick Leave,1.0,Approved,Medical
+LV00241,EMP0028,Customer Support,2025-10-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00242,EMP0028,Customer Support,2025-11-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV00243,EMP0028,Customer Support,2025-11-28,Sick Leave,1.0,Approved,Medical
+LV00244,EMP0029,Engineering,2025-01-13,Sick Leave,1.0,Approved,Medical
+LV00245,EMP0029,Engineering,2025-01-27,Casual Leave,1.0,Pending,Personal / Vacation
+LV00246,EMP0029,Engineering,2025-03-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV00247,EMP0029,Engineering,2025-04-30,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00248,EMP0029,Engineering,2025-06-02,Sick Leave,1.0,Approved,Medical
+LV00249,EMP0029,Engineering,2025-06-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00250,EMP0029,Engineering,2025-08-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV00251,EMP0029,Engineering,2025-09-03,Sick Leave,1.0,Approved,Medical
+LV00252,EMP0029,Engineering,2025-09-09,Sick Leave,1.0,Pending,Medical
+LV00253,EMP0029,Engineering,2025-10-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV00254,EMP0029,Engineering,2025-10-29,Sick Leave,1.0,Approved,Medical
+LV00255,EMP0029,Engineering,2025-11-05,Sick Leave,1.0,Approved,Medical
+LV00256,EMP0029,Engineering,2025-11-14,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00257,EMP0029,Engineering,2025-11-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV00258,EMP0029,Engineering,2025-11-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV00259,EMP0029,Engineering,2025-12-09,Earned Leave,1.0,Approved,Personal / Vacation
+LV00260,EMP0030,Sales,2025-01-13,Sick Leave,1.0,Approved,Medical
+LV00261,EMP0030,Sales,2025-04-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00262,EMP0030,Sales,2025-05-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV00263,EMP0030,Sales,2025-05-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV00264,EMP0030,Sales,2025-06-20,Casual Leave,1.0,Pending,Personal / Vacation
+LV00265,EMP0030,Sales,2025-06-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00266,EMP0030,Sales,2025-08-06,Sick Leave,1.0,Approved,Medical
+LV00267,EMP0030,Sales,2025-09-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV00268,EMP0030,Sales,2025-11-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00269,EMP0031,Engineering,2025-04-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV00270,EMP0031,Engineering,2025-08-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV00271,EMP0031,Engineering,2025-10-08,Sick Leave,1.0,Pending,Medical
+LV00272,EMP0032,Engineering,2025-02-14,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00273,EMP0032,Engineering,2025-05-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV00274,EMP0032,Engineering,2025-06-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV00275,EMP0032,Engineering,2025-09-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV00276,EMP0032,Engineering,2025-10-23,Earned Leave,1.0,Approved,Personal / Vacation
+LV00277,EMP0032,Engineering,2025-10-27,Sick Leave,1.0,Pending,Medical
+LV00278,EMP0032,Engineering,2025-12-24,Sick Leave,1.0,Approved,Medical
+LV00279,EMP0033,Engineering,2025-03-28,Sick Leave,1.0,Approved,Medical
+LV00280,EMP0033,Engineering,2025-06-17,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV00281,EMP0033,Engineering,2025-09-30,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00282,EMP0033,Engineering,2025-11-24,Sick Leave,1.0,Approved,Medical
+LV00283,EMP0034,Operations,2025-01-30,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00284,EMP0034,Operations,2025-02-12,Sick Leave,1.0,Approved,Medical
+LV00285,EMP0034,Operations,2025-03-28,Casual Leave,1.0,Pending,Personal / Vacation
+LV00286,EMP0034,Operations,2025-05-13,Sick Leave,1.0,Approved,Medical
+LV00287,EMP0034,Operations,2025-05-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV00288,EMP0034,Operations,2025-06-02,Earned Leave,1.0,Approved,Personal / Vacation
+LV00289,EMP0034,Operations,2025-06-06,Sick Leave,1.0,Approved,Medical
+LV00290,EMP0034,Operations,2025-07-08,Sick Leave,1.0,Approved,Medical
+LV00291,EMP0034,Operations,2025-08-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV00292,EMP0034,Operations,2025-08-29,Casual Leave,1.0,Pending,Personal / Vacation
+LV00293,EMP0034,Operations,2025-11-07,Sick Leave,1.0,Approved,Medical
+LV00294,EMP0035,Customer Support,2025-02-10,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00295,EMP0035,Customer Support,2025-02-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV00296,EMP0035,Customer Support,2025-04-02,Earned Leave,1.0,Approved,Personal / Vacation
+LV00297,EMP0035,Customer Support,2025-04-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV00298,EMP0035,Customer Support,2025-05-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV00299,EMP0035,Customer Support,2025-09-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00300,EMP0035,Customer Support,2025-09-22,Earned Leave,1.0,Approved,Personal / Vacation
+LV00301,EMP0035,Customer Support,2025-11-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV00302,EMP0035,Customer Support,2025-12-18,Earned Leave,1.0,Approved,Personal / Vacation
+LV00303,EMP0035,Customer Support,2025-12-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV00304,EMP0036,Sales,2025-01-08,Earned Leave,1.0,Pending,Personal / Vacation
+LV00305,EMP0036,Sales,2025-01-13,Earned Leave,1.0,Approved,Personal / Vacation
+LV00306,EMP0036,Sales,2025-01-21,Sick Leave,1.0,Approved,Medical
+LV00307,EMP0036,Sales,2025-02-04,Sick Leave,1.0,Approved,Medical
+LV00308,EMP0036,Sales,2025-02-21,Earned Leave,1.0,Approved,Personal / Vacation
+LV00309,EMP0036,Sales,2025-03-18,Sick Leave,1.0,Approved,Medical
+LV00310,EMP0036,Sales,2025-04-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV00311,EMP0036,Sales,2025-04-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV00312,EMP0036,Sales,2025-05-22,Sick Leave,1.0,Approved,Medical
+LV00313,EMP0036,Sales,2025-06-03,Sick Leave,1.0,Approved,Medical
+LV00314,EMP0036,Sales,2025-07-14,Earned Leave,1.0,Approved,Personal / Vacation
+LV00315,EMP0036,Sales,2025-07-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV00316,EMP0036,Sales,2025-10-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV00317,EMP0036,Sales,2025-11-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV00318,EMP0036,Sales,2025-11-28,Casual Leave,1.0,Pending,Personal / Vacation
+LV00319,EMP0036,Sales,2025-12-30,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00320,EMP0037,Customer Support,2025-01-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV00321,EMP0037,Customer Support,2025-03-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV00322,EMP0037,Customer Support,2025-04-10,Casual Leave,1.0,Rejected,Personal / Vacation
+LV00323,EMP0037,Customer Support,2025-04-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV00324,EMP0037,Customer Support,2025-06-04,Sick Leave,1.0,Pending,Medical
+LV00325,EMP0037,Customer Support,2025-07-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV00326,EMP0037,Customer Support,2025-07-16,Sick Leave,1.0,Approved,Medical
+LV00327,EMP0037,Customer Support,2025-09-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV00328,EMP0037,Customer Support,2025-11-18,Sick Leave,1.0,Approved,Medical
+LV00329,EMP0038,Customer Support,2025-01-06,Sick Leave,1.0,Pending,Medical
+LV00330,EMP0038,Customer Support,2025-01-10,Sick Leave,1.0,Approved,Medical
+LV00331,EMP0038,Customer Support,2025-01-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV00332,EMP0038,Customer Support,2025-03-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV00333,EMP0038,Customer Support,2025-03-11,Sick Leave,1.0,Approved,Medical
+LV00334,EMP0038,Customer Support,2025-03-24,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00335,EMP0038,Customer Support,2025-05-14,Earned Leave,1.0,Approved,Personal / Vacation
+LV00336,EMP0038,Customer Support,2025-05-15,Sick Leave,1.0,Approved,Medical
+LV00337,EMP0038,Customer Support,2025-05-29,Sick Leave,1.0,Approved,Medical
+LV00338,EMP0038,Customer Support,2025-06-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00339,EMP0038,Customer Support,2025-07-04,Sick Leave,1.0,Approved,Medical
+LV00340,EMP0038,Customer Support,2025-07-07,Sick Leave,1.0,Approved,Medical
+LV00341,EMP0038,Customer Support,2025-07-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV00342,EMP0038,Customer Support,2025-07-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV00343,EMP0038,Customer Support,2025-08-04,Sick Leave,1.0,Approved,Medical
+LV00344,EMP0038,Customer Support,2025-08-05,Sick Leave,1.0,Pending,Medical
+LV00345,EMP0038,Customer Support,2025-08-18,Sick Leave,1.0,Rejected,Medical
+LV00346,EMP0038,Customer Support,2025-09-15,Sick Leave,1.0,Approved,Medical
+LV00347,EMP0038,Customer Support,2025-09-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV00348,EMP0038,Customer Support,2025-11-10,Sick Leave,1.0,Approved,Medical
+LV00349,EMP0038,Customer Support,2025-11-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV00350,EMP0038,Customer Support,2025-11-28,Sick Leave,1.0,Approved,Medical
+LV00351,EMP0038,Customer Support,2025-12-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV00352,EMP0038,Customer Support,2025-12-18,Sick Leave,1.0,Approved,Medical
+LV00353,EMP0038,Customer Support,2025-12-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV00354,EMP0039,Operations,2025-01-21,Earned Leave,1.0,Approved,Personal / Vacation
+LV00355,EMP0039,Operations,2025-03-10,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00356,EMP0039,Operations,2025-04-04,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00357,EMP0039,Operations,2025-06-26,Sick Leave,1.0,Rejected,Medical
+LV00358,EMP0039,Operations,2025-08-21,Sick Leave,1.0,Approved,Medical
+LV00359,EMP0039,Operations,2025-09-01,Sick Leave,1.0,Approved,Medical
+LV00360,EMP0039,Operations,2025-09-18,Casual Leave,1.0,Rejected,Personal / Vacation
+LV00361,EMP0039,Operations,2025-09-19,Sick Leave,1.0,Approved,Medical
+LV00362,EMP0039,Operations,2025-09-29,Sick Leave,1.0,Approved,Medical
+LV00363,EMP0039,Operations,2025-12-09,Sick Leave,1.0,Approved,Medical
+LV00364,EMP0039,Operations,2025-12-15,Sick Leave,1.0,Approved,Medical
+LV00365,EMP0039,Operations,2025-12-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV00366,EMP0040,Sales,2025-02-06,Earned Leave,1.0,Rejected,Personal / Vacation
+LV00367,EMP0040,Sales,2025-04-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV00368,EMP0040,Sales,2025-04-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV00369,EMP0040,Sales,2025-06-30,Sick Leave,1.0,Approved,Medical
+LV00370,EMP0041,Engineering,2025-01-03,Sick Leave,1.0,Approved,Medical
+LV00371,EMP0041,Engineering,2025-01-10,Sick Leave,1.0,Approved,Medical
+LV00372,EMP0041,Engineering,2025-04-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV00373,EMP0041,Engineering,2025-06-17,Sick Leave,1.0,Approved,Medical
+LV00374,EMP0041,Engineering,2025-10-03,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00375,EMP0041,Engineering,2025-11-05,Earned Leave,1.0,Pending,Personal / Vacation
+LV00376,EMP0041,Engineering,2025-11-10,Sick Leave,1.0,Approved,Medical
+LV00377,EMP0041,Engineering,2025-12-17,Sick Leave,1.0,Approved,Medical
+LV00378,EMP0042,Sales,2025-02-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV00379,EMP0042,Sales,2025-03-24,Sick Leave,1.0,Approved,Medical
+LV00380,EMP0042,Sales,2025-03-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV00381,EMP0042,Sales,2025-07-01,Sick Leave,1.0,Approved,Medical
+LV00382,EMP0042,Sales,2025-10-07,Sick Leave,1.0,Approved,Medical
+LV00383,EMP0042,Sales,2025-11-25,Sick Leave,1.0,Approved,Medical
+LV00384,EMP0042,Sales,2025-11-28,Sick Leave,1.0,Pending,Medical
+LV00385,EMP0043,Finance,2025-01-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV00386,EMP0043,Finance,2025-02-06,Sick Leave,1.0,Rejected,Medical
+LV00387,EMP0043,Finance,2025-03-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV00388,EMP0043,Finance,2025-08-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV00389,EMP0043,Finance,2025-11-20,Sick Leave,1.0,Approved,Medical
+LV00390,EMP0044,Customer Support,2025-01-29,Casual Leave,1.0,Rejected,Personal / Vacation
+LV00391,EMP0044,Customer Support,2025-06-24,Sick Leave,1.0,Approved,Medical
+LV00392,EMP0044,Customer Support,2025-09-19,Sick Leave,1.0,Approved,Medical
+LV00393,EMP0044,Customer Support,2025-10-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV00394,EMP0044,Customer Support,2025-12-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00395,EMP0044,Customer Support,2025-12-09,Earned Leave,1.0,Approved,Personal / Vacation
+LV00396,EMP0045,Sales,2025-01-10,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00397,EMP0045,Sales,2025-02-12,Sick Leave,1.0,Approved,Medical
+LV00398,EMP0045,Sales,2025-03-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV00399,EMP0045,Sales,2025-04-15,Sick Leave,1.0,Rejected,Medical
+LV00400,EMP0045,Sales,2025-05-20,Casual Leave,1.0,Pending,Personal / Vacation
+LV00401,EMP0045,Sales,2025-06-03,Sick Leave,1.0,Rejected,Medical
+LV00402,EMP0045,Sales,2025-07-11,Sick Leave,1.0,Approved,Medical
+LV00403,EMP0045,Sales,2025-08-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV00404,EMP0045,Sales,2025-09-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV00405,EMP0045,Sales,2025-09-16,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00406,EMP0045,Sales,2025-10-08,Sick Leave,1.0,Approved,Medical
+LV00407,EMP0045,Sales,2025-10-13,Earned Leave,1.0,Approved,Personal / Vacation
+LV00408,EMP0045,Sales,2025-12-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV00409,EMP0045,Sales,2025-12-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV00410,EMP0046,Engineering,2025-02-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00411,EMP0046,Engineering,2025-07-24,Sick Leave,1.0,Approved,Medical
+LV00412,EMP0046,Engineering,2025-08-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV00413,EMP0046,Engineering,2025-09-12,Sick Leave,1.0,Approved,Medical
+LV00414,EMP0046,Engineering,2025-10-17,Casual Leave,1.0,Pending,Personal / Vacation
+LV00415,EMP0047,Operations,2025-03-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV00416,EMP0047,Operations,2025-06-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV00417,EMP0047,Operations,2025-06-17,Sick Leave,1.0,Approved,Medical
+LV00418,EMP0047,Operations,2025-08-04,Sick Leave,1.0,Approved,Medical
+LV00419,EMP0047,Operations,2025-10-01,Sick Leave,1.0,Approved,Medical
+LV00420,EMP0048,Engineering,2025-02-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV00421,EMP0048,Engineering,2025-03-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV00422,EMP0048,Engineering,2025-03-06,Sick Leave,1.0,Approved,Medical
+LV00423,EMP0048,Engineering,2025-06-02,Casual Leave,1.0,Approved,Personal / Vacation
+LV00424,EMP0048,Engineering,2025-06-23,Sick Leave,1.0,Approved,Medical
+LV00425,EMP0048,Engineering,2025-07-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV00426,EMP0048,Engineering,2025-10-28,Casual Leave,1.0,Rejected,Personal / Vacation
+LV00427,EMP0048,Engineering,2025-11-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV00428,EMP0048,Engineering,2025-12-01,Unpaid Leave,1.0,Rejected,Personal / Vacation
+LV00429,EMP0048,Engineering,2025-12-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV00430,EMP0048,Engineering,2025-12-17,Sick Leave,1.0,Approved,Medical
+LV00431,EMP0049,Engineering,2025-01-07,Sick Leave,1.0,Approved,Medical
+LV00432,EMP0049,Engineering,2025-03-06,Sick Leave,1.0,Approved,Medical
+LV00433,EMP0049,Engineering,2025-06-23,Sick Leave,1.0,Approved,Medical
+LV00434,EMP0049,Engineering,2025-07-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV00435,EMP0049,Engineering,2025-08-11,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00436,EMP0049,Engineering,2025-09-24,Casual Leave,1.0,Pending,Personal / Vacation
+LV00437,EMP0049,Engineering,2025-10-27,Sick Leave,1.0,Approved,Medical
+LV00438,EMP0049,Engineering,2025-11-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00439,EMP0050,Operations,2025-01-15,Earned Leave,1.0,Approved,Personal / Vacation
+LV00440,EMP0050,Operations,2025-01-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV00441,EMP0050,Operations,2025-02-27,Casual Leave,1.0,Pending,Personal / Vacation
+LV00442,EMP0050,Operations,2025-03-21,Sick Leave,1.0,Approved,Medical
+LV00443,EMP0050,Operations,2025-05-28,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV00444,EMP0050,Operations,2025-06-16,Sick Leave,1.0,Approved,Medical
+LV00445,EMP0050,Operations,2025-07-25,Sick Leave,1.0,Pending,Medical
+LV00446,EMP0050,Operations,2025-08-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV00447,EMP0050,Operations,2025-09-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV00448,EMP0050,Operations,2025-09-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV00449,EMP0050,Operations,2025-09-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00450,EMP0050,Operations,2025-11-28,Earned Leave,1.0,Approved,Personal / Vacation
+LV00451,EMP0050,Operations,2025-12-01,Sick Leave,1.0,Approved,Medical
+LV00452,EMP0050,Operations,2025-12-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00453,EMP0050,Operations,2025-12-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV00454,EMP0051,Engineering,2025-01-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV00455,EMP0051,Engineering,2025-03-04,Sick Leave,1.0,Pending,Medical
+LV00456,EMP0051,Engineering,2025-04-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV00457,EMP0051,Engineering,2025-05-14,Earned Leave,1.0,Approved,Personal / Vacation
+LV00458,EMP0051,Engineering,2025-07-16,Casual Leave,1.0,Pending,Personal / Vacation
+LV00459,EMP0051,Engineering,2025-08-04,Earned Leave,1.0,Rejected,Personal / Vacation
+LV00460,EMP0051,Engineering,2025-08-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV00461,EMP0051,Engineering,2025-08-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV00462,EMP0051,Engineering,2025-11-04,Sick Leave,1.0,Approved,Medical
+LV00463,EMP0051,Engineering,2025-11-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV00464,EMP0051,Engineering,2025-11-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV00465,EMP0051,Engineering,2025-12-03,Sick Leave,1.0,Approved,Medical
+LV00466,EMP0051,Engineering,2025-12-19,Sick Leave,1.0,Approved,Medical
+LV00467,EMP0051,Engineering,2025-12-24,Sick Leave,1.0,Approved,Medical
+LV00468,EMP0052,Sales,2025-01-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV00469,EMP0052,Sales,2025-01-20,Sick Leave,1.0,Approved,Medical
+LV00470,EMP0052,Sales,2025-03-27,Earned Leave,1.0,Rejected,Personal / Vacation
+LV00471,EMP0052,Sales,2025-04-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV00472,EMP0052,Sales,2025-04-16,Sick Leave,1.0,Approved,Medical
+LV00473,EMP0052,Sales,2025-05-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV00474,EMP0052,Sales,2025-05-21,Sick Leave,1.0,Approved,Medical
+LV00475,EMP0052,Sales,2025-06-24,Sick Leave,1.0,Approved,Medical
+LV00476,EMP0052,Sales,2025-06-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV00477,EMP0052,Sales,2025-07-31,Casual Leave,1.0,Approved,Personal / Vacation
+LV00478,EMP0052,Sales,2025-08-19,Sick Leave,1.0,Approved,Medical
+LV00479,EMP0052,Sales,2025-09-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV00480,EMP0052,Sales,2025-09-05,Sick Leave,1.0,Rejected,Medical
+LV00481,EMP0052,Sales,2025-09-15,Casual Leave,1.0,Pending,Personal / Vacation
+LV00482,EMP0052,Sales,2025-09-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV00483,EMP0052,Sales,2025-11-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00484,EMP0052,Sales,2025-12-26,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00485,EMP0053,Engineering,2025-05-15,Sick Leave,1.0,Approved,Medical
+LV00486,EMP0053,Engineering,2025-05-19,Sick Leave,1.0,Pending,Medical
+LV00487,EMP0053,Engineering,2025-08-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00488,EMP0054,Engineering,2025-01-06,Sick Leave,1.0,Approved,Medical
+LV00489,EMP0054,Engineering,2025-03-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00490,EMP0054,Engineering,2025-03-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV00491,EMP0054,Engineering,2025-05-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV00492,EMP0054,Engineering,2025-05-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV00493,EMP0055,Operations,2025-01-17,Sick Leave,1.0,Rejected,Medical
+LV00494,EMP0055,Operations,2025-01-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV00495,EMP0055,Operations,2025-01-29,Sick Leave,1.0,Approved,Medical
+LV00496,EMP0055,Operations,2025-01-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV00497,EMP0055,Operations,2025-02-17,Sick Leave,1.0,Approved,Medical
+LV00498,EMP0055,Operations,2025-03-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV00499,EMP0055,Operations,2025-03-20,Sick Leave,1.0,Approved,Medical
+LV00500,EMP0055,Operations,2025-04-03,Sick Leave,1.0,Approved,Medical
+LV00501,EMP0055,Operations,2025-05-13,Earned Leave,1.0,Approved,Personal / Vacation
+LV00502,EMP0055,Operations,2025-05-30,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00503,EMP0055,Operations,2025-06-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00504,EMP0055,Operations,2025-07-02,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00505,EMP0055,Operations,2025-07-15,Sick Leave,1.0,Approved,Medical
+LV00506,EMP0055,Operations,2025-07-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV00507,EMP0055,Operations,2025-07-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV00508,EMP0055,Operations,2025-08-05,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00509,EMP0055,Operations,2025-08-11,Sick Leave,1.0,Approved,Medical
+LV00510,EMP0055,Operations,2025-08-18,Sick Leave,1.0,Approved,Medical
+LV00511,EMP0055,Operations,2025-09-02,Sick Leave,1.0,Approved,Medical
+LV00512,EMP0055,Operations,2025-09-05,Sick Leave,1.0,Approved,Medical
+LV00513,EMP0055,Operations,2025-09-19,Sick Leave,1.0,Approved,Medical
+LV00514,EMP0055,Operations,2025-10-24,Sick Leave,1.0,Approved,Medical
+LV00515,EMP0055,Operations,2025-10-28,Earned Leave,1.0,Approved,Personal / Vacation
+LV00516,EMP0055,Operations,2025-11-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV00517,EMP0055,Operations,2025-11-12,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00518,EMP0055,Operations,2025-11-19,Casual Leave,1.0,Rejected,Personal / Vacation
+LV00519,EMP0055,Operations,2025-11-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV00520,EMP0055,Operations,2025-12-01,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00521,EMP0055,Operations,2025-12-17,Sick Leave,1.0,Approved,Medical
+LV00522,EMP0055,Operations,2025-12-23,Sick Leave,1.0,Approved,Medical
+LV00523,EMP0056,Customer Support,2025-02-26,Casual Leave,1.0,Rejected,Personal / Vacation
+LV00524,EMP0056,Customer Support,2025-02-28,Earned Leave,1.0,Approved,Personal / Vacation
+LV00525,EMP0056,Customer Support,2025-03-06,Sick Leave,1.0,Approved,Medical
+LV00526,EMP0056,Customer Support,2025-05-22,Sick Leave,1.0,Rejected,Medical
+LV00527,EMP0056,Customer Support,2025-07-22,Earned Leave,1.0,Approved,Personal / Vacation
+LV00528,EMP0056,Customer Support,2025-08-12,Sick Leave,1.0,Approved,Medical
+LV00529,EMP0056,Customer Support,2025-09-22,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00530,EMP0056,Customer Support,2025-09-24,Sick Leave,1.0,Approved,Medical
+LV00531,EMP0056,Customer Support,2025-09-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV00532,EMP0056,Customer Support,2025-10-03,Sick Leave,1.0,Approved,Medical
+LV00533,EMP0056,Customer Support,2025-11-03,Sick Leave,1.0,Approved,Medical
+LV00534,EMP0056,Customer Support,2025-12-05,Sick Leave,1.0,Approved,Medical
+LV00535,EMP0056,Customer Support,2025-12-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV00536,EMP0057,Customer Support,2025-01-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV00537,EMP0057,Customer Support,2025-01-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV00538,EMP0057,Customer Support,2025-01-23,Sick Leave,1.0,Approved,Medical
+LV00539,EMP0057,Customer Support,2025-02-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV00540,EMP0057,Customer Support,2025-02-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV00541,EMP0057,Customer Support,2025-02-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV00542,EMP0057,Customer Support,2025-02-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV00543,EMP0057,Customer Support,2025-03-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV00544,EMP0057,Customer Support,2025-03-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV00545,EMP0057,Customer Support,2025-04-08,Sick Leave,1.0,Approved,Medical
+LV00546,EMP0057,Customer Support,2025-04-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV00547,EMP0057,Customer Support,2025-05-12,Sick Leave,1.0,Approved,Medical
+LV00548,EMP0057,Customer Support,2025-06-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV00549,EMP0057,Customer Support,2025-07-10,Sick Leave,1.0,Approved,Medical
+LV00550,EMP0057,Customer Support,2025-07-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV00551,EMP0057,Customer Support,2025-07-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV00552,EMP0057,Customer Support,2025-07-28,Earned Leave,1.0,Approved,Personal / Vacation
+LV00553,EMP0057,Customer Support,2025-08-01,Sick Leave,1.0,Approved,Medical
+LV00554,EMP0057,Customer Support,2025-08-13,Earned Leave,1.0,Approved,Personal / Vacation
+LV00555,EMP0057,Customer Support,2025-09-02,Sick Leave,1.0,Approved,Medical
+LV00556,EMP0057,Customer Support,2025-10-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV00557,EMP0057,Customer Support,2025-10-15,Casual Leave,1.0,Rejected,Personal / Vacation
+LV00558,EMP0057,Customer Support,2025-11-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00559,EMP0057,Customer Support,2025-12-15,Sick Leave,1.0,Approved,Medical
+LV00560,EMP0058,Operations,2025-01-10,Sick Leave,1.0,Rejected,Medical
+LV00561,EMP0058,Operations,2025-02-10,Sick Leave,1.0,Approved,Medical
+LV00562,EMP0058,Operations,2025-04-09,Sick Leave,1.0,Approved,Medical
+LV00563,EMP0058,Operations,2025-06-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV00564,EMP0058,Operations,2025-07-21,Sick Leave,1.0,Approved,Medical
+LV00565,EMP0058,Operations,2025-11-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV00566,EMP0058,Operations,2025-12-23,Earned Leave,1.0,Approved,Personal / Vacation
+LV00567,EMP0059,Finance,2025-03-28,Sick Leave,1.0,Approved,Medical
+LV00568,EMP0059,Finance,2025-06-11,Sick Leave,1.0,Approved,Medical
+LV00569,EMP0059,Finance,2025-09-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00570,EMP0059,Finance,2025-10-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV00571,EMP0060,Engineering,2025-03-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV00572,EMP0060,Engineering,2025-03-28,Sick Leave,1.0,Approved,Medical
+LV00573,EMP0060,Engineering,2025-04-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV00574,EMP0060,Engineering,2025-05-02,Sick Leave,1.0,Approved,Medical
+LV00575,EMP0060,Engineering,2025-05-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV00576,EMP0060,Engineering,2025-05-14,Sick Leave,1.0,Pending,Medical
+LV00577,EMP0060,Engineering,2025-09-04,Sick Leave,1.0,Approved,Medical
+LV00578,EMP0060,Engineering,2025-09-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV00579,EMP0060,Engineering,2025-10-14,Sick Leave,1.0,Approved,Medical
+LV00580,EMP0061,Engineering,2025-03-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV00581,EMP0061,Engineering,2025-05-23,Sick Leave,1.0,Approved,Medical
+LV00582,EMP0061,Engineering,2025-07-25,Sick Leave,1.0,Approved,Medical
+LV00583,EMP0061,Engineering,2025-08-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV00584,EMP0061,Engineering,2025-09-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV00585,EMP0062,HR,2025-01-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00586,EMP0062,HR,2025-05-15,Sick Leave,1.0,Pending,Medical
+LV00587,EMP0062,HR,2025-09-23,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV00588,EMP0062,HR,2025-10-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00589,EMP0062,HR,2025-12-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV00590,EMP0063,HR,2025-02-17,Sick Leave,1.0,Approved,Medical
+LV00591,EMP0063,HR,2025-05-08,Sick Leave,1.0,Approved,Medical
+LV00592,EMP0063,HR,2025-05-23,Sick Leave,1.0,Approved,Medical
+LV00593,EMP0063,HR,2025-07-16,Earned Leave,1.0,Pending,Personal / Vacation
+LV00594,EMP0063,HR,2025-07-18,Sick Leave,1.0,Approved,Medical
+LV00595,EMP0063,HR,2025-08-01,Sick Leave,1.0,Approved,Medical
+LV00596,EMP0063,HR,2025-09-25,Sick Leave,1.0,Pending,Medical
+LV00597,EMP0063,HR,2025-10-17,Earned Leave,1.0,Pending,Personal / Vacation
+LV00598,EMP0064,HR,2025-03-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV00599,EMP0064,HR,2025-04-23,Earned Leave,1.0,Pending,Personal / Vacation
+LV00600,EMP0064,HR,2025-05-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV00601,EMP0064,HR,2025-06-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00602,EMP0064,HR,2025-07-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00603,EMP0064,HR,2025-12-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV00604,EMP0065,Customer Support,2025-01-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV00605,EMP0065,Customer Support,2025-02-24,Sick Leave,1.0,Approved,Medical
+LV00606,EMP0065,Customer Support,2025-02-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV00607,EMP0065,Customer Support,2025-03-24,Sick Leave,1.0,Approved,Medical
+LV00608,EMP0065,Customer Support,2025-04-04,Sick Leave,1.0,Rejected,Medical
+LV00609,EMP0065,Customer Support,2025-06-30,Sick Leave,1.0,Approved,Medical
+LV00610,EMP0065,Customer Support,2025-08-05,Sick Leave,1.0,Approved,Medical
+LV00611,EMP0065,Customer Support,2025-08-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV00612,EMP0065,Customer Support,2025-08-22,Sick Leave,1.0,Approved,Medical
+LV00613,EMP0065,Customer Support,2025-10-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV00614,EMP0065,Customer Support,2025-10-17,Sick Leave,1.0,Approved,Medical
+LV00615,EMP0065,Customer Support,2025-11-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV00616,EMP0065,Customer Support,2025-11-11,Earned Leave,1.0,Pending,Personal / Vacation
+LV00617,EMP0065,Customer Support,2025-11-13,Casual Leave,1.0,Pending,Personal / Vacation
+LV00618,EMP0065,Customer Support,2025-11-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV00619,EMP0066,Engineering,2025-01-24,Sick Leave,1.0,Rejected,Medical
+LV00620,EMP0066,Engineering,2025-01-31,Sick Leave,1.0,Approved,Medical
+LV00621,EMP0066,Engineering,2025-02-04,Sick Leave,1.0,Approved,Medical
+LV00622,EMP0066,Engineering,2025-03-04,Earned Leave,1.0,Approved,Personal / Vacation
+LV00623,EMP0066,Engineering,2025-07-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00624,EMP0066,Engineering,2025-09-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV00625,EMP0066,Engineering,2025-09-09,Earned Leave,1.0,Approved,Personal / Vacation
+LV00626,EMP0066,Engineering,2025-12-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV00627,EMP0067,Finance,2025-04-17,Sick Leave,1.0,Approved,Medical
+LV00628,EMP0067,Finance,2025-08-14,Sick Leave,1.0,Approved,Medical
+LV00629,EMP0067,Finance,2025-09-22,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00630,EMP0067,Finance,2025-09-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV00631,EMP0068,Engineering,2025-04-04,Sick Leave,1.0,Approved,Medical
+LV00632,EMP0068,Engineering,2025-04-21,Sick Leave,1.0,Pending,Medical
+LV00633,EMP0068,Engineering,2025-07-28,Sick Leave,1.0,Approved,Medical
+LV00634,EMP0068,Engineering,2025-08-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00635,EMP0068,Engineering,2025-09-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV00636,EMP0068,Engineering,2025-12-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00637,EMP0069,Operations,2025-01-17,Sick Leave,1.0,Approved,Medical
+LV00638,EMP0069,Operations,2025-05-21,Sick Leave,1.0,Approved,Medical
+LV00639,EMP0069,Operations,2025-06-26,Sick Leave,1.0,Approved,Medical
+LV00640,EMP0069,Operations,2025-10-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV00641,EMP0069,Operations,2025-11-28,Sick Leave,1.0,Pending,Medical
+LV00642,EMP0069,Operations,2025-12-19,Sick Leave,1.0,Approved,Medical
+LV00643,EMP0070,Sales,2025-06-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV00644,EMP0070,Sales,2025-08-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV00645,EMP0071,Engineering,2025-04-10,Sick Leave,1.0,Approved,Medical
+LV00646,EMP0071,Engineering,2025-04-11,Sick Leave,1.0,Approved,Medical
+LV00647,EMP0071,Engineering,2025-06-05,Sick Leave,1.0,Approved,Medical
+LV00648,EMP0071,Engineering,2025-07-02,Casual Leave,1.0,Approved,Personal / Vacation
+LV00649,EMP0071,Engineering,2025-07-08,Sick Leave,1.0,Rejected,Medical
+LV00650,EMP0071,Engineering,2025-08-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV00651,EMP0071,Engineering,2025-09-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV00652,EMP0071,Engineering,2025-10-22,Sick Leave,1.0,Approved,Medical
+LV00653,EMP0072,Engineering,2025-04-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV00654,EMP0072,Engineering,2025-09-09,Sick Leave,1.0,Approved,Medical
+LV00655,EMP0072,Engineering,2025-10-30,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00656,EMP0072,Engineering,2025-11-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV00657,EMP0073,Customer Support,2025-01-31,Sick Leave,1.0,Approved,Medical
+LV00658,EMP0073,Customer Support,2025-03-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV00659,EMP0073,Customer Support,2025-03-28,Sick Leave,1.0,Approved,Medical
+LV00660,EMP0073,Customer Support,2025-05-07,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00661,EMP0073,Customer Support,2025-05-23,Earned Leave,1.0,Pending,Personal / Vacation
+LV00662,EMP0073,Customer Support,2025-05-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV00663,EMP0073,Customer Support,2025-06-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV00664,EMP0073,Customer Support,2025-06-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV00665,EMP0073,Customer Support,2025-07-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV00666,EMP0073,Customer Support,2025-08-28,Casual Leave,1.0,Pending,Personal / Vacation
+LV00667,EMP0073,Customer Support,2025-09-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV00668,EMP0073,Customer Support,2025-09-12,Sick Leave,1.0,Approved,Medical
+LV00669,EMP0073,Customer Support,2025-10-09,Earned Leave,1.0,Approved,Personal / Vacation
+LV00670,EMP0073,Customer Support,2025-12-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV00671,EMP0073,Customer Support,2025-12-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV00672,EMP0074,Engineering,2025-01-21,Sick Leave,1.0,Approved,Medical
+LV00673,EMP0074,Engineering,2025-04-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00674,EMP0074,Engineering,2025-04-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV00675,EMP0074,Engineering,2025-04-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV00676,EMP0074,Engineering,2025-06-16,Sick Leave,1.0,Approved,Medical
+LV00677,EMP0074,Engineering,2025-07-04,Sick Leave,1.0,Approved,Medical
+LV00678,EMP0074,Engineering,2025-08-07,Sick Leave,1.0,Approved,Medical
+LV00679,EMP0074,Engineering,2025-10-15,Sick Leave,1.0,Approved,Medical
+LV00680,EMP0075,Customer Support,2025-01-07,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00681,EMP0075,Customer Support,2025-01-23,Casual Leave,1.0,Rejected,Personal / Vacation
+LV00682,EMP0075,Customer Support,2025-04-16,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00683,EMP0075,Customer Support,2025-05-08,Sick Leave,1.0,Approved,Medical
+LV00684,EMP0075,Customer Support,2025-05-22,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00685,EMP0075,Customer Support,2025-06-02,Sick Leave,1.0,Approved,Medical
+LV00686,EMP0075,Customer Support,2025-06-20,Sick Leave,1.0,Approved,Medical
+LV00687,EMP0075,Customer Support,2025-06-25,Sick Leave,1.0,Approved,Medical
+LV00688,EMP0075,Customer Support,2025-07-29,Sick Leave,1.0,Approved,Medical
+LV00689,EMP0075,Customer Support,2025-08-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV00690,EMP0075,Customer Support,2025-08-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV00691,EMP0075,Customer Support,2025-08-25,Sick Leave,1.0,Approved,Medical
+LV00692,EMP0075,Customer Support,2025-09-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV00693,EMP0075,Customer Support,2025-09-30,Sick Leave,1.0,Approved,Medical
+LV00694,EMP0075,Customer Support,2025-10-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV00695,EMP0075,Customer Support,2025-10-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV00696,EMP0075,Customer Support,2025-11-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV00697,EMP0075,Customer Support,2025-11-21,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00698,EMP0075,Customer Support,2025-12-08,Sick Leave,1.0,Approved,Medical
+LV00699,EMP0075,Customer Support,2025-12-15,Sick Leave,1.0,Approved,Medical
+LV00700,EMP0075,Customer Support,2025-12-17,Casual Leave,1.0,Pending,Personal / Vacation
+LV00701,EMP0076,Engineering,2025-01-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV00702,EMP0076,Engineering,2025-01-17,Sick Leave,1.0,Approved,Medical
+LV00703,EMP0076,Engineering,2025-02-25,Sick Leave,1.0,Approved,Medical
+LV00704,EMP0076,Engineering,2025-04-08,Earned Leave,1.0,Rejected,Personal / Vacation
+LV00705,EMP0076,Engineering,2025-04-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV00706,EMP0076,Engineering,2025-04-24,Earned Leave,1.0,Rejected,Personal / Vacation
+LV00707,EMP0076,Engineering,2025-06-27,Sick Leave,1.0,Approved,Medical
+LV00708,EMP0076,Engineering,2025-10-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV00709,EMP0076,Engineering,2025-12-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV00710,EMP0077,Customer Support,2025-02-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00711,EMP0077,Customer Support,2025-02-21,Sick Leave,1.0,Approved,Medical
+LV00712,EMP0077,Customer Support,2025-05-09,Sick Leave,1.0,Approved,Medical
+LV00713,EMP0077,Customer Support,2025-05-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV00714,EMP0077,Customer Support,2025-05-21,Sick Leave,1.0,Approved,Medical
+LV00715,EMP0077,Customer Support,2025-06-06,Sick Leave,1.0,Approved,Medical
+LV00716,EMP0077,Customer Support,2025-07-08,Sick Leave,1.0,Approved,Medical
+LV00717,EMP0077,Customer Support,2025-07-09,Sick Leave,1.0,Approved,Medical
+LV00718,EMP0077,Customer Support,2025-07-16,Sick Leave,1.0,Approved,Medical
+LV00719,EMP0077,Customer Support,2025-07-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00720,EMP0077,Customer Support,2025-07-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV00721,EMP0077,Customer Support,2025-08-14,Earned Leave,1.0,Approved,Personal / Vacation
+LV00722,EMP0077,Customer Support,2025-08-21,Sick Leave,1.0,Approved,Medical
+LV00723,EMP0077,Customer Support,2025-09-04,Earned Leave,1.0,Approved,Personal / Vacation
+LV00724,EMP0077,Customer Support,2025-11-11,Sick Leave,1.0,Approved,Medical
+LV00725,EMP0077,Customer Support,2025-12-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV00726,EMP0077,Customer Support,2025-12-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00727,EMP0078,Customer Support,2025-01-10,Sick Leave,1.0,Approved,Medical
+LV00728,EMP0078,Customer Support,2025-01-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV00729,EMP0078,Customer Support,2025-02-17,Sick Leave,1.0,Approved,Medical
+LV00730,EMP0078,Customer Support,2025-03-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV00731,EMP0078,Customer Support,2025-04-02,Casual Leave,1.0,Approved,Personal / Vacation
+LV00732,EMP0078,Customer Support,2025-04-22,Casual Leave,1.0,Pending,Personal / Vacation
+LV00733,EMP0078,Customer Support,2025-05-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV00734,EMP0078,Customer Support,2025-05-20,Sick Leave,1.0,Approved,Medical
+LV00735,EMP0078,Customer Support,2025-07-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV00736,EMP0078,Customer Support,2025-09-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV00737,EMP0078,Customer Support,2025-10-24,Earned Leave,1.0,Pending,Personal / Vacation
+LV00738,EMP0078,Customer Support,2025-10-30,Sick Leave,1.0,Approved,Medical
+LV00739,EMP0078,Customer Support,2025-11-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00740,EMP0078,Customer Support,2025-12-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00741,EMP0079,Sales,2025-01-15,Sick Leave,1.0,Approved,Medical
+LV00742,EMP0079,Sales,2025-02-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV00743,EMP0079,Sales,2025-03-10,Sick Leave,1.0,Approved,Medical
+LV00744,EMP0079,Sales,2025-04-09,Sick Leave,1.0,Approved,Medical
+LV00745,EMP0079,Sales,2025-04-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV00746,EMP0079,Sales,2025-05-06,Casual Leave,1.0,Pending,Personal / Vacation
+LV00747,EMP0079,Sales,2025-05-22,Earned Leave,1.0,Approved,Personal / Vacation
+LV00748,EMP0079,Sales,2025-06-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00749,EMP0079,Sales,2025-07-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV00750,EMP0079,Sales,2025-07-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV00751,EMP0079,Sales,2025-07-25,Sick Leave,1.0,Approved,Medical
+LV00752,EMP0079,Sales,2025-09-26,Casual Leave,1.0,Pending,Personal / Vacation
+LV00753,EMP0079,Sales,2025-09-29,Sick Leave,1.0,Approved,Medical
+LV00754,EMP0079,Sales,2025-10-03,Sick Leave,1.0,Approved,Medical
+LV00755,EMP0079,Sales,2025-10-23,Earned Leave,1.0,Rejected,Personal / Vacation
+LV00756,EMP0079,Sales,2025-11-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00757,EMP0079,Sales,2025-12-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV00758,EMP0079,Sales,2025-12-05,Sick Leave,1.0,Approved,Medical
+LV00759,EMP0080,Engineering,2025-11-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV00760,EMP0080,Engineering,2025-12-09,Sick Leave,1.0,Approved,Medical
+LV00761,EMP0080,Engineering,2025-12-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00762,EMP0081,Engineering,2025-03-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV00763,EMP0081,Engineering,2025-05-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV00764,EMP0081,Engineering,2025-06-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV00765,EMP0081,Engineering,2025-12-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV00766,EMP0082,Customer Support,2025-01-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00767,EMP0082,Customer Support,2025-02-06,Casual Leave,1.0,Pending,Personal / Vacation
+LV00768,EMP0082,Customer Support,2025-02-21,Sick Leave,1.0,Approved,Medical
+LV00769,EMP0082,Customer Support,2025-03-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV00770,EMP0082,Customer Support,2025-03-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV00771,EMP0082,Customer Support,2025-05-23,Sick Leave,1.0,Approved,Medical
+LV00772,EMP0082,Customer Support,2025-06-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV00773,EMP0082,Customer Support,2025-06-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00774,EMP0082,Customer Support,2025-06-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV00775,EMP0082,Customer Support,2025-06-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV00776,EMP0082,Customer Support,2025-07-18,Sick Leave,1.0,Approved,Medical
+LV00777,EMP0082,Customer Support,2025-08-11,Sick Leave,1.0,Approved,Medical
+LV00778,EMP0082,Customer Support,2025-08-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00779,EMP0082,Customer Support,2025-09-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV00780,EMP0082,Customer Support,2025-10-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV00781,EMP0082,Customer Support,2025-11-07,Sick Leave,1.0,Rejected,Medical
+LV00782,EMP0082,Customer Support,2025-12-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00783,EMP0083,Customer Support,2025-12-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV00784,EMP0084,Sales,2025-01-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV00785,EMP0084,Sales,2025-01-30,Sick Leave,1.0,Approved,Medical
+LV00786,EMP0084,Sales,2025-04-30,Sick Leave,1.0,Approved,Medical
+LV00787,EMP0084,Sales,2025-06-04,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00788,EMP0084,Sales,2025-08-12,Sick Leave,1.0,Approved,Medical
+LV00789,EMP0084,Sales,2025-09-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV00790,EMP0084,Sales,2025-10-17,Sick Leave,1.0,Approved,Medical
+LV00791,EMP0084,Sales,2025-11-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV00792,EMP0084,Sales,2025-11-13,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00793,EMP0084,Sales,2025-12-17,Sick Leave,1.0,Approved,Medical
+LV00794,EMP0085,Engineering,2025-01-17,Sick Leave,1.0,Rejected,Medical
+LV00795,EMP0085,Engineering,2025-01-31,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00796,EMP0085,Engineering,2025-02-17,Earned Leave,1.0,Pending,Personal / Vacation
+LV00797,EMP0085,Engineering,2025-05-09,Sick Leave,1.0,Approved,Medical
+LV00798,EMP0085,Engineering,2025-05-19,Sick Leave,1.0,Approved,Medical
+LV00799,EMP0085,Engineering,2025-05-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV00800,EMP0085,Engineering,2025-06-03,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00801,EMP0085,Engineering,2025-09-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV00802,EMP0085,Engineering,2025-09-11,Sick Leave,1.0,Approved,Medical
+LV00803,EMP0085,Engineering,2025-09-17,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00804,EMP0085,Engineering,2025-09-18,Sick Leave,1.0,Approved,Medical
+LV00805,EMP0085,Engineering,2025-11-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00806,EMP0085,Engineering,2025-12-23,Sick Leave,1.0,Approved,Medical
+LV00807,EMP0086,Customer Support,2025-07-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV00808,EMP0086,Customer Support,2025-07-21,Casual Leave,1.0,Rejected,Personal / Vacation
+LV00809,EMP0086,Customer Support,2025-07-25,Casual Leave,1.0,Rejected,Personal / Vacation
+LV00810,EMP0086,Customer Support,2025-08-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00811,EMP0086,Customer Support,2025-12-09,Sick Leave,1.0,Approved,Medical
+LV00812,EMP0086,Customer Support,2025-12-10,Casual Leave,1.0,Pending,Personal / Vacation
+LV00813,EMP0086,Customer Support,2025-12-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV00814,EMP0087,Engineering,2025-04-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV00815,EMP0087,Engineering,2025-04-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV00816,EMP0087,Engineering,2025-05-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV00817,EMP0087,Engineering,2025-05-20,Casual Leave,1.0,Rejected,Personal / Vacation
+LV00818,EMP0087,Engineering,2025-07-28,Earned Leave,1.0,Approved,Personal / Vacation
+LV00819,EMP0087,Engineering,2025-10-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV00820,EMP0087,Engineering,2025-11-11,Sick Leave,1.0,Approved,Medical
+LV00821,EMP0088,Customer Support,2025-01-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV00822,EMP0088,Customer Support,2025-02-24,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00823,EMP0088,Customer Support,2025-03-10,Sick Leave,1.0,Pending,Medical
+LV00824,EMP0088,Customer Support,2025-03-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV00825,EMP0088,Customer Support,2025-04-02,Earned Leave,1.0,Approved,Personal / Vacation
+LV00826,EMP0088,Customer Support,2025-04-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV00827,EMP0088,Customer Support,2025-06-03,Sick Leave,1.0,Approved,Medical
+LV00828,EMP0088,Customer Support,2025-06-18,Earned Leave,1.0,Approved,Personal / Vacation
+LV00829,EMP0088,Customer Support,2025-07-31,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00830,EMP0088,Customer Support,2025-08-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV00831,EMP0088,Customer Support,2025-08-05,Casual Leave,1.0,Pending,Personal / Vacation
+LV00832,EMP0088,Customer Support,2025-08-06,Sick Leave,1.0,Approved,Medical
+LV00833,EMP0088,Customer Support,2025-12-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV00834,EMP0089,Operations,2025-01-31,Earned Leave,1.0,Approved,Personal / Vacation
+LV00835,EMP0089,Operations,2025-02-27,Sick Leave,1.0,Approved,Medical
+LV00836,EMP0089,Operations,2025-03-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV00837,EMP0089,Operations,2025-04-10,Casual Leave,1.0,Pending,Personal / Vacation
+LV00838,EMP0089,Operations,2025-06-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV00839,EMP0089,Operations,2025-07-02,Earned Leave,1.0,Approved,Personal / Vacation
+LV00840,EMP0089,Operations,2025-08-12,Sick Leave,1.0,Approved,Medical
+LV00841,EMP0089,Operations,2025-08-20,Sick Leave,1.0,Approved,Medical
+LV00842,EMP0089,Operations,2025-09-09,Sick Leave,1.0,Approved,Medical
+LV00843,EMP0089,Operations,2025-10-03,Sick Leave,1.0,Approved,Medical
+LV00844,EMP0089,Operations,2025-10-14,Sick Leave,1.0,Approved,Medical
+LV00845,EMP0090,Customer Support,2025-01-22,Sick Leave,1.0,Approved,Medical
+LV00846,EMP0090,Customer Support,2025-03-03,Sick Leave,1.0,Rejected,Medical
+LV00847,EMP0090,Customer Support,2025-03-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV00848,EMP0090,Customer Support,2025-03-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV00849,EMP0090,Customer Support,2025-04-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV00850,EMP0090,Customer Support,2025-05-02,Sick Leave,1.0,Approved,Medical
+LV00851,EMP0090,Customer Support,2025-06-23,Earned Leave,1.0,Approved,Personal / Vacation
+LV00852,EMP0090,Customer Support,2025-06-24,Sick Leave,1.0,Approved,Medical
+LV00853,EMP0090,Customer Support,2025-07-24,Sick Leave,1.0,Approved,Medical
+LV00854,EMP0090,Customer Support,2025-08-08,Sick Leave,1.0,Rejected,Medical
+LV00855,EMP0090,Customer Support,2025-09-04,Sick Leave,1.0,Approved,Medical
+LV00856,EMP0090,Customer Support,2025-09-09,Sick Leave,1.0,Approved,Medical
+LV00857,EMP0090,Customer Support,2025-09-12,Sick Leave,1.0,Approved,Medical
+LV00858,EMP0090,Customer Support,2025-10-08,Sick Leave,1.0,Approved,Medical
+LV00859,EMP0090,Customer Support,2025-10-23,Earned Leave,1.0,Approved,Personal / Vacation
+LV00860,EMP0090,Customer Support,2025-11-04,Earned Leave,1.0,Pending,Personal / Vacation
+LV00861,EMP0090,Customer Support,2025-11-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV00862,EMP0091,Customer Support,2025-01-24,Sick Leave,1.0,Approved,Medical
+LV00863,EMP0091,Customer Support,2025-02-28,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00864,EMP0091,Customer Support,2025-03-18,Sick Leave,1.0,Approved,Medical
+LV00865,EMP0091,Customer Support,2025-03-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV00866,EMP0091,Customer Support,2025-05-05,Earned Leave,1.0,Approved,Personal / Vacation
+LV00867,EMP0091,Customer Support,2025-05-15,Casual Leave,1.0,Pending,Personal / Vacation
+LV00868,EMP0091,Customer Support,2025-05-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV00869,EMP0091,Customer Support,2025-05-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV00870,EMP0091,Customer Support,2025-06-13,Earned Leave,1.0,Approved,Personal / Vacation
+LV00871,EMP0091,Customer Support,2025-06-23,Sick Leave,1.0,Rejected,Medical
+LV00872,EMP0091,Customer Support,2025-07-29,Sick Leave,1.0,Approved,Medical
+LV00873,EMP0091,Customer Support,2025-08-07,Sick Leave,1.0,Approved,Medical
+LV00874,EMP0091,Customer Support,2025-08-18,Sick Leave,1.0,Approved,Medical
+LV00875,EMP0091,Customer Support,2025-09-24,Sick Leave,1.0,Approved,Medical
+LV00876,EMP0091,Customer Support,2025-10-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV00877,EMP0092,Customer Support,2025-01-02,Earned Leave,1.0,Approved,Personal / Vacation
+LV00878,EMP0092,Customer Support,2025-02-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV00879,EMP0092,Customer Support,2025-02-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV00880,EMP0092,Customer Support,2025-03-18,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00881,EMP0092,Customer Support,2025-03-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV00882,EMP0092,Customer Support,2025-04-04,Casual Leave,1.0,Pending,Personal / Vacation
+LV00883,EMP0092,Customer Support,2025-06-02,Sick Leave,1.0,Approved,Medical
+LV00884,EMP0092,Customer Support,2025-06-04,Sick Leave,1.0,Approved,Medical
+LV00885,EMP0092,Customer Support,2025-07-09,Sick Leave,1.0,Approved,Medical
+LV00886,EMP0092,Customer Support,2025-08-01,Earned Leave,1.0,Approved,Personal / Vacation
+LV00887,EMP0092,Customer Support,2025-08-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV00888,EMP0092,Customer Support,2025-09-12,Sick Leave,1.0,Approved,Medical
+LV00889,EMP0092,Customer Support,2025-11-10,Sick Leave,1.0,Approved,Medical
+LV00890,EMP0092,Customer Support,2025-12-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV00891,EMP0093,Customer Support,2025-03-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV00892,EMP0093,Customer Support,2025-04-23,Earned Leave,1.0,Rejected,Personal / Vacation
+LV00893,EMP0093,Customer Support,2025-05-15,Earned Leave,1.0,Pending,Personal / Vacation
+LV00894,EMP0093,Customer Support,2025-05-22,Sick Leave,1.0,Approved,Medical
+LV00895,EMP0093,Customer Support,2025-08-14,Unpaid Leave,1.0,Rejected,Personal / Vacation
+LV00896,EMP0093,Customer Support,2025-09-19,Sick Leave,1.0,Approved,Medical
+LV00897,EMP0093,Customer Support,2025-10-24,Sick Leave,1.0,Approved,Medical
+LV00898,EMP0094,HR,2025-01-31,Casual Leave,1.0,Approved,Personal / Vacation
+LV00899,EMP0094,HR,2025-03-04,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00900,EMP0094,HR,2025-04-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00901,EMP0094,HR,2025-06-09,Earned Leave,1.0,Rejected,Personal / Vacation
+LV00902,EMP0094,HR,2025-06-20,Sick Leave,1.0,Pending,Medical
+LV00903,EMP0094,HR,2025-06-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV00904,EMP0094,HR,2025-08-07,Casual Leave,1.0,Pending,Personal / Vacation
+LV00905,EMP0094,HR,2025-11-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV00906,EMP0094,HR,2025-12-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV00907,EMP0095,Engineering,2025-03-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV00908,EMP0095,Engineering,2025-04-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV00909,EMP0095,Engineering,2025-08-01,Sick Leave,1.0,Approved,Medical
+LV00910,EMP0095,Engineering,2025-09-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV00911,EMP0095,Engineering,2025-10-31,Casual Leave,1.0,Approved,Personal / Vacation
+LV00912,EMP0095,Engineering,2025-12-02,Earned Leave,1.0,Approved,Personal / Vacation
+LV00913,EMP0095,Engineering,2025-12-05,Sick Leave,1.0,Approved,Medical
+LV00914,EMP0095,Engineering,2025-12-12,Sick Leave,1.0,Rejected,Medical
+LV00915,EMP0096,Engineering,2025-01-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV00916,EMP0096,Engineering,2025-04-02,Casual Leave,1.0,Approved,Personal / Vacation
+LV00917,EMP0096,Engineering,2025-06-11,Sick Leave,1.0,Approved,Medical
+LV00918,EMP0097,Sales,2025-02-18,Sick Leave,1.0,Approved,Medical
+LV00919,EMP0097,Sales,2025-05-19,Earned Leave,1.0,Approved,Personal / Vacation
+LV00920,EMP0097,Sales,2025-06-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV00921,EMP0097,Sales,2025-07-23,Casual Leave,1.0,Pending,Personal / Vacation
+LV00922,EMP0097,Sales,2025-07-24,Sick Leave,1.0,Approved,Medical
+LV00923,EMP0097,Sales,2025-09-01,Sick Leave,1.0,Approved,Medical
+LV00924,EMP0097,Sales,2025-09-08,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00925,EMP0097,Sales,2025-09-29,Sick Leave,1.0,Pending,Medical
+LV00926,EMP0097,Sales,2025-11-24,Sick Leave,1.0,Approved,Medical
+LV00927,EMP0098,Sales,2025-02-19,Sick Leave,1.0,Approved,Medical
+LV00928,EMP0098,Sales,2025-03-10,Sick Leave,1.0,Approved,Medical
+LV00929,EMP0098,Sales,2025-04-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV00930,EMP0098,Sales,2025-04-24,Sick Leave,1.0,Approved,Medical
+LV00931,EMP0098,Sales,2025-06-13,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00932,EMP0098,Sales,2025-06-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV00933,EMP0098,Sales,2025-07-25,Sick Leave,1.0,Approved,Medical
+LV00934,EMP0098,Sales,2025-08-19,Earned Leave,1.0,Approved,Personal / Vacation
+LV00935,EMP0098,Sales,2025-09-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV00936,EMP0098,Sales,2025-09-15,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00937,EMP0098,Sales,2025-10-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV00938,EMP0098,Sales,2025-12-03,Sick Leave,1.0,Approved,Medical
+LV00939,EMP0099,Engineering,2025-01-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV00940,EMP0099,Engineering,2025-07-18,Sick Leave,1.0,Approved,Medical
+LV00941,EMP0099,Engineering,2025-10-24,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00942,EMP0099,Engineering,2025-12-05,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV00943,EMP0100,Engineering,2025-01-20,Casual Leave,1.0,Pending,Personal / Vacation
+LV00944,EMP0100,Engineering,2025-03-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV00945,EMP0100,Engineering,2025-06-06,Earned Leave,1.0,Pending,Personal / Vacation
+LV00946,EMP0100,Engineering,2025-08-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV00947,EMP0100,Engineering,2025-08-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV00948,EMP0100,Engineering,2025-09-30,Sick Leave,1.0,Approved,Medical
+LV00949,EMP0101,Operations,2025-01-15,Earned Leave,1.0,Approved,Personal / Vacation
+LV00950,EMP0101,Operations,2025-02-17,Sick Leave,1.0,Approved,Medical
+LV00951,EMP0101,Operations,2025-03-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV00952,EMP0101,Operations,2025-05-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV00953,EMP0101,Operations,2025-06-04,Earned Leave,1.0,Pending,Personal / Vacation
+LV00954,EMP0101,Operations,2025-06-16,Sick Leave,1.0,Approved,Medical
+LV00955,EMP0101,Operations,2025-06-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV00956,EMP0101,Operations,2025-07-30,Sick Leave,1.0,Approved,Medical
+LV00957,EMP0101,Operations,2025-08-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV00958,EMP0101,Operations,2025-08-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV00959,EMP0101,Operations,2025-09-12,Sick Leave,1.0,Pending,Medical
+LV00960,EMP0101,Operations,2025-09-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV00961,EMP0101,Operations,2025-10-16,Sick Leave,1.0,Approved,Medical
+LV00962,EMP0101,Operations,2025-10-17,Earned Leave,1.0,Pending,Personal / Vacation
+LV00963,EMP0101,Operations,2025-10-31,Earned Leave,1.0,Approved,Personal / Vacation
+LV00964,EMP0102,Customer Support,2025-01-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV00965,EMP0102,Customer Support,2025-01-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV00966,EMP0102,Customer Support,2025-01-31,Casual Leave,1.0,Approved,Personal / Vacation
+LV00967,EMP0102,Customer Support,2025-04-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV00968,EMP0102,Customer Support,2025-06-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV00969,EMP0102,Customer Support,2025-06-18,Sick Leave,1.0,Approved,Medical
+LV00970,EMP0102,Customer Support,2025-07-28,Earned Leave,1.0,Approved,Personal / Vacation
+LV00971,EMP0102,Customer Support,2025-08-28,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00972,EMP0102,Customer Support,2025-09-01,Earned Leave,1.0,Approved,Personal / Vacation
+LV00973,EMP0102,Customer Support,2025-09-03,Sick Leave,1.0,Approved,Medical
+LV00974,EMP0102,Customer Support,2025-09-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV00975,EMP0102,Customer Support,2025-10-17,Sick Leave,1.0,Approved,Medical
+LV00976,EMP0102,Customer Support,2025-11-11,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00977,EMP0102,Customer Support,2025-11-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV00978,EMP0102,Customer Support,2025-12-03,Sick Leave,1.0,Approved,Medical
+LV00979,EMP0102,Customer Support,2025-12-09,Sick Leave,1.0,Approved,Medical
+LV00980,EMP0102,Customer Support,2025-12-26,Sick Leave,1.0,Approved,Medical
+LV00981,EMP0103,Customer Support,2025-01-21,Sick Leave,1.0,Approved,Medical
+LV00982,EMP0103,Customer Support,2025-01-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV00983,EMP0103,Customer Support,2025-02-03,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV00984,EMP0103,Customer Support,2025-02-11,Sick Leave,1.0,Approved,Medical
+LV00985,EMP0103,Customer Support,2025-02-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV00986,EMP0103,Customer Support,2025-03-24,Earned Leave,1.0,Rejected,Personal / Vacation
+LV00987,EMP0103,Customer Support,2025-04-15,Earned Leave,1.0,Approved,Personal / Vacation
+LV00988,EMP0103,Customer Support,2025-04-24,Sick Leave,1.0,Approved,Medical
+LV00989,EMP0103,Customer Support,2025-05-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV00990,EMP0103,Customer Support,2025-05-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV00991,EMP0103,Customer Support,2025-05-28,Sick Leave,1.0,Approved,Medical
+LV00992,EMP0103,Customer Support,2025-06-25,Sick Leave,1.0,Approved,Medical
+LV00993,EMP0103,Customer Support,2025-07-01,Sick Leave,1.0,Approved,Medical
+LV00994,EMP0103,Customer Support,2025-07-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV00995,EMP0103,Customer Support,2025-07-18,Sick Leave,1.0,Approved,Medical
+LV00996,EMP0103,Customer Support,2025-07-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV00997,EMP0103,Customer Support,2025-08-19,Earned Leave,1.0,Approved,Personal / Vacation
+LV00998,EMP0103,Customer Support,2025-09-02,Earned Leave,1.0,Approved,Personal / Vacation
+LV00999,EMP0103,Customer Support,2025-09-05,Sick Leave,1.0,Approved,Medical
+LV01000,EMP0103,Customer Support,2025-10-06,Sick Leave,1.0,Approved,Medical
+LV01001,EMP0103,Customer Support,2025-10-10,Casual Leave,1.0,Pending,Personal / Vacation
+LV01002,EMP0103,Customer Support,2025-10-14,Sick Leave,1.0,Approved,Medical
+LV01003,EMP0103,Customer Support,2025-10-15,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01004,EMP0103,Customer Support,2025-10-24,Sick Leave,1.0,Approved,Medical
+LV01005,EMP0103,Customer Support,2025-11-14,Sick Leave,1.0,Approved,Medical
+LV01006,EMP0103,Customer Support,2025-11-25,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01007,EMP0103,Customer Support,2025-12-03,Sick Leave,1.0,Approved,Medical
+LV01008,EMP0103,Customer Support,2025-12-04,Sick Leave,1.0,Approved,Medical
+LV01009,EMP0103,Customer Support,2025-12-12,Sick Leave,1.0,Approved,Medical
+LV01010,EMP0103,Customer Support,2025-12-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV01011,EMP0104,HR,2025-02-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV01012,EMP0104,HR,2025-03-10,Sick Leave,1.0,Approved,Medical
+LV01013,EMP0104,HR,2025-04-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV01014,EMP0104,HR,2025-07-09,Sick Leave,1.0,Pending,Medical
+LV01015,EMP0104,HR,2025-07-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV01016,EMP0104,HR,2025-08-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV01017,EMP0104,HR,2025-09-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01018,EMP0104,HR,2025-10-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV01019,EMP0104,HR,2025-10-17,Sick Leave,1.0,Approved,Medical
+LV01020,EMP0104,HR,2025-10-29,Sick Leave,1.0,Approved,Medical
+LV01021,EMP0104,HR,2025-12-09,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01022,EMP0104,HR,2025-12-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV01023,EMP0105,HR,2025-01-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV01024,EMP0105,HR,2025-07-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV01025,EMP0105,HR,2025-08-28,Sick Leave,1.0,Approved,Medical
+LV01026,EMP0106,Operations,2025-02-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV01027,EMP0106,Operations,2025-03-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01028,EMP0106,Operations,2025-03-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV01029,EMP0106,Operations,2025-04-09,Sick Leave,1.0,Pending,Medical
+LV01030,EMP0106,Operations,2025-06-04,Sick Leave,1.0,Approved,Medical
+LV01031,EMP0106,Operations,2025-07-11,Sick Leave,1.0,Pending,Medical
+LV01032,EMP0106,Operations,2025-09-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV01033,EMP0106,Operations,2025-10-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV01034,EMP0106,Operations,2025-10-31,Sick Leave,1.0,Approved,Medical
+LV01035,EMP0106,Operations,2025-11-12,Sick Leave,1.0,Approved,Medical
+LV01036,EMP0106,Operations,2025-11-18,Sick Leave,1.0,Approved,Medical
+LV01037,EMP0106,Operations,2025-11-21,Sick Leave,1.0,Approved,Medical
+LV01038,EMP0106,Operations,2025-12-01,Earned Leave,1.0,Approved,Personal / Vacation
+LV01039,EMP0106,Operations,2025-12-24,Sick Leave,1.0,Approved,Medical
+LV01040,EMP0107,Customer Support,2025-01-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV01041,EMP0107,Customer Support,2025-02-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01042,EMP0107,Customer Support,2025-02-20,Sick Leave,1.0,Approved,Medical
+LV01043,EMP0107,Customer Support,2025-02-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV01044,EMP0107,Customer Support,2025-02-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV01045,EMP0107,Customer Support,2025-03-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV01046,EMP0107,Customer Support,2025-04-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01047,EMP0107,Customer Support,2025-05-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV01048,EMP0107,Customer Support,2025-06-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV01049,EMP0107,Customer Support,2025-07-17,Sick Leave,1.0,Rejected,Medical
+LV01050,EMP0107,Customer Support,2025-08-05,Casual Leave,1.0,Pending,Personal / Vacation
+LV01051,EMP0107,Customer Support,2025-08-18,Sick Leave,1.0,Approved,Medical
+LV01052,EMP0107,Customer Support,2025-09-18,Sick Leave,1.0,Approved,Medical
+LV01053,EMP0107,Customer Support,2025-10-08,Earned Leave,1.0,Rejected,Personal / Vacation
+LV01054,EMP0107,Customer Support,2025-10-09,Sick Leave,1.0,Approved,Medical
+LV01055,EMP0107,Customer Support,2025-10-28,Sick Leave,1.0,Approved,Medical
+LV01056,EMP0107,Customer Support,2025-11-11,Sick Leave,1.0,Approved,Medical
+LV01057,EMP0107,Customer Support,2025-11-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV01058,EMP0107,Customer Support,2025-12-01,Sick Leave,1.0,Approved,Medical
+LV01059,EMP0108,Sales,2025-05-02,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01060,EMP0108,Sales,2025-06-20,Sick Leave,1.0,Approved,Medical
+LV01061,EMP0108,Sales,2025-07-17,Sick Leave,1.0,Pending,Medical
+LV01062,EMP0108,Sales,2025-07-25,Sick Leave,1.0,Approved,Medical
+LV01063,EMP0108,Sales,2025-10-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV01064,EMP0109,Sales,2025-02-13,Sick Leave,1.0,Approved,Medical
+LV01065,EMP0109,Sales,2025-03-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV01066,EMP0109,Sales,2025-04-01,Sick Leave,1.0,Approved,Medical
+LV01067,EMP0109,Sales,2025-04-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV01068,EMP0109,Sales,2025-05-13,Sick Leave,1.0,Approved,Medical
+LV01069,EMP0109,Sales,2025-07-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV01070,EMP0109,Sales,2025-08-04,Earned Leave,1.0,Pending,Personal / Vacation
+LV01071,EMP0109,Sales,2025-08-20,Sick Leave,1.0,Pending,Medical
+LV01072,EMP0109,Sales,2025-10-08,Sick Leave,1.0,Approved,Medical
+LV01073,EMP0109,Sales,2025-12-09,Sick Leave,1.0,Rejected,Medical
+LV01074,EMP0110,Operations,2025-02-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV01075,EMP0110,Operations,2025-02-19,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01076,EMP0110,Operations,2025-06-04,Sick Leave,1.0,Approved,Medical
+LV01077,EMP0110,Operations,2025-06-11,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01078,EMP0110,Operations,2025-07-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV01079,EMP0110,Operations,2025-09-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV01080,EMP0110,Operations,2025-10-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV01081,EMP0110,Operations,2025-12-18,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01082,EMP0111,Sales,2025-01-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV01083,EMP0111,Sales,2025-04-01,Earned Leave,1.0,Approved,Personal / Vacation
+LV01084,EMP0111,Sales,2025-04-14,Sick Leave,1.0,Approved,Medical
+LV01085,EMP0111,Sales,2025-06-10,Sick Leave,1.0,Approved,Medical
+LV01086,EMP0111,Sales,2025-07-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV01087,EMP0111,Sales,2025-07-31,Earned Leave,1.0,Approved,Personal / Vacation
+LV01088,EMP0111,Sales,2025-08-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV01089,EMP0111,Sales,2025-08-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV01090,EMP0111,Sales,2025-10-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV01091,EMP0111,Sales,2025-10-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV01092,EMP0111,Sales,2025-10-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV01093,EMP0111,Sales,2025-11-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV01094,EMP0111,Sales,2025-11-25,Casual Leave,1.0,Pending,Personal / Vacation
+LV01095,EMP0111,Sales,2025-12-24,Casual Leave,1.0,Pending,Personal / Vacation
+LV01096,EMP0111,Sales,2025-12-29,Sick Leave,1.0,Approved,Medical
+LV01097,EMP0112,Customer Support,2025-01-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV01098,EMP0112,Customer Support,2025-01-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV01099,EMP0112,Customer Support,2025-01-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV01100,EMP0112,Customer Support,2025-01-24,Sick Leave,1.0,Approved,Medical
+LV01101,EMP0112,Customer Support,2025-02-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01102,EMP0112,Customer Support,2025-03-03,Sick Leave,1.0,Approved,Medical
+LV01103,EMP0112,Customer Support,2025-04-07,Sick Leave,1.0,Approved,Medical
+LV01104,EMP0112,Customer Support,2025-05-06,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV01105,EMP0112,Customer Support,2025-05-16,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01106,EMP0112,Customer Support,2025-06-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV01107,EMP0112,Customer Support,2025-07-14,Sick Leave,1.0,Approved,Medical
+LV01108,EMP0112,Customer Support,2025-07-18,Sick Leave,1.0,Pending,Medical
+LV01109,EMP0112,Customer Support,2025-08-11,Sick Leave,1.0,Approved,Medical
+LV01110,EMP0112,Customer Support,2025-09-15,Sick Leave,1.0,Approved,Medical
+LV01111,EMP0112,Customer Support,2025-10-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV01112,EMP0112,Customer Support,2025-10-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01113,EMP0112,Customer Support,2025-11-21,Sick Leave,1.0,Approved,Medical
+LV01114,EMP0112,Customer Support,2025-12-05,Earned Leave,1.0,Approved,Personal / Vacation
+LV01115,EMP0112,Customer Support,2025-12-08,Sick Leave,1.0,Approved,Medical
+LV01116,EMP0112,Customer Support,2025-12-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV01117,EMP0112,Customer Support,2025-12-15,Sick Leave,1.0,Approved,Medical
+LV01118,EMP0112,Customer Support,2025-12-18,Sick Leave,1.0,Pending,Medical
+LV01119,EMP0112,Customer Support,2025-12-19,Earned Leave,1.0,Approved,Personal / Vacation
+LV01120,EMP0112,Customer Support,2025-12-31,Casual Leave,1.0,Approved,Personal / Vacation
+LV01121,EMP0113,Sales,2025-01-08,Sick Leave,1.0,Approved,Medical
+LV01122,EMP0113,Sales,2025-02-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV01123,EMP0113,Sales,2025-04-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV01124,EMP0113,Sales,2025-04-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV01125,EMP0113,Sales,2025-04-14,Sick Leave,1.0,Approved,Medical
+LV01126,EMP0113,Sales,2025-05-05,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01127,EMP0113,Sales,2025-06-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV01128,EMP0113,Sales,2025-06-18,Sick Leave,1.0,Approved,Medical
+LV01129,EMP0113,Sales,2025-06-23,Sick Leave,1.0,Approved,Medical
+LV01130,EMP0113,Sales,2025-06-24,Sick Leave,1.0,Approved,Medical
+LV01131,EMP0113,Sales,2025-06-25,Sick Leave,1.0,Approved,Medical
+LV01132,EMP0113,Sales,2025-06-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV01133,EMP0113,Sales,2025-07-09,Sick Leave,1.0,Approved,Medical
+LV01134,EMP0113,Sales,2025-09-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV01135,EMP0113,Sales,2025-10-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV01136,EMP0113,Sales,2025-10-31,Sick Leave,1.0,Approved,Medical
+LV01137,EMP0113,Sales,2025-12-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV01138,EMP0113,Sales,2025-12-18,Sick Leave,1.0,Approved,Medical
+LV01139,EMP0113,Sales,2025-12-22,Earned Leave,1.0,Pending,Personal / Vacation
+LV01140,EMP0114,Sales,2025-02-03,Sick Leave,1.0,Approved,Medical
+LV01141,EMP0114,Sales,2025-02-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV01142,EMP0114,Sales,2025-02-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV01143,EMP0114,Sales,2025-03-03,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01144,EMP0114,Sales,2025-03-19,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01145,EMP0114,Sales,2025-05-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV01146,EMP0114,Sales,2025-05-13,Earned Leave,1.0,Approved,Personal / Vacation
+LV01147,EMP0114,Sales,2025-09-16,Sick Leave,1.0,Approved,Medical
+LV01148,EMP0115,Sales,2025-01-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01149,EMP0115,Sales,2025-02-24,Sick Leave,1.0,Approved,Medical
+LV01150,EMP0115,Sales,2025-02-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV01151,EMP0115,Sales,2025-03-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV01152,EMP0115,Sales,2025-04-17,Sick Leave,1.0,Pending,Medical
+LV01153,EMP0115,Sales,2025-06-04,Sick Leave,1.0,Approved,Medical
+LV01154,EMP0115,Sales,2025-06-06,Sick Leave,1.0,Approved,Medical
+LV01155,EMP0115,Sales,2025-06-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01156,EMP0115,Sales,2025-06-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV01157,EMP0115,Sales,2025-07-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV01158,EMP0115,Sales,2025-07-14,Sick Leave,1.0,Approved,Medical
+LV01159,EMP0115,Sales,2025-08-13,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01160,EMP0115,Sales,2025-08-14,Sick Leave,1.0,Approved,Medical
+LV01161,EMP0115,Sales,2025-08-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV01162,EMP0115,Sales,2025-09-12,Earned Leave,1.0,Pending,Personal / Vacation
+LV01163,EMP0115,Sales,2025-09-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV01164,EMP0115,Sales,2025-10-07,Sick Leave,1.0,Approved,Medical
+LV01165,EMP0115,Sales,2025-10-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01166,EMP0115,Sales,2025-11-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01167,EMP0115,Sales,2025-12-16,Sick Leave,1.0,Approved,Medical
+LV01168,EMP0116,Operations,2025-01-23,Earned Leave,1.0,Rejected,Personal / Vacation
+LV01169,EMP0116,Operations,2025-03-03,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01170,EMP0116,Operations,2025-03-04,Casual Leave,1.0,Pending,Personal / Vacation
+LV01171,EMP0116,Operations,2025-03-21,Sick Leave,1.0,Approved,Medical
+LV01172,EMP0116,Operations,2025-04-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV01173,EMP0116,Operations,2025-04-08,Sick Leave,1.0,Rejected,Medical
+LV01174,EMP0116,Operations,2025-04-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV01175,EMP0116,Operations,2025-04-28,Sick Leave,1.0,Approved,Medical
+LV01176,EMP0116,Operations,2025-05-22,Earned Leave,1.0,Pending,Personal / Vacation
+LV01177,EMP0116,Operations,2025-05-30,Sick Leave,1.0,Approved,Medical
+LV01178,EMP0116,Operations,2025-08-13,Sick Leave,1.0,Approved,Medical
+LV01179,EMP0116,Operations,2025-09-24,Sick Leave,1.0,Approved,Medical
+LV01180,EMP0116,Operations,2025-12-22,Sick Leave,1.0,Approved,Medical
+LV01181,EMP0117,HR,2025-05-02,Sick Leave,1.0,Approved,Medical
+LV01182,EMP0117,HR,2025-07-17,Earned Leave,1.0,Pending,Personal / Vacation
+LV01183,EMP0117,HR,2025-08-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV01184,EMP0117,HR,2025-09-05,Sick Leave,1.0,Approved,Medical
+LV01185,EMP0117,HR,2025-10-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV01186,EMP0117,HR,2025-12-18,Earned Leave,1.0,Approved,Personal / Vacation
+LV01187,EMP0117,HR,2025-12-22,Sick Leave,1.0,Approved,Medical
+LV01188,EMP0118,Finance,2025-07-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV01189,EMP0118,Finance,2025-09-29,Sick Leave,1.0,Approved,Medical
+LV01190,EMP0118,Finance,2025-10-23,Earned Leave,1.0,Approved,Personal / Vacation
+LV01191,EMP0118,Finance,2025-11-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV01192,EMP0118,Finance,2025-11-25,Earned Leave,1.0,Rejected,Personal / Vacation
+LV01193,EMP0118,Finance,2025-12-05,Sick Leave,1.0,Approved,Medical
+LV01194,EMP0118,Finance,2025-12-09,Sick Leave,1.0,Approved,Medical
+LV01195,EMP0119,HR,2025-03-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV01196,EMP0119,HR,2025-06-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV01197,EMP0119,HR,2025-07-01,Sick Leave,1.0,Approved,Medical
+LV01198,EMP0119,HR,2025-07-30,Casual Leave,1.0,Pending,Personal / Vacation
+LV01199,EMP0119,HR,2025-08-07,Earned Leave,1.0,Rejected,Personal / Vacation
+LV01200,EMP0119,HR,2025-09-01,Sick Leave,1.0,Approved,Medical
+LV01201,EMP0119,HR,2025-10-30,Sick Leave,1.0,Approved,Medical
+LV01202,EMP0119,HR,2025-11-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV01203,EMP0120,HR,2025-03-25,Casual Leave,1.0,Pending,Personal / Vacation
+LV01204,EMP0121,Sales,2025-01-16,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV01205,EMP0121,Sales,2025-03-24,Earned Leave,1.0,Pending,Personal / Vacation
+LV01206,EMP0121,Sales,2025-04-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV01207,EMP0121,Sales,2025-04-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV01208,EMP0121,Sales,2025-07-18,Earned Leave,1.0,Approved,Personal / Vacation
+LV01209,EMP0121,Sales,2025-09-22,Sick Leave,1.0,Approved,Medical
+LV01210,EMP0121,Sales,2025-10-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV01211,EMP0121,Sales,2025-12-18,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01212,EMP0121,Sales,2025-12-19,Sick Leave,1.0,Approved,Medical
+LV01213,EMP0122,Sales,2025-03-21,Sick Leave,1.0,Approved,Medical
+LV01214,EMP0122,Sales,2025-04-28,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01215,EMP0123,Engineering,2025-10-24,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01216,EMP0123,Engineering,2025-12-08,Sick Leave,1.0,Approved,Medical
+LV01217,EMP0124,HR,2025-02-05,Sick Leave,1.0,Approved,Medical
+LV01218,EMP0124,HR,2025-05-09,Unpaid Leave,1.0,Rejected,Personal / Vacation
+LV01219,EMP0124,HR,2025-09-22,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01220,EMP0124,HR,2025-09-25,Sick Leave,1.0,Approved,Medical
+LV01221,EMP0124,HR,2025-10-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01222,EMP0124,HR,2025-11-21,Earned Leave,1.0,Approved,Personal / Vacation
+LV01223,EMP0125,Customer Support,2025-02-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01224,EMP0125,Customer Support,2025-02-06,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01225,EMP0125,Customer Support,2025-02-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV01226,EMP0125,Customer Support,2025-02-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV01227,EMP0125,Customer Support,2025-02-28,Sick Leave,1.0,Approved,Medical
+LV01228,EMP0125,Customer Support,2025-03-03,Sick Leave,1.0,Approved,Medical
+LV01229,EMP0125,Customer Support,2025-03-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV01230,EMP0125,Customer Support,2025-03-10,Sick Leave,1.0,Approved,Medical
+LV01231,EMP0125,Customer Support,2025-03-28,Casual Leave,1.0,Pending,Personal / Vacation
+LV01232,EMP0125,Customer Support,2025-04-28,Sick Leave,1.0,Approved,Medical
+LV01233,EMP0125,Customer Support,2025-05-02,Casual Leave,1.0,Approved,Personal / Vacation
+LV01234,EMP0125,Customer Support,2025-05-05,Earned Leave,1.0,Approved,Personal / Vacation
+LV01235,EMP0125,Customer Support,2025-05-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV01236,EMP0125,Customer Support,2025-05-27,Sick Leave,1.0,Pending,Medical
+LV01237,EMP0125,Customer Support,2025-06-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV01238,EMP0125,Customer Support,2025-08-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV01239,EMP0125,Customer Support,2025-08-04,Sick Leave,1.0,Pending,Medical
+LV01240,EMP0125,Customer Support,2025-08-12,Casual Leave,1.0,Pending,Personal / Vacation
+LV01241,EMP0125,Customer Support,2025-10-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV01242,EMP0125,Customer Support,2025-10-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV01243,EMP0125,Customer Support,2025-10-30,Sick Leave,1.0,Approved,Medical
+LV01244,EMP0125,Customer Support,2025-11-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01245,EMP0125,Customer Support,2025-12-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV01246,EMP0125,Customer Support,2025-12-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV01247,EMP0125,Customer Support,2025-12-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV01248,EMP0126,Sales,2025-02-04,Earned Leave,1.0,Approved,Personal / Vacation
+LV01249,EMP0126,Sales,2025-02-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV01250,EMP0126,Sales,2025-02-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV01251,EMP0126,Sales,2025-03-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV01252,EMP0126,Sales,2025-07-14,Earned Leave,1.0,Approved,Personal / Vacation
+LV01253,EMP0126,Sales,2025-08-08,Sick Leave,1.0,Approved,Medical
+LV01254,EMP0126,Sales,2025-09-24,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01255,EMP0126,Sales,2025-10-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01256,EMP0126,Sales,2025-12-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV01257,EMP0127,Operations,2025-01-06,Sick Leave,1.0,Approved,Medical
+LV01258,EMP0127,Operations,2025-04-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV01259,EMP0127,Operations,2025-05-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV01260,EMP0127,Operations,2025-05-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV01261,EMP0127,Operations,2025-06-09,Sick Leave,1.0,Approved,Medical
+LV01262,EMP0127,Operations,2025-07-18,Sick Leave,1.0,Approved,Medical
+LV01263,EMP0127,Operations,2025-08-20,Sick Leave,1.0,Approved,Medical
+LV01264,EMP0127,Operations,2025-08-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV01265,EMP0127,Operations,2025-08-29,Sick Leave,1.0,Approved,Medical
+LV01266,EMP0127,Operations,2025-10-24,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV01267,EMP0127,Operations,2025-11-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV01268,EMP0127,Operations,2025-12-04,Sick Leave,1.0,Approved,Medical
+LV01269,EMP0127,Operations,2025-12-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV01270,EMP0127,Operations,2025-12-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV01271,EMP0128,Engineering,2025-02-27,Sick Leave,1.0,Approved,Medical
+LV01272,EMP0128,Engineering,2025-05-09,Earned Leave,1.0,Approved,Personal / Vacation
+LV01273,EMP0128,Engineering,2025-07-21,Sick Leave,1.0,Approved,Medical
+LV01274,EMP0128,Engineering,2025-09-22,Sick Leave,1.0,Approved,Medical
+LV01275,EMP0128,Engineering,2025-12-22,Earned Leave,1.0,Approved,Personal / Vacation
+LV01276,EMP0129,Engineering,2025-02-03,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV01277,EMP0129,Engineering,2025-04-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01278,EMP0129,Engineering,2025-04-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV01279,EMP0129,Engineering,2025-04-21,Sick Leave,1.0,Pending,Medical
+LV01280,EMP0129,Engineering,2025-05-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV01281,EMP0129,Engineering,2025-06-02,Casual Leave,1.0,Approved,Personal / Vacation
+LV01282,EMP0129,Engineering,2025-10-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV01283,EMP0129,Engineering,2025-11-05,Earned Leave,1.0,Approved,Personal / Vacation
+LV01284,EMP0129,Engineering,2025-11-21,Sick Leave,1.0,Approved,Medical
+LV01285,EMP0129,Engineering,2025-11-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV01286,EMP0129,Engineering,2025-12-05,Sick Leave,1.0,Approved,Medical
+LV01287,EMP0130,Customer Support,2025-01-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV01288,EMP0130,Customer Support,2025-01-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV01289,EMP0130,Customer Support,2025-02-05,Sick Leave,1.0,Approved,Medical
+LV01290,EMP0130,Customer Support,2025-03-27,Sick Leave,1.0,Approved,Medical
+LV01291,EMP0130,Customer Support,2025-04-11,Sick Leave,1.0,Approved,Medical
+LV01292,EMP0130,Customer Support,2025-04-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV01293,EMP0130,Customer Support,2025-05-22,Sick Leave,1.0,Approved,Medical
+LV01294,EMP0130,Customer Support,2025-07-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV01295,EMP0130,Customer Support,2025-08-26,Earned Leave,1.0,Rejected,Personal / Vacation
+LV01296,EMP0130,Customer Support,2025-09-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV01297,EMP0130,Customer Support,2025-09-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01298,EMP0130,Customer Support,2025-10-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV01299,EMP0131,Engineering,2025-04-25,Sick Leave,1.0,Approved,Medical
+LV01300,EMP0131,Engineering,2025-05-05,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01301,EMP0131,Engineering,2025-05-08,Sick Leave,1.0,Approved,Medical
+LV01302,EMP0131,Engineering,2025-05-26,Sick Leave,1.0,Approved,Medical
+LV01303,EMP0131,Engineering,2025-08-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV01304,EMP0131,Engineering,2025-08-13,Sick Leave,1.0,Rejected,Medical
+LV01305,EMP0131,Engineering,2025-09-30,Casual Leave,1.0,Pending,Personal / Vacation
+LV01306,EMP0131,Engineering,2025-10-09,Sick Leave,1.0,Approved,Medical
+LV01307,EMP0132,HR,2025-03-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV01308,EMP0132,HR,2025-03-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01309,EMP0132,HR,2025-06-05,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01310,EMP0132,HR,2025-12-12,Sick Leave,1.0,Approved,Medical
+LV01311,EMP0133,Customer Support,2025-02-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01312,EMP0133,Customer Support,2025-02-14,Sick Leave,1.0,Approved,Medical
+LV01313,EMP0133,Customer Support,2025-05-09,Sick Leave,1.0,Approved,Medical
+LV01314,EMP0133,Customer Support,2025-06-19,Earned Leave,1.0,Approved,Personal / Vacation
+LV01315,EMP0133,Customer Support,2025-06-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV01316,EMP0133,Customer Support,2025-07-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV01317,EMP0133,Customer Support,2025-07-08,Sick Leave,1.0,Approved,Medical
+LV01318,EMP0133,Customer Support,2025-07-29,Sick Leave,1.0,Approved,Medical
+LV01319,EMP0133,Customer Support,2025-08-05,Sick Leave,1.0,Approved,Medical
+LV01320,EMP0133,Customer Support,2025-08-13,Earned Leave,1.0,Approved,Personal / Vacation
+LV01321,EMP0133,Customer Support,2025-09-09,Earned Leave,1.0,Pending,Personal / Vacation
+LV01322,EMP0133,Customer Support,2025-09-23,Sick Leave,1.0,Approved,Medical
+LV01323,EMP0133,Customer Support,2025-10-28,Earned Leave,1.0,Approved,Personal / Vacation
+LV01324,EMP0134,Operations,2025-03-05,Sick Leave,1.0,Approved,Medical
+LV01325,EMP0134,Operations,2025-03-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV01326,EMP0134,Operations,2025-03-19,Earned Leave,1.0,Approved,Personal / Vacation
+LV01327,EMP0134,Operations,2025-04-03,Sick Leave,1.0,Approved,Medical
+LV01328,EMP0134,Operations,2025-04-17,Sick Leave,1.0,Approved,Medical
+LV01329,EMP0134,Operations,2025-06-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01330,EMP0134,Operations,2025-08-04,Earned Leave,1.0,Approved,Personal / Vacation
+LV01331,EMP0134,Operations,2025-10-15,Sick Leave,1.0,Approved,Medical
+LV01332,EMP0134,Operations,2025-12-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01333,EMP0134,Operations,2025-12-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV01334,EMP0135,Engineering,2025-02-13,Sick Leave,1.0,Approved,Medical
+LV01335,EMP0135,Engineering,2025-03-21,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01336,EMP0135,Engineering,2025-03-24,Casual Leave,1.0,Pending,Personal / Vacation
+LV01337,EMP0135,Engineering,2025-07-03,Sick Leave,1.0,Rejected,Medical
+LV01338,EMP0135,Engineering,2025-07-29,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01339,EMP0135,Engineering,2025-08-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV01340,EMP0135,Engineering,2025-08-26,Sick Leave,1.0,Approved,Medical
+LV01341,EMP0135,Engineering,2025-12-22,Sick Leave,1.0,Approved,Medical
+LV01342,EMP0136,Finance,2025-02-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV01343,EMP0136,Finance,2025-07-31,Sick Leave,1.0,Approved,Medical
+LV01344,EMP0136,Finance,2025-08-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV01345,EMP0137,Sales,2025-01-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV01346,EMP0137,Sales,2025-01-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV01347,EMP0137,Sales,2025-01-10,Sick Leave,1.0,Approved,Medical
+LV01348,EMP0137,Sales,2025-01-13,Sick Leave,1.0,Approved,Medical
+LV01349,EMP0137,Sales,2025-02-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV01350,EMP0137,Sales,2025-02-14,Earned Leave,1.0,Approved,Personal / Vacation
+LV01351,EMP0137,Sales,2025-03-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV01352,EMP0137,Sales,2025-06-26,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01353,EMP0137,Sales,2025-07-01,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01354,EMP0137,Sales,2025-09-12,Sick Leave,1.0,Approved,Medical
+LV01355,EMP0137,Sales,2025-09-17,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01356,EMP0137,Sales,2025-10-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV01357,EMP0137,Sales,2025-12-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV01358,EMP0138,Customer Support,2025-02-06,Sick Leave,1.0,Approved,Medical
+LV01359,EMP0138,Customer Support,2025-04-22,Sick Leave,1.0,Approved,Medical
+LV01360,EMP0138,Customer Support,2025-04-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV01361,EMP0138,Customer Support,2025-05-21,Earned Leave,1.0,Approved,Personal / Vacation
+LV01362,EMP0138,Customer Support,2025-05-22,Earned Leave,1.0,Pending,Personal / Vacation
+LV01363,EMP0138,Customer Support,2025-06-10,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01364,EMP0138,Customer Support,2025-08-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV01365,EMP0138,Customer Support,2025-08-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV01366,EMP0138,Customer Support,2025-09-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV01367,EMP0138,Customer Support,2025-11-04,Sick Leave,1.0,Approved,Medical
+LV01368,EMP0138,Customer Support,2025-12-26,Sick Leave,1.0,Approved,Medical
+LV01369,EMP0139,HR,2025-01-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV01370,EMP0139,HR,2025-10-29,Sick Leave,1.0,Approved,Medical
+LV01371,EMP0140,Customer Support,2025-01-06,Sick Leave,1.0,Approved,Medical
+LV01372,EMP0140,Customer Support,2025-01-15,Earned Leave,1.0,Approved,Personal / Vacation
+LV01373,EMP0140,Customer Support,2025-02-11,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01374,EMP0140,Customer Support,2025-02-14,Casual Leave,1.0,Pending,Personal / Vacation
+LV01375,EMP0140,Customer Support,2025-02-18,Sick Leave,1.0,Approved,Medical
+LV01376,EMP0140,Customer Support,2025-02-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV01377,EMP0140,Customer Support,2025-03-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01378,EMP0140,Customer Support,2025-03-18,Sick Leave,1.0,Pending,Medical
+LV01379,EMP0140,Customer Support,2025-03-28,Sick Leave,1.0,Approved,Medical
+LV01380,EMP0140,Customer Support,2025-04-09,Sick Leave,1.0,Rejected,Medical
+LV01381,EMP0140,Customer Support,2025-04-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV01382,EMP0140,Customer Support,2025-05-28,Sick Leave,1.0,Approved,Medical
+LV01383,EMP0140,Customer Support,2025-06-04,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01384,EMP0140,Customer Support,2025-07-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV01385,EMP0140,Customer Support,2025-08-21,Sick Leave,1.0,Rejected,Medical
+LV01386,EMP0140,Customer Support,2025-08-25,Sick Leave,1.0,Approved,Medical
+LV01387,EMP0140,Customer Support,2025-09-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV01388,EMP0140,Customer Support,2025-09-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV01389,EMP0140,Customer Support,2025-09-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV01390,EMP0140,Customer Support,2025-10-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV01391,EMP0140,Customer Support,2025-11-07,Sick Leave,1.0,Approved,Medical
+LV01392,EMP0140,Customer Support,2025-11-14,Sick Leave,1.0,Approved,Medical
+LV01393,EMP0140,Customer Support,2025-12-18,Sick Leave,1.0,Approved,Medical
+LV01394,EMP0141,Customer Support,2025-01-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV01395,EMP0141,Customer Support,2025-01-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01396,EMP0141,Customer Support,2025-02-14,Sick Leave,1.0,Approved,Medical
+LV01397,EMP0141,Customer Support,2025-03-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV01398,EMP0141,Customer Support,2025-05-16,Sick Leave,1.0,Approved,Medical
+LV01399,EMP0141,Customer Support,2025-07-21,Sick Leave,1.0,Approved,Medical
+LV01400,EMP0141,Customer Support,2025-07-25,Sick Leave,1.0,Approved,Medical
+LV01401,EMP0141,Customer Support,2025-08-19,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01402,EMP0141,Customer Support,2025-09-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV01403,EMP0141,Customer Support,2025-11-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV01404,EMP0141,Customer Support,2025-12-01,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01405,EMP0141,Customer Support,2025-12-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV01406,EMP0142,Sales,2025-02-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01407,EMP0142,Sales,2025-05-08,Sick Leave,1.0,Approved,Medical
+LV01408,EMP0142,Sales,2025-07-22,Casual Leave,1.0,Pending,Personal / Vacation
+LV01409,EMP0142,Sales,2025-08-29,Sick Leave,1.0,Approved,Medical
+LV01410,EMP0142,Sales,2025-10-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV01411,EMP0142,Sales,2025-11-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV01412,EMP0142,Sales,2025-12-17,Sick Leave,1.0,Approved,Medical
+LV01413,EMP0142,Sales,2025-12-24,Sick Leave,1.0,Pending,Medical
+LV01414,EMP0143,Customer Support,2025-01-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV01415,EMP0143,Customer Support,2025-03-07,Sick Leave,1.0,Approved,Medical
+LV01416,EMP0143,Customer Support,2025-03-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV01417,EMP0143,Customer Support,2025-05-05,Earned Leave,1.0,Approved,Personal / Vacation
+LV01418,EMP0143,Customer Support,2025-06-17,Sick Leave,1.0,Approved,Medical
+LV01419,EMP0143,Customer Support,2025-07-10,Sick Leave,1.0,Rejected,Medical
+LV01420,EMP0143,Customer Support,2025-07-18,Sick Leave,1.0,Rejected,Medical
+LV01421,EMP0143,Customer Support,2025-07-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV01422,EMP0143,Customer Support,2025-07-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV01423,EMP0143,Customer Support,2025-08-11,Sick Leave,1.0,Approved,Medical
+LV01424,EMP0143,Customer Support,2025-11-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV01425,EMP0143,Customer Support,2025-11-26,Earned Leave,1.0,Pending,Personal / Vacation
+LV01426,EMP0143,Customer Support,2025-11-27,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01427,EMP0143,Customer Support,2025-12-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV01428,EMP0144,Engineering,2025-01-06,Sick Leave,1.0,Approved,Medical
+LV01429,EMP0144,Engineering,2025-01-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV01430,EMP0144,Engineering,2025-02-24,Casual Leave,1.0,Pending,Personal / Vacation
+LV01431,EMP0144,Engineering,2025-05-23,Sick Leave,1.0,Approved,Medical
+LV01432,EMP0144,Engineering,2025-06-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV01433,EMP0144,Engineering,2025-08-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV01434,EMP0144,Engineering,2025-09-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV01435,EMP0144,Engineering,2025-09-23,Earned Leave,1.0,Approved,Personal / Vacation
+LV01436,EMP0144,Engineering,2025-10-13,Sick Leave,1.0,Approved,Medical
+LV01437,EMP0144,Engineering,2025-10-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV01438,EMP0144,Engineering,2025-11-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01439,EMP0144,Engineering,2025-11-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV01440,EMP0145,Finance,2025-04-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV01441,EMP0145,Finance,2025-06-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01442,EMP0145,Finance,2025-07-11,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01443,EMP0145,Finance,2025-07-30,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01444,EMP0145,Finance,2025-11-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV01445,EMP0145,Finance,2025-12-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV01446,EMP0146,Operations,2025-01-13,Sick Leave,1.0,Approved,Medical
+LV01447,EMP0146,Operations,2025-03-10,Sick Leave,1.0,Approved,Medical
+LV01448,EMP0146,Operations,2025-03-12,Sick Leave,1.0,Pending,Medical
+LV01449,EMP0146,Operations,2025-06-27,Sick Leave,1.0,Approved,Medical
+LV01450,EMP0146,Operations,2025-07-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV01451,EMP0146,Operations,2025-08-06,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01452,EMP0146,Operations,2025-08-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV01453,EMP0146,Operations,2025-09-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01454,EMP0146,Operations,2025-09-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV01455,EMP0146,Operations,2025-11-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV01456,EMP0147,Customer Support,2025-01-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV01457,EMP0147,Customer Support,2025-02-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV01458,EMP0147,Customer Support,2025-03-21,Sick Leave,1.0,Approved,Medical
+LV01459,EMP0147,Customer Support,2025-04-03,Sick Leave,1.0,Approved,Medical
+LV01460,EMP0147,Customer Support,2025-06-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV01461,EMP0147,Customer Support,2025-06-24,Sick Leave,1.0,Approved,Medical
+LV01462,EMP0147,Customer Support,2025-07-08,Sick Leave,1.0,Approved,Medical
+LV01463,EMP0147,Customer Support,2025-07-21,Earned Leave,1.0,Approved,Personal / Vacation
+LV01464,EMP0147,Customer Support,2025-07-31,Sick Leave,1.0,Approved,Medical
+LV01465,EMP0147,Customer Support,2025-08-04,Sick Leave,1.0,Approved,Medical
+LV01466,EMP0147,Customer Support,2025-08-05,Sick Leave,1.0,Approved,Medical
+LV01467,EMP0147,Customer Support,2025-09-09,Sick Leave,1.0,Approved,Medical
+LV01468,EMP0147,Customer Support,2025-11-11,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01469,EMP0147,Customer Support,2025-11-18,Sick Leave,1.0,Approved,Medical
+LV01470,EMP0147,Customer Support,2025-12-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV01471,EMP0147,Customer Support,2025-12-11,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01472,EMP0147,Customer Support,2025-12-16,Sick Leave,1.0,Approved,Medical
+LV01473,EMP0148,Engineering,2025-01-14,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01474,EMP0148,Engineering,2025-04-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV01475,EMP0148,Engineering,2025-06-26,Sick Leave,1.0,Approved,Medical
+LV01476,EMP0148,Engineering,2025-07-22,Sick Leave,1.0,Approved,Medical
+LV01477,EMP0148,Engineering,2025-08-14,Sick Leave,1.0,Approved,Medical
+LV01478,EMP0148,Engineering,2025-10-10,Sick Leave,1.0,Approved,Medical
+LV01479,EMP0148,Engineering,2025-12-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV01480,EMP0149,Sales,2025-01-13,Earned Leave,1.0,Approved,Personal / Vacation
+LV01481,EMP0149,Sales,2025-01-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01482,EMP0149,Sales,2025-02-21,Sick Leave,1.0,Approved,Medical
+LV01483,EMP0149,Sales,2025-02-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV01484,EMP0149,Sales,2025-03-03,Sick Leave,1.0,Approved,Medical
+LV01485,EMP0149,Sales,2025-03-07,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01486,EMP0149,Sales,2025-04-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV01487,EMP0149,Sales,2025-06-12,Sick Leave,1.0,Approved,Medical
+LV01488,EMP0149,Sales,2025-08-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01489,EMP0149,Sales,2025-08-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV01490,EMP0149,Sales,2025-08-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV01491,EMP0149,Sales,2025-09-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV01492,EMP0149,Sales,2025-09-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV01493,EMP0149,Sales,2025-10-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV01494,EMP0149,Sales,2025-10-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV01495,EMP0149,Sales,2025-10-24,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01496,EMP0149,Sales,2025-10-28,Sick Leave,1.0,Approved,Medical
+LV01497,EMP0149,Sales,2025-10-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV01498,EMP0149,Sales,2025-11-11,Sick Leave,1.0,Approved,Medical
+LV01499,EMP0149,Sales,2025-12-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV01500,EMP0150,Engineering,2025-12-02,Casual Leave,1.0,Approved,Personal / Vacation
+LV01501,EMP0151,Sales,2025-02-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV01502,EMP0151,Sales,2025-03-21,Sick Leave,1.0,Approved,Medical
+LV01503,EMP0151,Sales,2025-03-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV01504,EMP0151,Sales,2025-04-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01505,EMP0151,Sales,2025-04-14,Earned Leave,1.0,Approved,Personal / Vacation
+LV01506,EMP0151,Sales,2025-07-09,Earned Leave,1.0,Approved,Personal / Vacation
+LV01507,EMP0151,Sales,2025-09-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV01508,EMP0151,Sales,2025-10-06,Sick Leave,1.0,Approved,Medical
+LV01509,EMP0151,Sales,2025-11-12,Sick Leave,1.0,Approved,Medical
+LV01510,EMP0151,Sales,2025-11-19,Sick Leave,1.0,Approved,Medical
+LV01511,EMP0151,Sales,2025-12-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV01512,EMP0151,Sales,2025-12-02,Earned Leave,1.0,Approved,Personal / Vacation
+LV01513,EMP0152,Finance,2025-03-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV01514,EMP0152,Finance,2025-06-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV01515,EMP0152,Finance,2025-06-11,Sick Leave,1.0,Pending,Medical
+LV01516,EMP0152,Finance,2025-07-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV01517,EMP0153,Finance,2025-09-24,Sick Leave,1.0,Approved,Medical
+LV01518,EMP0153,Finance,2025-10-27,Sick Leave,1.0,Pending,Medical
+LV01519,EMP0153,Finance,2025-12-23,Sick Leave,1.0,Approved,Medical
+LV01520,EMP0154,Engineering,2025-06-06,Sick Leave,1.0,Approved,Medical
+LV01521,EMP0154,Engineering,2025-07-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV01522,EMP0154,Engineering,2025-07-21,Sick Leave,1.0,Approved,Medical
+LV01523,EMP0154,Engineering,2025-09-22,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01524,EMP0154,Engineering,2025-11-14,Earned Leave,1.0,Approved,Personal / Vacation
+LV01525,EMP0154,Engineering,2025-12-22,Casual Leave,1.0,Pending,Personal / Vacation
+LV01526,EMP0155,Engineering,2025-04-08,Sick Leave,1.0,Approved,Medical
+LV01527,EMP0155,Engineering,2025-04-14,Sick Leave,1.0,Rejected,Medical
+LV01528,EMP0155,Engineering,2025-06-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV01529,EMP0155,Engineering,2025-09-22,Sick Leave,1.0,Approved,Medical
+LV01530,EMP0155,Engineering,2025-10-24,Sick Leave,1.0,Approved,Medical
+LV01531,EMP0156,Finance,2025-04-04,Earned Leave,1.0,Approved,Personal / Vacation
+LV01532,EMP0156,Finance,2025-06-20,Sick Leave,1.0,Pending,Medical
+LV01533,EMP0156,Finance,2025-07-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV01534,EMP0156,Finance,2025-08-12,Sick Leave,1.0,Approved,Medical
+LV01535,EMP0156,Finance,2025-09-11,Sick Leave,1.0,Approved,Medical
+LV01536,EMP0156,Finance,2025-11-17,Sick Leave,1.0,Approved,Medical
+LV01537,EMP0156,Finance,2025-11-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV01538,EMP0156,Finance,2025-12-10,Sick Leave,1.0,Approved,Medical
+LV01539,EMP0156,Finance,2025-12-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV01540,EMP0157,Operations,2025-02-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01541,EMP0157,Operations,2025-02-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV01542,EMP0157,Operations,2025-02-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV01543,EMP0157,Operations,2025-04-09,Sick Leave,1.0,Approved,Medical
+LV01544,EMP0157,Operations,2025-04-22,Sick Leave,1.0,Approved,Medical
+LV01545,EMP0157,Operations,2025-04-23,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01546,EMP0157,Operations,2025-05-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV01547,EMP0157,Operations,2025-05-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV01548,EMP0157,Operations,2025-06-04,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01549,EMP0157,Operations,2025-06-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV01550,EMP0157,Operations,2025-07-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01551,EMP0157,Operations,2025-07-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV01552,EMP0157,Operations,2025-07-23,Earned Leave,1.0,Approved,Personal / Vacation
+LV01553,EMP0157,Operations,2025-08-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV01554,EMP0157,Operations,2025-09-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV01555,EMP0157,Operations,2025-12-01,Sick Leave,1.0,Approved,Medical
+LV01556,EMP0158,Sales,2025-02-18,Sick Leave,1.0,Approved,Medical
+LV01557,EMP0158,Sales,2025-03-13,Sick Leave,1.0,Approved,Medical
+LV01558,EMP0158,Sales,2025-03-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV01559,EMP0158,Sales,2025-04-11,Sick Leave,1.0,Pending,Medical
+LV01560,EMP0158,Sales,2025-07-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV01561,EMP0158,Sales,2025-08-21,Casual Leave,1.0,Pending,Personal / Vacation
+LV01562,EMP0158,Sales,2025-08-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV01563,EMP0158,Sales,2025-12-31,Sick Leave,1.0,Approved,Medical
+LV01564,EMP0159,Finance,2025-01-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV01565,EMP0159,Finance,2025-03-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV01566,EMP0159,Finance,2025-04-25,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01567,EMP0159,Finance,2025-06-16,Sick Leave,1.0,Approved,Medical
+LV01568,EMP0159,Finance,2025-07-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV01569,EMP0159,Finance,2025-08-13,Sick Leave,1.0,Approved,Medical
+LV01570,EMP0159,Finance,2025-09-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV01571,EMP0160,Customer Support,2025-01-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV01572,EMP0160,Customer Support,2025-04-03,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01573,EMP0160,Customer Support,2025-07-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV01574,EMP0160,Customer Support,2025-08-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01575,EMP0160,Customer Support,2025-08-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV01576,EMP0160,Customer Support,2025-09-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV01577,EMP0160,Customer Support,2025-09-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV01578,EMP0160,Customer Support,2025-10-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV01579,EMP0160,Customer Support,2025-10-24,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01580,EMP0160,Customer Support,2025-10-31,Sick Leave,1.0,Approved,Medical
+LV01581,EMP0161,Engineering,2025-04-09,Earned Leave,1.0,Approved,Personal / Vacation
+LV01582,EMP0161,Engineering,2025-06-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV01583,EMP0161,Engineering,2025-11-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV01584,EMP0162,Customer Support,2025-07-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV01585,EMP0162,Customer Support,2025-12-15,Sick Leave,1.0,Approved,Medical
+LV01586,EMP0162,Customer Support,2025-12-17,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01587,EMP0162,Customer Support,2025-12-18,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01588,EMP0163,Customer Support,2025-01-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01589,EMP0163,Customer Support,2025-02-10,Sick Leave,1.0,Approved,Medical
+LV01590,EMP0163,Customer Support,2025-02-21,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01591,EMP0163,Customer Support,2025-04-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV01592,EMP0163,Customer Support,2025-04-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV01593,EMP0163,Customer Support,2025-04-29,Sick Leave,1.0,Approved,Medical
+LV01594,EMP0163,Customer Support,2025-05-27,Sick Leave,1.0,Rejected,Medical
+LV01595,EMP0163,Customer Support,2025-07-29,Sick Leave,1.0,Approved,Medical
+LV01596,EMP0163,Customer Support,2025-08-04,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01597,EMP0163,Customer Support,2025-09-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV01598,EMP0163,Customer Support,2025-10-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV01599,EMP0163,Customer Support,2025-11-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV01600,EMP0163,Customer Support,2025-11-17,Sick Leave,1.0,Approved,Medical
+LV01601,EMP0163,Customer Support,2025-12-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV01602,EMP0164,Engineering,2025-02-07,Sick Leave,1.0,Approved,Medical
+LV01603,EMP0164,Engineering,2025-04-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01604,EMP0164,Engineering,2025-09-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV01605,EMP0165,Customer Support,2025-01-16,Sick Leave,1.0,Approved,Medical
+LV01606,EMP0165,Customer Support,2025-01-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV01607,EMP0165,Customer Support,2025-02-24,Sick Leave,1.0,Approved,Medical
+LV01608,EMP0165,Customer Support,2025-03-03,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01609,EMP0165,Customer Support,2025-03-10,Sick Leave,1.0,Approved,Medical
+LV01610,EMP0165,Customer Support,2025-03-12,Sick Leave,1.0,Approved,Medical
+LV01611,EMP0165,Customer Support,2025-04-08,Sick Leave,1.0,Approved,Medical
+LV01612,EMP0165,Customer Support,2025-04-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV01613,EMP0165,Customer Support,2025-05-23,Sick Leave,1.0,Approved,Medical
+LV01614,EMP0165,Customer Support,2025-06-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV01615,EMP0165,Customer Support,2025-08-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV01616,EMP0165,Customer Support,2025-08-22,Sick Leave,1.0,Approved,Medical
+LV01617,EMP0165,Customer Support,2025-09-01,Sick Leave,1.0,Approved,Medical
+LV01618,EMP0165,Customer Support,2025-09-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV01619,EMP0165,Customer Support,2025-11-05,Sick Leave,1.0,Approved,Medical
+LV01620,EMP0165,Customer Support,2025-11-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV01621,EMP0165,Customer Support,2025-12-02,Earned Leave,1.0,Approved,Personal / Vacation
+LV01622,EMP0165,Customer Support,2025-12-05,Sick Leave,1.0,Approved,Medical
+LV01623,EMP0165,Customer Support,2025-12-19,Sick Leave,1.0,Approved,Medical
+LV01624,EMP0165,Customer Support,2025-12-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV01625,EMP0166,Finance,2025-04-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV01626,EMP0166,Finance,2025-07-22,Sick Leave,1.0,Approved,Medical
+LV01627,EMP0166,Finance,2025-08-08,Sick Leave,1.0,Approved,Medical
+LV01628,EMP0166,Finance,2025-08-21,Earned Leave,1.0,Approved,Personal / Vacation
+LV01629,EMP0167,Engineering,2025-01-14,Earned Leave,1.0,Approved,Personal / Vacation
+LV01630,EMP0167,Engineering,2025-05-05,Sick Leave,1.0,Approved,Medical
+LV01631,EMP0167,Engineering,2025-05-12,Sick Leave,1.0,Approved,Medical
+LV01632,EMP0167,Engineering,2025-07-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV01633,EMP0168,Engineering,2025-04-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV01634,EMP0168,Engineering,2025-11-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV01635,EMP0169,Engineering,2025-01-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV01636,EMP0169,Engineering,2025-01-24,Sick Leave,1.0,Approved,Medical
+LV01637,EMP0169,Engineering,2025-03-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV01638,EMP0169,Engineering,2025-07-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV01639,EMP0169,Engineering,2025-09-22,Sick Leave,1.0,Approved,Medical
+LV01640,EMP0170,Operations,2025-05-16,Sick Leave,1.0,Approved,Medical
+LV01641,EMP0171,Operations,2025-01-06,Sick Leave,1.0,Approved,Medical
+LV01642,EMP0171,Operations,2025-02-28,Sick Leave,1.0,Approved,Medical
+LV01643,EMP0171,Operations,2025-09-04,Sick Leave,1.0,Pending,Medical
+LV01644,EMP0171,Operations,2025-10-06,Sick Leave,1.0,Pending,Medical
+LV01645,EMP0171,Operations,2025-11-07,Sick Leave,1.0,Approved,Medical
+LV01646,EMP0171,Operations,2025-11-13,Sick Leave,1.0,Rejected,Medical
+LV01647,EMP0172,Finance,2025-11-11,Sick Leave,1.0,Pending,Medical
+LV01648,EMP0172,Finance,2025-11-21,Earned Leave,1.0,Rejected,Personal / Vacation
+LV01649,EMP0173,Sales,2025-08-05,Sick Leave,1.0,Pending,Medical
+LV01650,EMP0173,Sales,2025-09-01,Earned Leave,1.0,Approved,Personal / Vacation
+LV01651,EMP0173,Sales,2025-09-09,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV01652,EMP0173,Sales,2025-10-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01653,EMP0174,Engineering,2025-03-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV01654,EMP0174,Engineering,2025-03-28,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01655,EMP0174,Engineering,2025-05-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV01656,EMP0174,Engineering,2025-07-11,Sick Leave,1.0,Approved,Medical
+LV01657,EMP0174,Engineering,2025-07-16,Sick Leave,1.0,Approved,Medical
+LV01658,EMP0174,Engineering,2025-08-18,Sick Leave,1.0,Approved,Medical
+LV01659,EMP0174,Engineering,2025-09-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV01660,EMP0174,Engineering,2025-11-03,Earned Leave,1.0,Pending,Personal / Vacation
+LV01661,EMP0175,Engineering,2025-08-06,Sick Leave,1.0,Approved,Medical
+LV01662,EMP0175,Engineering,2025-08-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01663,EMP0175,Engineering,2025-11-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV01664,EMP0175,Engineering,2025-11-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV01665,EMP0175,Engineering,2025-11-19,Earned Leave,1.0,Approved,Personal / Vacation
+LV01666,EMP0176,Finance,2025-02-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV01667,EMP0176,Finance,2025-04-04,Earned Leave,1.0,Approved,Personal / Vacation
+LV01668,EMP0176,Finance,2025-07-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV01669,EMP0176,Finance,2025-09-08,Sick Leave,1.0,Approved,Medical
+LV01670,EMP0176,Finance,2025-09-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV01671,EMP0176,Finance,2025-12-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV01672,EMP0177,Engineering,2025-05-28,Sick Leave,1.0,Approved,Medical
+LV01673,EMP0177,Engineering,2025-12-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV01674,EMP0178,Engineering,2025-10-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV01675,EMP0179,Engineering,2025-01-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV01676,EMP0179,Engineering,2025-03-24,Sick Leave,1.0,Approved,Medical
+LV01677,EMP0179,Engineering,2025-06-13,Casual Leave,1.0,Pending,Personal / Vacation
+LV01678,EMP0179,Engineering,2025-09-03,Sick Leave,1.0,Approved,Medical
+LV01679,EMP0179,Engineering,2025-10-03,Sick Leave,1.0,Approved,Medical
+LV01680,EMP0179,Engineering,2025-11-13,Sick Leave,1.0,Approved,Medical
+LV01681,EMP0180,Engineering,2025-03-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01682,EMP0180,Engineering,2025-03-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV01683,EMP0180,Engineering,2025-04-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV01684,EMP0180,Engineering,2025-05-02,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01685,EMP0180,Engineering,2025-05-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV01686,EMP0180,Engineering,2025-05-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV01687,EMP0180,Engineering,2025-06-09,Sick Leave,1.0,Approved,Medical
+LV01688,EMP0180,Engineering,2025-06-13,Sick Leave,1.0,Approved,Medical
+LV01689,EMP0180,Engineering,2025-07-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV01690,EMP0180,Engineering,2025-07-15,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01691,EMP0180,Engineering,2025-08-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV01692,EMP0180,Engineering,2025-09-30,Sick Leave,1.0,Approved,Medical
+LV01693,EMP0180,Engineering,2025-11-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV01694,EMP0181,Finance,2025-02-19,Sick Leave,1.0,Approved,Medical
+LV01695,EMP0181,Finance,2025-02-27,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01696,EMP0181,Finance,2025-04-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV01697,EMP0181,Finance,2025-05-23,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV01698,EMP0181,Finance,2025-08-07,Sick Leave,1.0,Approved,Medical
+LV01699,EMP0181,Finance,2025-09-04,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01700,EMP0181,Finance,2025-09-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV01701,EMP0181,Finance,2025-11-18,Sick Leave,1.0,Approved,Medical
+LV01702,EMP0182,Sales,2025-02-05,Earned Leave,1.0,Approved,Personal / Vacation
+LV01703,EMP0182,Sales,2025-02-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV01704,EMP0182,Sales,2025-03-21,Unpaid Leave,1.0,Rejected,Personal / Vacation
+LV01705,EMP0182,Sales,2025-03-26,Sick Leave,1.0,Approved,Medical
+LV01706,EMP0182,Sales,2025-05-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV01707,EMP0182,Sales,2025-06-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV01708,EMP0182,Sales,2025-07-31,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01709,EMP0182,Sales,2025-09-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01710,EMP0182,Sales,2025-10-29,Sick Leave,1.0,Approved,Medical
+LV01711,EMP0183,Engineering,2025-04-22,Earned Leave,1.0,Approved,Personal / Vacation
+LV01712,EMP0183,Engineering,2025-05-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV01713,EMP0183,Engineering,2025-08-08,Sick Leave,1.0,Approved,Medical
+LV01714,EMP0183,Engineering,2025-08-29,Casual Leave,1.0,Pending,Personal / Vacation
+LV01715,EMP0183,Engineering,2025-10-29,Sick Leave,1.0,Approved,Medical
+LV01716,EMP0183,Engineering,2025-11-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV01717,EMP0183,Engineering,2025-12-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV01718,EMP0184,HR,2025-02-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV01719,EMP0184,HR,2025-02-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV01720,EMP0184,HR,2025-06-06,Sick Leave,1.0,Approved,Medical
+LV01721,EMP0184,HR,2025-09-23,Sick Leave,1.0,Approved,Medical
+LV01722,EMP0184,HR,2025-12-05,Sick Leave,1.0,Approved,Medical
+LV01723,EMP0185,Operations,2025-06-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01724,EMP0185,Operations,2025-10-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV01725,EMP0186,Engineering,2025-01-02,Sick Leave,1.0,Rejected,Medical
+LV01726,EMP0186,Engineering,2025-01-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV01727,EMP0186,Engineering,2025-03-26,Sick Leave,1.0,Approved,Medical
+LV01728,EMP0186,Engineering,2025-07-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01729,EMP0186,Engineering,2025-11-04,Sick Leave,1.0,Approved,Medical
+LV01730,EMP0187,Operations,2025-01-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV01731,EMP0187,Operations,2025-04-09,Earned Leave,1.0,Approved,Personal / Vacation
+LV01732,EMP0187,Operations,2025-04-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV01733,EMP0187,Operations,2025-05-16,Sick Leave,1.0,Approved,Medical
+LV01734,EMP0187,Operations,2025-06-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV01735,EMP0187,Operations,2025-07-15,Casual Leave,1.0,Approved,Personal / Vacation
+LV01736,EMP0187,Operations,2025-08-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01737,EMP0187,Operations,2025-08-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV01738,EMP0187,Operations,2025-11-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01739,EMP0187,Operations,2025-11-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01740,EMP0188,Customer Support,2025-01-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV01741,EMP0188,Customer Support,2025-01-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV01742,EMP0188,Customer Support,2025-01-31,Sick Leave,1.0,Approved,Medical
+LV01743,EMP0188,Customer Support,2025-02-07,Sick Leave,1.0,Approved,Medical
+LV01744,EMP0188,Customer Support,2025-04-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV01745,EMP0188,Customer Support,2025-04-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV01746,EMP0188,Customer Support,2025-06-02,Sick Leave,1.0,Pending,Medical
+LV01747,EMP0188,Customer Support,2025-06-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01748,EMP0188,Customer Support,2025-07-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV01749,EMP0188,Customer Support,2025-07-15,Sick Leave,1.0,Approved,Medical
+LV01750,EMP0188,Customer Support,2025-07-30,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01751,EMP0188,Customer Support,2025-08-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01752,EMP0188,Customer Support,2025-08-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV01753,EMP0188,Customer Support,2025-08-18,Earned Leave,1.0,Approved,Personal / Vacation
+LV01754,EMP0188,Customer Support,2025-08-22,Sick Leave,1.0,Approved,Medical
+LV01755,EMP0188,Customer Support,2025-09-22,Earned Leave,1.0,Approved,Personal / Vacation
+LV01756,EMP0188,Customer Support,2025-09-26,Sick Leave,1.0,Approved,Medical
+LV01757,EMP0188,Customer Support,2025-10-31,Sick Leave,1.0,Approved,Medical
+LV01758,EMP0188,Customer Support,2025-12-10,Sick Leave,1.0,Approved,Medical
+LV01759,EMP0188,Customer Support,2025-12-17,Sick Leave,1.0,Approved,Medical
+LV01760,EMP0189,Sales,2025-01-24,Sick Leave,1.0,Approved,Medical
+LV01761,EMP0189,Sales,2025-03-21,Sick Leave,1.0,Rejected,Medical
+LV01762,EMP0189,Sales,2025-03-26,Sick Leave,1.0,Approved,Medical
+LV01763,EMP0189,Sales,2025-04-29,Sick Leave,1.0,Pending,Medical
+LV01764,EMP0189,Sales,2025-07-16,Sick Leave,1.0,Approved,Medical
+LV01765,EMP0189,Sales,2025-09-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV01766,EMP0189,Sales,2025-09-22,Sick Leave,1.0,Approved,Medical
+LV01767,EMP0189,Sales,2025-11-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV01768,EMP0189,Sales,2025-12-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV01769,EMP0190,Customer Support,2025-01-23,Earned Leave,1.0,Approved,Personal / Vacation
+LV01770,EMP0190,Customer Support,2025-03-18,Sick Leave,1.0,Approved,Medical
+LV01771,EMP0190,Customer Support,2025-04-15,Earned Leave,1.0,Approved,Personal / Vacation
+LV01772,EMP0190,Customer Support,2025-05-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV01773,EMP0190,Customer Support,2025-07-14,Sick Leave,1.0,Approved,Medical
+LV01774,EMP0190,Customer Support,2025-07-18,Sick Leave,1.0,Approved,Medical
+LV01775,EMP0190,Customer Support,2025-08-11,Sick Leave,1.0,Approved,Medical
+LV01776,EMP0190,Customer Support,2025-08-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV01777,EMP0190,Customer Support,2025-08-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV01778,EMP0190,Customer Support,2025-10-07,Sick Leave,1.0,Approved,Medical
+LV01779,EMP0190,Customer Support,2025-10-22,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01780,EMP0190,Customer Support,2025-12-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV01781,EMP0191,Operations,2025-01-09,Earned Leave,1.0,Approved,Personal / Vacation
+LV01782,EMP0191,Operations,2025-01-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV01783,EMP0191,Operations,2025-02-20,Sick Leave,1.0,Approved,Medical
+LV01784,EMP0191,Operations,2025-02-24,Sick Leave,1.0,Approved,Medical
+LV01785,EMP0191,Operations,2025-02-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV01786,EMP0191,Operations,2025-03-10,Sick Leave,1.0,Approved,Medical
+LV01787,EMP0191,Operations,2025-04-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV01788,EMP0191,Operations,2025-04-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV01789,EMP0191,Operations,2025-05-09,Sick Leave,1.0,Pending,Medical
+LV01790,EMP0191,Operations,2025-05-21,Sick Leave,1.0,Approved,Medical
+LV01791,EMP0191,Operations,2025-05-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV01792,EMP0191,Operations,2025-06-05,Sick Leave,1.0,Approved,Medical
+LV01793,EMP0191,Operations,2025-07-02,Casual Leave,1.0,Approved,Personal / Vacation
+LV01794,EMP0191,Operations,2025-07-15,Earned Leave,1.0,Approved,Personal / Vacation
+LV01795,EMP0191,Operations,2025-07-28,Sick Leave,1.0,Approved,Medical
+LV01796,EMP0191,Operations,2025-07-30,Casual Leave,1.0,Pending,Personal / Vacation
+LV01797,EMP0191,Operations,2025-08-18,Sick Leave,1.0,Approved,Medical
+LV01798,EMP0191,Operations,2025-09-15,Sick Leave,1.0,Pending,Medical
+LV01799,EMP0191,Operations,2025-10-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV01800,EMP0191,Operations,2025-10-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV01801,EMP0191,Operations,2025-10-28,Earned Leave,1.0,Approved,Personal / Vacation
+LV01802,EMP0191,Operations,2025-11-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV01803,EMP0191,Operations,2025-12-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV01804,EMP0191,Operations,2025-12-09,Sick Leave,1.0,Approved,Medical
+LV01805,EMP0191,Operations,2025-12-15,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01806,EMP0192,Engineering,2025-02-05,Earned Leave,1.0,Pending,Personal / Vacation
+LV01807,EMP0192,Engineering,2025-02-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV01808,EMP0192,Engineering,2025-04-21,Earned Leave,1.0,Rejected,Personal / Vacation
+LV01809,EMP0192,Engineering,2025-04-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV01810,EMP0192,Engineering,2025-06-09,Sick Leave,1.0,Approved,Medical
+LV01811,EMP0192,Engineering,2025-08-25,Casual Leave,1.0,Pending,Personal / Vacation
+LV01812,EMP0192,Engineering,2025-09-12,Sick Leave,1.0,Approved,Medical
+LV01813,EMP0192,Engineering,2025-09-19,Sick Leave,1.0,Approved,Medical
+LV01814,EMP0192,Engineering,2025-10-15,Sick Leave,1.0,Approved,Medical
+LV01815,EMP0192,Engineering,2025-11-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01816,EMP0193,Customer Support,2025-01-06,Sick Leave,1.0,Approved,Medical
+LV01817,EMP0193,Customer Support,2025-01-07,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01818,EMP0193,Customer Support,2025-02-20,Earned Leave,1.0,Rejected,Personal / Vacation
+LV01819,EMP0193,Customer Support,2025-03-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01820,EMP0193,Customer Support,2025-03-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV01821,EMP0193,Customer Support,2025-04-28,Sick Leave,1.0,Approved,Medical
+LV01822,EMP0193,Customer Support,2025-05-05,Sick Leave,1.0,Approved,Medical
+LV01823,EMP0193,Customer Support,2025-05-22,Earned Leave,1.0,Rejected,Personal / Vacation
+LV01824,EMP0193,Customer Support,2025-06-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV01825,EMP0193,Customer Support,2025-07-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV01826,EMP0193,Customer Support,2025-08-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV01827,EMP0193,Customer Support,2025-08-22,Earned Leave,1.0,Approved,Personal / Vacation
+LV01828,EMP0193,Customer Support,2025-09-19,Sick Leave,1.0,Pending,Medical
+LV01829,EMP0193,Customer Support,2025-11-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV01830,EMP0193,Customer Support,2025-11-14,Sick Leave,1.0,Approved,Medical
+LV01831,EMP0193,Customer Support,2025-11-20,Sick Leave,1.0,Approved,Medical
+LV01832,EMP0193,Customer Support,2025-12-02,Sick Leave,1.0,Approved,Medical
+LV01833,EMP0194,Finance,2025-03-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV01834,EMP0194,Finance,2025-04-29,Sick Leave,1.0,Pending,Medical
+LV01835,EMP0194,Finance,2025-07-09,Sick Leave,1.0,Rejected,Medical
+LV01836,EMP0194,Finance,2025-07-18,Sick Leave,1.0,Approved,Medical
+LV01837,EMP0194,Finance,2025-08-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01838,EMP0194,Finance,2025-12-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV01839,EMP0195,Engineering,2025-01-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV01840,EMP0195,Engineering,2025-06-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01841,EMP0195,Engineering,2025-10-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01842,EMP0196,Sales,2025-02-03,Sick Leave,1.0,Approved,Medical
+LV01843,EMP0196,Sales,2025-02-14,Sick Leave,1.0,Approved,Medical
+LV01844,EMP0196,Sales,2025-06-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV01845,EMP0196,Sales,2025-08-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV01846,EMP0197,Customer Support,2025-01-08,Sick Leave,1.0,Approved,Medical
+LV01847,EMP0197,Customer Support,2025-02-05,Earned Leave,1.0,Approved,Personal / Vacation
+LV01848,EMP0197,Customer Support,2025-03-04,Casual Leave,1.0,Approved,Personal / Vacation
+LV01849,EMP0197,Customer Support,2025-04-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV01850,EMP0197,Customer Support,2025-05-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV01851,EMP0197,Customer Support,2025-07-15,Sick Leave,1.0,Approved,Medical
+LV01852,EMP0197,Customer Support,2025-07-18,Sick Leave,1.0,Approved,Medical
+LV01853,EMP0197,Customer Support,2025-07-23,Sick Leave,1.0,Approved,Medical
+LV01854,EMP0197,Customer Support,2025-07-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV01855,EMP0197,Customer Support,2025-08-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV01856,EMP0197,Customer Support,2025-09-02,Earned Leave,1.0,Approved,Personal / Vacation
+LV01857,EMP0197,Customer Support,2025-10-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01858,EMP0197,Customer Support,2025-10-22,Sick Leave,1.0,Approved,Medical
+LV01859,EMP0198,Customer Support,2025-01-08,Sick Leave,1.0,Approved,Medical
+LV01860,EMP0198,Customer Support,2025-03-18,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01861,EMP0198,Customer Support,2025-04-17,Sick Leave,1.0,Approved,Medical
+LV01862,EMP0198,Customer Support,2025-05-12,Earned Leave,1.0,Pending,Personal / Vacation
+LV01863,EMP0198,Customer Support,2025-06-02,Sick Leave,1.0,Approved,Medical
+LV01864,EMP0198,Customer Support,2025-10-28,Earned Leave,1.0,Pending,Personal / Vacation
+LV01865,EMP0198,Customer Support,2025-12-22,Casual Leave,1.0,Pending,Personal / Vacation
+LV01866,EMP0198,Customer Support,2025-12-29,Sick Leave,1.0,Approved,Medical
+LV01867,EMP0199,Engineering,2025-01-20,Sick Leave,1.0,Approved,Medical
+LV01868,EMP0199,Engineering,2025-04-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV01869,EMP0199,Engineering,2025-05-28,Sick Leave,1.0,Approved,Medical
+LV01870,EMP0199,Engineering,2025-11-04,Earned Leave,1.0,Approved,Personal / Vacation
+LV01871,EMP0200,Customer Support,2025-01-21,Earned Leave,1.0,Approved,Personal / Vacation
+LV01872,EMP0200,Customer Support,2025-01-29,Casual Leave,1.0,Rejected,Personal / Vacation
+LV01873,EMP0200,Customer Support,2025-03-21,Earned Leave,1.0,Approved,Personal / Vacation
+LV01874,EMP0200,Customer Support,2025-05-07,Sick Leave,1.0,Pending,Medical
+LV01875,EMP0200,Customer Support,2025-08-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV01876,EMP0200,Customer Support,2025-10-30,Sick Leave,1.0,Approved,Medical
+LV01877,EMP0200,Customer Support,2025-11-17,Sick Leave,1.0,Approved,Medical
+LV01878,EMP0200,Customer Support,2025-12-09,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV01879,EMP0201,Operations,2025-10-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV01880,EMP0201,Operations,2025-12-12,Casual Leave,1.0,Pending,Personal / Vacation
+LV01881,EMP0202,Engineering,2025-01-29,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01882,EMP0202,Engineering,2025-03-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV01883,EMP0202,Engineering,2025-03-20,Sick Leave,1.0,Approved,Medical
+LV01884,EMP0202,Engineering,2025-07-07,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01885,EMP0202,Engineering,2025-10-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01886,EMP0202,Engineering,2025-11-21,Sick Leave,1.0,Approved,Medical
+LV01887,EMP0202,Engineering,2025-12-22,Sick Leave,1.0,Approved,Medical
+LV01888,EMP0203,Engineering,2025-09-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV01889,EMP0204,HR,2025-01-17,Sick Leave,1.0,Approved,Medical
+LV01890,EMP0204,HR,2025-04-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV01891,EMP0204,HR,2025-08-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV01892,EMP0204,HR,2025-10-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV01893,EMP0204,HR,2025-11-25,Sick Leave,1.0,Pending,Medical
+LV01894,EMP0204,HR,2025-12-02,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01895,EMP0204,HR,2025-12-31,Sick Leave,1.0,Approved,Medical
+LV01896,EMP0205,Finance,2025-01-16,Earned Leave,1.0,Pending,Personal / Vacation
+LV01897,EMP0205,Finance,2025-03-13,Sick Leave,1.0,Approved,Medical
+LV01898,EMP0205,Finance,2025-07-01,Sick Leave,1.0,Approved,Medical
+LV01899,EMP0205,Finance,2025-08-07,Sick Leave,1.0,Approved,Medical
+LV01900,EMP0205,Finance,2025-10-01,Sick Leave,1.0,Approved,Medical
+LV01901,EMP0205,Finance,2025-10-27,Sick Leave,1.0,Approved,Medical
+LV01902,EMP0205,Finance,2025-11-05,Casual Leave,1.0,Pending,Personal / Vacation
+LV01903,EMP0205,Finance,2025-11-28,Sick Leave,1.0,Approved,Medical
+LV01904,EMP0205,Finance,2025-12-26,Sick Leave,1.0,Approved,Medical
+LV01905,EMP0206,Sales,2025-02-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV01906,EMP0206,Sales,2025-02-18,Casual Leave,1.0,Pending,Personal / Vacation
+LV01907,EMP0206,Sales,2025-04-04,Earned Leave,1.0,Approved,Personal / Vacation
+LV01908,EMP0206,Sales,2025-04-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV01909,EMP0206,Sales,2025-05-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV01910,EMP0206,Sales,2025-05-26,Sick Leave,1.0,Approved,Medical
+LV01911,EMP0206,Sales,2025-06-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV01912,EMP0206,Sales,2025-07-03,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01913,EMP0206,Sales,2025-07-15,Sick Leave,1.0,Approved,Medical
+LV01914,EMP0206,Sales,2025-08-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV01915,EMP0206,Sales,2025-08-21,Earned Leave,1.0,Approved,Personal / Vacation
+LV01916,EMP0206,Sales,2025-09-01,Sick Leave,1.0,Approved,Medical
+LV01917,EMP0206,Sales,2025-10-31,Casual Leave,1.0,Approved,Personal / Vacation
+LV01918,EMP0206,Sales,2025-11-25,Sick Leave,1.0,Approved,Medical
+LV01919,EMP0207,Customer Support,2025-02-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV01920,EMP0207,Customer Support,2025-03-05,Earned Leave,1.0,Approved,Personal / Vacation
+LV01921,EMP0207,Customer Support,2025-05-15,Sick Leave,1.0,Approved,Medical
+LV01922,EMP0207,Customer Support,2025-06-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV01923,EMP0207,Customer Support,2025-07-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV01924,EMP0207,Customer Support,2025-08-20,Sick Leave,1.0,Approved,Medical
+LV01925,EMP0207,Customer Support,2025-10-15,Sick Leave,1.0,Approved,Medical
+LV01926,EMP0207,Customer Support,2025-10-29,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01927,EMP0207,Customer Support,2025-11-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV01928,EMP0207,Customer Support,2025-12-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV01929,EMP0207,Customer Support,2025-12-31,Casual Leave,1.0,Approved,Personal / Vacation
+LV01930,EMP0208,Engineering,2025-02-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV01931,EMP0208,Engineering,2025-03-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV01932,EMP0208,Engineering,2025-05-09,Sick Leave,1.0,Approved,Medical
+LV01933,EMP0208,Engineering,2025-05-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV01934,EMP0208,Engineering,2025-08-18,Sick Leave,1.0,Approved,Medical
+LV01935,EMP0208,Engineering,2025-08-20,Sick Leave,1.0,Approved,Medical
+LV01936,EMP0208,Engineering,2025-10-31,Casual Leave,1.0,Approved,Personal / Vacation
+LV01937,EMP0208,Engineering,2025-11-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV01938,EMP0209,Engineering,2025-01-02,Sick Leave,1.0,Approved,Medical
+LV01939,EMP0209,Engineering,2025-01-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV01940,EMP0209,Engineering,2025-03-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV01941,EMP0209,Engineering,2025-05-09,Casual Leave,1.0,Pending,Personal / Vacation
+LV01942,EMP0209,Engineering,2025-06-27,Sick Leave,1.0,Approved,Medical
+LV01943,EMP0209,Engineering,2025-07-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV01944,EMP0209,Engineering,2025-10-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV01945,EMP0210,Operations,2025-02-19,Sick Leave,1.0,Approved,Medical
+LV01946,EMP0210,Operations,2025-05-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV01947,EMP0210,Operations,2025-06-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV01948,EMP0210,Operations,2025-07-09,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01949,EMP0210,Operations,2025-07-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV01950,EMP0210,Operations,2025-08-11,Sick Leave,1.0,Approved,Medical
+LV01951,EMP0210,Operations,2025-09-09,Casual Leave,1.0,Approved,Personal / Vacation
+LV01952,EMP0210,Operations,2025-09-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV01953,EMP0210,Operations,2025-12-09,Sick Leave,1.0,Approved,Medical
+LV01954,EMP0210,Operations,2025-12-22,Sick Leave,1.0,Approved,Medical
+LV01955,EMP0211,Operations,2025-01-14,Sick Leave,1.0,Approved,Medical
+LV01956,EMP0211,Operations,2025-02-25,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01957,EMP0211,Operations,2025-03-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV01958,EMP0211,Operations,2025-05-26,Sick Leave,1.0,Approved,Medical
+LV01959,EMP0211,Operations,2025-05-27,Sick Leave,1.0,Rejected,Medical
+LV01960,EMP0211,Operations,2025-06-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV01961,EMP0211,Operations,2025-07-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV01962,EMP0211,Operations,2025-08-26,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01963,EMP0211,Operations,2025-09-01,Earned Leave,1.0,Approved,Personal / Vacation
+LV01964,EMP0211,Operations,2025-09-19,Sick Leave,1.0,Approved,Medical
+LV01965,EMP0211,Operations,2025-09-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV01966,EMP0211,Operations,2025-10-01,Earned Leave,1.0,Approved,Personal / Vacation
+LV01967,EMP0211,Operations,2025-10-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV01968,EMP0211,Operations,2025-11-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV01969,EMP0211,Operations,2025-12-08,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01970,EMP0211,Operations,2025-12-19,Sick Leave,1.0,Approved,Medical
+LV01971,EMP0212,Sales,2025-02-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV01972,EMP0212,Sales,2025-03-13,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01973,EMP0212,Sales,2025-03-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV01974,EMP0212,Sales,2025-04-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV01975,EMP0212,Sales,2025-05-05,Earned Leave,1.0,Approved,Personal / Vacation
+LV01976,EMP0212,Sales,2025-05-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV01977,EMP0212,Sales,2025-06-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV01978,EMP0212,Sales,2025-08-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV01979,EMP0212,Sales,2025-09-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV01980,EMP0212,Sales,2025-10-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV01981,EMP0212,Sales,2025-10-31,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01982,EMP0212,Sales,2025-11-17,Sick Leave,1.0,Approved,Medical
+LV01983,EMP0212,Sales,2025-11-19,Sick Leave,1.0,Approved,Medical
+LV01984,EMP0212,Sales,2025-11-27,Sick Leave,1.0,Approved,Medical
+LV01985,EMP0212,Sales,2025-12-12,Sick Leave,1.0,Approved,Medical
+LV01986,EMP0212,Sales,2025-12-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV01987,EMP0213,Engineering,2025-03-18,Unpaid Leave,1.0,Rejected,Personal / Vacation
+LV01988,EMP0213,Engineering,2025-06-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV01989,EMP0213,Engineering,2025-08-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV01990,EMP0213,Engineering,2025-10-03,Sick Leave,1.0,Pending,Medical
+LV01991,EMP0214,Finance,2025-01-02,Sick Leave,1.0,Approved,Medical
+LV01992,EMP0214,Finance,2025-01-20,Sick Leave,1.0,Approved,Medical
+LV01993,EMP0214,Finance,2025-03-24,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV01994,EMP0214,Finance,2025-05-14,Sick Leave,1.0,Approved,Medical
+LV01995,EMP0214,Finance,2025-05-23,Sick Leave,1.0,Approved,Medical
+LV01996,EMP0214,Finance,2025-06-03,Sick Leave,1.0,Approved,Medical
+LV01997,EMP0214,Finance,2025-06-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV01998,EMP0214,Finance,2025-06-20,Sick Leave,1.0,Approved,Medical
+LV01999,EMP0215,Customer Support,2025-02-14,Casual Leave,1.0,Approved,Personal / Vacation
+LV02000,EMP0215,Customer Support,2025-03-28,Earned Leave,1.0,Approved,Personal / Vacation
+LV02001,EMP0215,Customer Support,2025-04-14,Sick Leave,1.0,Approved,Medical
+LV02002,EMP0215,Customer Support,2025-07-14,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02003,EMP0215,Customer Support,2025-10-14,Sick Leave,1.0,Approved,Medical
+LV02004,EMP0215,Customer Support,2025-10-28,Sick Leave,1.0,Approved,Medical
+LV02005,EMP0215,Customer Support,2025-10-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV02006,EMP0216,Engineering,2025-01-06,Earned Leave,1.0,Pending,Personal / Vacation
+LV02007,EMP0216,Engineering,2025-07-04,Earned Leave,1.0,Approved,Personal / Vacation
+LV02008,EMP0216,Engineering,2025-07-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV02009,EMP0216,Engineering,2025-07-31,Casual Leave,1.0,Approved,Personal / Vacation
+LV02010,EMP0216,Engineering,2025-08-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV02011,EMP0216,Engineering,2025-11-18,Sick Leave,1.0,Approved,Medical
+LV02012,EMP0216,Engineering,2025-12-10,Sick Leave,1.0,Approved,Medical
+LV02013,EMP0216,Engineering,2025-12-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV02014,EMP0217,Engineering,2025-03-17,Sick Leave,1.0,Approved,Medical
+LV02015,EMP0217,Engineering,2025-12-10,Sick Leave,1.0,Approved,Medical
+LV02016,EMP0218,Engineering,2025-05-19,Sick Leave,1.0,Approved,Medical
+LV02017,EMP0218,Engineering,2025-11-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV02018,EMP0219,Sales,2025-02-21,Sick Leave,1.0,Approved,Medical
+LV02019,EMP0219,Sales,2025-03-06,Sick Leave,1.0,Approved,Medical
+LV02020,EMP0219,Sales,2025-04-16,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV02021,EMP0219,Sales,2025-05-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV02022,EMP0219,Sales,2025-08-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV02023,EMP0219,Sales,2025-08-08,Sick Leave,1.0,Approved,Medical
+LV02024,EMP0219,Sales,2025-10-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV02025,EMP0219,Sales,2025-10-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV02026,EMP0219,Sales,2025-12-30,Sick Leave,1.0,Approved,Medical
+LV02027,EMP0220,Engineering,2025-01-10,Sick Leave,1.0,Approved,Medical
+LV02028,EMP0220,Engineering,2025-02-28,Sick Leave,1.0,Approved,Medical
+LV02029,EMP0220,Engineering,2025-07-17,Sick Leave,1.0,Approved,Medical
+LV02030,EMP0220,Engineering,2025-08-05,Earned Leave,1.0,Approved,Personal / Vacation
+LV02031,EMP0220,Engineering,2025-09-04,Casual Leave,1.0,Rejected,Personal / Vacation
+LV02032,EMP0220,Engineering,2025-11-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV02033,EMP0220,Engineering,2025-11-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV02034,EMP0221,Sales,2025-05-30,Sick Leave,1.0,Approved,Medical
+LV02035,EMP0221,Sales,2025-06-19,Sick Leave,1.0,Approved,Medical
+LV02036,EMP0221,Sales,2025-06-30,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02037,EMP0221,Sales,2025-07-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV02038,EMP0221,Sales,2025-08-22,Sick Leave,1.0,Approved,Medical
+LV02039,EMP0221,Sales,2025-08-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV02040,EMP0221,Sales,2025-09-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV02041,EMP0221,Sales,2025-09-15,Sick Leave,1.0,Approved,Medical
+LV02042,EMP0221,Sales,2025-12-01,Earned Leave,1.0,Approved,Personal / Vacation
+LV02043,EMP0221,Sales,2025-12-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV02044,EMP0222,Engineering,2025-01-27,Sick Leave,1.0,Approved,Medical
+LV02045,EMP0222,Engineering,2025-03-24,Sick Leave,1.0,Approved,Medical
+LV02046,EMP0222,Engineering,2025-04-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV02047,EMP0222,Engineering,2025-04-29,Sick Leave,1.0,Approved,Medical
+LV02048,EMP0222,Engineering,2025-05-27,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02049,EMP0222,Engineering,2025-06-16,Casual Leave,1.0,Pending,Personal / Vacation
+LV02050,EMP0222,Engineering,2025-10-16,Casual Leave,1.0,Approved,Personal / Vacation
+LV02051,EMP0222,Engineering,2025-11-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV02052,EMP0223,Sales,2025-01-15,Earned Leave,1.0,Approved,Personal / Vacation
+LV02053,EMP0223,Sales,2025-01-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV02054,EMP0223,Sales,2025-03-06,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02055,EMP0223,Sales,2025-04-07,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV02056,EMP0223,Sales,2025-04-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV02057,EMP0223,Sales,2025-04-28,Sick Leave,1.0,Approved,Medical
+LV02058,EMP0223,Sales,2025-05-20,Earned Leave,1.0,Approved,Personal / Vacation
+LV02059,EMP0223,Sales,2025-06-18,Earned Leave,1.0,Approved,Personal / Vacation
+LV02060,EMP0223,Sales,2025-08-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV02061,EMP0223,Sales,2025-08-28,Earned Leave,1.0,Approved,Personal / Vacation
+LV02062,EMP0223,Sales,2025-09-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV02063,EMP0223,Sales,2025-11-28,Sick Leave,1.0,Approved,Medical
+LV02064,EMP0223,Sales,2025-12-05,Sick Leave,1.0,Pending,Medical
+LV02065,EMP0223,Sales,2025-12-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV02066,EMP0224,Operations,2025-03-13,Sick Leave,1.0,Approved,Medical
+LV02067,EMP0224,Operations,2025-04-23,Sick Leave,1.0,Approved,Medical
+LV02068,EMP0224,Operations,2025-08-22,Casual Leave,1.0,Approved,Personal / Vacation
+LV02069,EMP0224,Operations,2025-10-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV02070,EMP0224,Operations,2025-11-13,Sick Leave,1.0,Approved,Medical
+LV02071,EMP0224,Operations,2025-12-30,Sick Leave,1.0,Approved,Medical
+LV02072,EMP0225,Finance,2025-03-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV02073,EMP0225,Finance,2025-03-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV02074,EMP0225,Finance,2025-08-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV02075,EMP0225,Finance,2025-11-14,Sick Leave,1.0,Approved,Medical
+LV02076,EMP0226,Finance,2025-04-01,Earned Leave,1.0,Pending,Personal / Vacation
+LV02077,EMP0226,Finance,2025-08-28,Earned Leave,1.0,Approved,Personal / Vacation
+LV02078,EMP0226,Finance,2025-09-01,Sick Leave,1.0,Approved,Medical
+LV02079,EMP0226,Finance,2025-09-03,Casual Leave,1.0,Pending,Personal / Vacation
+LV02080,EMP0227,HR,2025-04-14,Sick Leave,1.0,Approved,Medical
+LV02081,EMP0227,HR,2025-07-16,Sick Leave,1.0,Approved,Medical
+LV02082,EMP0227,HR,2025-09-08,Sick Leave,1.0,Approved,Medical
+LV02083,EMP0227,HR,2025-11-17,Earned Leave,1.0,Pending,Personal / Vacation
+LV02084,EMP0227,HR,2025-12-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV02085,EMP0227,HR,2025-12-18,Sick Leave,1.0,Rejected,Medical
+LV02086,EMP0228,Engineering,2025-03-12,Sick Leave,1.0,Approved,Medical
+LV02087,EMP0228,Engineering,2025-03-26,Sick Leave,1.0,Approved,Medical
+LV02088,EMP0228,Engineering,2025-05-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV02089,EMP0228,Engineering,2025-05-23,Sick Leave,1.0,Approved,Medical
+LV02090,EMP0228,Engineering,2025-06-17,Sick Leave,1.0,Approved,Medical
+LV02091,EMP0228,Engineering,2025-08-25,Casual Leave,1.0,Approved,Personal / Vacation
+LV02092,EMP0228,Engineering,2025-09-16,Earned Leave,1.0,Approved,Personal / Vacation
+LV02093,EMP0228,Engineering,2025-12-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV02094,EMP0229,Sales,2025-02-03,Sick Leave,1.0,Approved,Medical
+LV02095,EMP0229,Sales,2025-02-06,Sick Leave,1.0,Approved,Medical
+LV02096,EMP0229,Sales,2025-02-21,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV02097,EMP0229,Sales,2025-06-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV02098,EMP0229,Sales,2025-06-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV02099,EMP0229,Sales,2025-09-23,Earned Leave,1.0,Approved,Personal / Vacation
+LV02100,EMP0229,Sales,2025-11-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV02101,EMP0229,Sales,2025-11-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV02102,EMP0229,Sales,2025-11-28,Sick Leave,1.0,Approved,Medical
+LV02103,EMP0230,Customer Support,2025-02-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV02104,EMP0230,Customer Support,2025-02-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV02105,EMP0230,Customer Support,2025-03-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV02106,EMP0230,Customer Support,2025-03-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV02107,EMP0230,Customer Support,2025-03-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV02108,EMP0230,Customer Support,2025-03-21,Casual Leave,1.0,Pending,Personal / Vacation
+LV02109,EMP0230,Customer Support,2025-03-24,Earned Leave,1.0,Pending,Personal / Vacation
+LV02110,EMP0230,Customer Support,2025-04-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV02111,EMP0230,Customer Support,2025-04-07,Sick Leave,1.0,Rejected,Medical
+LV02112,EMP0230,Customer Support,2025-05-27,Casual Leave,1.0,Rejected,Personal / Vacation
+LV02113,EMP0230,Customer Support,2025-06-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV02114,EMP0230,Customer Support,2025-07-28,Casual Leave,1.0,Approved,Personal / Vacation
+LV02115,EMP0230,Customer Support,2025-08-14,Sick Leave,1.0,Approved,Medical
+LV02116,EMP0230,Customer Support,2025-08-19,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV02117,EMP0230,Customer Support,2025-08-21,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02118,EMP0230,Customer Support,2025-09-08,Casual Leave,1.0,Approved,Personal / Vacation
+LV02119,EMP0230,Customer Support,2025-09-16,Sick Leave,1.0,Approved,Medical
+LV02120,EMP0230,Customer Support,2025-09-18,Sick Leave,1.0,Approved,Medical
+LV02121,EMP0230,Customer Support,2025-12-02,Earned Leave,1.0,Approved,Personal / Vacation
+LV02122,EMP0230,Customer Support,2025-12-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV02123,EMP0231,Customer Support,2025-04-21,Sick Leave,1.0,Approved,Medical
+LV02124,EMP0231,Customer Support,2025-07-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV02125,EMP0231,Customer Support,2025-07-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV02126,EMP0231,Customer Support,2025-08-01,Earned Leave,1.0,Approved,Personal / Vacation
+LV02127,EMP0231,Customer Support,2025-08-11,Earned Leave,1.0,Approved,Personal / Vacation
+LV02128,EMP0231,Customer Support,2025-09-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV02129,EMP0231,Customer Support,2025-09-04,Earned Leave,1.0,Approved,Personal / Vacation
+LV02130,EMP0231,Customer Support,2025-09-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV02131,EMP0231,Customer Support,2025-11-13,Casual Leave,1.0,Approved,Personal / Vacation
+LV02132,EMP0231,Customer Support,2025-11-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV02133,EMP0231,Customer Support,2025-12-29,Sick Leave,1.0,Pending,Medical
+LV02134,EMP0232,Engineering,2025-02-24,Sick Leave,1.0,Approved,Medical
+LV02135,EMP0232,Engineering,2025-06-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV02136,EMP0232,Engineering,2025-06-26,Sick Leave,1.0,Approved,Medical
+LV02137,EMP0232,Engineering,2025-07-21,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02138,EMP0232,Engineering,2025-08-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV02139,EMP0232,Engineering,2025-09-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV02140,EMP0232,Engineering,2025-10-31,Sick Leave,1.0,Pending,Medical
+LV02141,EMP0232,Engineering,2025-11-03,Earned Leave,1.0,Pending,Personal / Vacation
+LV02142,EMP0232,Engineering,2025-11-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV02143,EMP0233,Finance,2025-03-12,Sick Leave,1.0,Approved,Medical
+LV02144,EMP0233,Finance,2025-12-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV02145,EMP0234,Sales,2025-01-24,Sick Leave,1.0,Approved,Medical
+LV02146,EMP0234,Sales,2025-02-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV02147,EMP0234,Sales,2025-02-27,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV02148,EMP0234,Sales,2025-04-07,Sick Leave,1.0,Approved,Medical
+LV02149,EMP0234,Sales,2025-05-26,Sick Leave,1.0,Approved,Medical
+LV02150,EMP0234,Sales,2025-06-04,Sick Leave,1.0,Approved,Medical
+LV02151,EMP0234,Sales,2025-06-16,Sick Leave,1.0,Rejected,Medical
+LV02152,EMP0234,Sales,2025-06-19,Sick Leave,1.0,Approved,Medical
+LV02153,EMP0234,Sales,2025-07-01,Earned Leave,1.0,Approved,Personal / Vacation
+LV02154,EMP0234,Sales,2025-07-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV02155,EMP0234,Sales,2025-08-11,Sick Leave,1.0,Approved,Medical
+LV02156,EMP0234,Sales,2025-08-22,Earned Leave,1.0,Approved,Personal / Vacation
+LV02157,EMP0234,Sales,2025-08-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV02158,EMP0234,Sales,2025-09-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV02159,EMP0234,Sales,2025-09-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV02160,EMP0234,Sales,2025-10-03,Sick Leave,1.0,Approved,Medical
+LV02161,EMP0234,Sales,2025-12-08,Sick Leave,1.0,Approved,Medical
+LV02162,EMP0235,Operations,2025-01-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV02163,EMP0235,Operations,2025-03-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV02164,EMP0235,Operations,2025-03-21,Sick Leave,1.0,Approved,Medical
+LV02165,EMP0235,Operations,2025-03-27,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02166,EMP0235,Operations,2025-04-30,Casual Leave,1.0,Approved,Personal / Vacation
+LV02167,EMP0235,Operations,2025-05-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV02168,EMP0235,Operations,2025-06-06,Sick Leave,1.0,Approved,Medical
+LV02169,EMP0235,Operations,2025-07-10,Sick Leave,1.0,Rejected,Medical
+LV02170,EMP0235,Operations,2025-07-11,Casual Leave,1.0,Approved,Personal / Vacation
+LV02171,EMP0235,Operations,2025-08-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV02172,EMP0235,Operations,2025-09-08,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02173,EMP0235,Operations,2025-09-18,Sick Leave,1.0,Approved,Medical
+LV02174,EMP0236,Engineering,2025-03-03,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02175,EMP0236,Engineering,2025-06-18,Sick Leave,1.0,Approved,Medical
+LV02176,EMP0236,Engineering,2025-09-18,Earned Leave,1.0,Approved,Personal / Vacation
+LV02177,EMP0236,Engineering,2025-09-29,Sick Leave,1.0,Approved,Medical
+LV02178,EMP0237,Sales,2025-02-03,Earned Leave,1.0,Approved,Personal / Vacation
+LV02179,EMP0237,Sales,2025-03-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV02180,EMP0237,Sales,2025-04-16,Sick Leave,1.0,Approved,Medical
+LV02181,EMP0237,Sales,2025-04-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV02182,EMP0237,Sales,2025-06-16,Sick Leave,1.0,Approved,Medical
+LV02183,EMP0237,Sales,2025-06-25,Earned Leave,1.0,Approved,Personal / Vacation
+LV02184,EMP0237,Sales,2025-07-07,Sick Leave,1.0,Approved,Medical
+LV02185,EMP0237,Sales,2025-08-08,Sick Leave,1.0,Approved,Medical
+LV02186,EMP0237,Sales,2025-08-20,Sick Leave,1.0,Approved,Medical
+LV02187,EMP0237,Sales,2025-08-26,Casual Leave,1.0,Approved,Personal / Vacation
+LV02188,EMP0237,Sales,2025-09-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV02189,EMP0237,Sales,2025-11-27,Casual Leave,1.0,Approved,Personal / Vacation
+LV02190,EMP0238,Finance,2025-02-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV02191,EMP0238,Finance,2025-02-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV02192,EMP0238,Finance,2025-03-10,Sick Leave,1.0,Pending,Medical
+LV02193,EMP0238,Finance,2025-04-30,Sick Leave,1.0,Approved,Medical
+LV02194,EMP0238,Finance,2025-05-07,Sick Leave,1.0,Approved,Medical
+LV02195,EMP0238,Finance,2025-05-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV02196,EMP0238,Finance,2025-06-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV02197,EMP0238,Finance,2025-07-29,Casual Leave,1.0,Approved,Personal / Vacation
+LV02198,EMP0238,Finance,2025-08-07,Sick Leave,1.0,Approved,Medical
+LV02199,EMP0238,Finance,2025-08-29,Sick Leave,1.0,Approved,Medical
+LV02200,EMP0238,Finance,2025-09-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV02201,EMP0238,Finance,2025-10-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV02202,EMP0238,Finance,2025-11-07,Sick Leave,1.0,Approved,Medical
+LV02203,EMP0239,Engineering,2025-02-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV02204,EMP0239,Engineering,2025-03-11,Earned Leave,1.0,Pending,Personal / Vacation
+LV02205,EMP0239,Engineering,2025-05-02,Sick Leave,1.0,Approved,Medical
+LV02206,EMP0239,Engineering,2025-05-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV02207,EMP0239,Engineering,2025-06-02,Casual Leave,1.0,Approved,Personal / Vacation
+LV02208,EMP0239,Engineering,2025-06-30,Sick Leave,1.0,Approved,Medical
+LV02209,EMP0239,Engineering,2025-10-31,Earned Leave,1.0,Approved,Personal / Vacation
+LV02210,EMP0239,Engineering,2025-12-03,Casual Leave,1.0,Rejected,Personal / Vacation
+LV02211,EMP0240,Engineering,2025-02-21,Earned Leave,1.0,Approved,Personal / Vacation
+LV02212,EMP0240,Engineering,2025-07-04,Earned Leave,1.0,Approved,Personal / Vacation
+LV02213,EMP0240,Engineering,2025-10-01,Casual Leave,1.0,Approved,Personal / Vacation
+LV02214,EMP0240,Engineering,2025-11-18,Earned Leave,1.0,Approved,Personal / Vacation
+LV02215,EMP0240,Engineering,2025-11-19,Sick Leave,1.0,Pending,Medical
+LV02216,EMP0240,Engineering,2025-12-29,Sick Leave,1.0,Approved,Medical
+LV02217,EMP0241,Sales,2025-01-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV02218,EMP0241,Sales,2025-01-24,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02219,EMP0241,Sales,2025-02-20,Casual Leave,1.0,Approved,Personal / Vacation
+LV02220,EMP0241,Sales,2025-03-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV02221,EMP0241,Sales,2025-03-07,Casual Leave,1.0,Approved,Personal / Vacation
+LV02222,EMP0241,Sales,2025-03-10,Earned Leave,1.0,Approved,Personal / Vacation
+LV02223,EMP0241,Sales,2025-03-24,Sick Leave,1.0,Approved,Medical
+LV02224,EMP0241,Sales,2025-04-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV02225,EMP0241,Sales,2025-05-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV02226,EMP0241,Sales,2025-05-27,Sick Leave,1.0,Approved,Medical
+LV02227,EMP0241,Sales,2025-06-19,Earned Leave,1.0,Approved,Personal / Vacation
+LV02228,EMP0241,Sales,2025-07-10,Casual Leave,1.0,Approved,Personal / Vacation
+LV02229,EMP0241,Sales,2025-07-17,Casual Leave,1.0,Approved,Personal / Vacation
+LV02230,EMP0241,Sales,2025-07-25,Sick Leave,1.0,Approved,Medical
+LV02231,EMP0241,Sales,2025-08-12,Sick Leave,1.0,Approved,Medical
+LV02232,EMP0241,Sales,2025-08-18,Earned Leave,1.0,Approved,Personal / Vacation
+LV02233,EMP0241,Sales,2025-08-20,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02234,EMP0241,Sales,2025-09-17,Sick Leave,1.0,Approved,Medical
+LV02235,EMP0241,Sales,2025-10-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV02236,EMP0241,Sales,2025-10-13,Sick Leave,1.0,Approved,Medical
+LV02237,EMP0241,Sales,2025-10-22,Sick Leave,1.0,Approved,Medical
+LV02238,EMP0241,Sales,2025-10-27,Earned Leave,1.0,Approved,Personal / Vacation
+LV02239,EMP0241,Sales,2025-11-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV02240,EMP0241,Sales,2025-12-05,Sick Leave,1.0,Approved,Medical
+LV02241,EMP0241,Sales,2025-12-15,Casual Leave,1.0,Rejected,Personal / Vacation
+LV02242,EMP0241,Sales,2025-12-29,Unpaid Leave,1.0,Pending,Personal / Vacation
+LV02243,EMP0242,Finance,2025-02-07,Earned Leave,1.0,Approved,Personal / Vacation
+LV02244,EMP0242,Finance,2025-02-24,Sick Leave,1.0,Approved,Medical
+LV02245,EMP0242,Finance,2025-07-08,Earned Leave,1.0,Pending,Personal / Vacation
+LV02246,EMP0242,Finance,2025-10-17,Sick Leave,1.0,Approved,Medical
+LV02247,EMP0242,Finance,2025-11-10,Casual Leave,1.0,Rejected,Personal / Vacation
+LV02248,EMP0242,Finance,2025-12-09,Sick Leave,1.0,Approved,Medical
+LV02249,EMP0243,Operations,2025-01-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV02250,EMP0243,Operations,2025-03-21,Casual Leave,1.0,Approved,Personal / Vacation
+LV02251,EMP0243,Operations,2025-06-06,Earned Leave,1.0,Approved,Personal / Vacation
+LV02252,EMP0243,Operations,2025-09-02,Casual Leave,1.0,Pending,Personal / Vacation
+LV02253,EMP0243,Operations,2025-09-30,Sick Leave,1.0,Approved,Medical
+LV02254,EMP0244,HR,2025-02-20,Sick Leave,1.0,Approved,Medical
+LV02255,EMP0244,HR,2025-02-24,Earned Leave,1.0,Approved,Personal / Vacation
+LV02256,EMP0244,HR,2025-09-19,Sick Leave,1.0,Pending,Medical
+LV02257,EMP0244,HR,2025-11-05,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV02258,EMP0245,Engineering,2025-02-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV02259,EMP0245,Engineering,2025-03-06,Casual Leave,1.0,Approved,Personal / Vacation
+LV02260,EMP0245,Engineering,2025-04-11,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02261,EMP0245,Engineering,2025-05-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV02262,EMP0245,Engineering,2025-06-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV02263,EMP0245,Engineering,2025-07-09,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV02264,EMP0245,Engineering,2025-07-21,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02265,EMP0245,Engineering,2025-08-04,Sick Leave,1.0,Approved,Medical
+LV02266,EMP0245,Engineering,2025-08-18,Casual Leave,1.0,Approved,Personal / Vacation
+LV02267,EMP0245,Engineering,2025-09-08,Casual Leave,1.0,Pending,Personal / Vacation
+LV02268,EMP0245,Engineering,2025-09-11,Sick Leave,1.0,Approved,Medical
+LV02269,EMP0245,Engineering,2025-11-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV02270,EMP0245,Engineering,2025-11-20,Earned Leave,1.0,Rejected,Personal / Vacation
+LV02271,EMP0245,Engineering,2025-12-29,Casual Leave,1.0,Rejected,Personal / Vacation
+LV02272,EMP0246,Finance,2025-03-04,Sick Leave,1.0,Approved,Medical
+LV02273,EMP0246,Finance,2025-03-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV02274,EMP0246,Finance,2025-05-20,Sick Leave,1.0,Approved,Medical
+LV02275,EMP0246,Finance,2025-07-01,Earned Leave,1.0,Approved,Personal / Vacation
+LV02276,EMP0246,Finance,2025-07-22,Casual Leave,1.0,Pending,Personal / Vacation
+LV02277,EMP0246,Finance,2025-08-08,Sick Leave,1.0,Approved,Medical
+LV02278,EMP0246,Finance,2025-11-05,Sick Leave,1.0,Approved,Medical
+LV02279,EMP0246,Finance,2025-12-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV02280,EMP0246,Finance,2025-12-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV02281,EMP0247,Customer Support,2025-02-03,Casual Leave,1.0,Approved,Personal / Vacation
+LV02282,EMP0247,Customer Support,2025-05-07,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV02283,EMP0247,Customer Support,2025-07-01,Sick Leave,1.0,Approved,Medical
+LV02284,EMP0247,Customer Support,2025-07-23,Casual Leave,1.0,Approved,Personal / Vacation
+LV02285,EMP0247,Customer Support,2025-08-07,Sick Leave,1.0,Approved,Medical
+LV02286,EMP0247,Customer Support,2025-08-13,Sick Leave,1.0,Approved,Medical
+LV02287,EMP0247,Customer Support,2025-11-04,Sick Leave,1.0,Approved,Medical
+LV02288,EMP0247,Customer Support,2025-11-05,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV02289,EMP0247,Customer Support,2025-11-07,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV02290,EMP0247,Customer Support,2025-12-12,Earned Leave,1.0,Approved,Personal / Vacation
+LV02291,EMP0248,HR,2025-09-25,Sick Leave,1.0,Approved,Medical
+LV02292,EMP0248,HR,2025-11-07,Sick Leave,1.0,Approved,Medical
+LV02293,EMP0249,Sales,2025-03-26,Earned Leave,1.0,Approved,Personal / Vacation
+LV02294,EMP0249,Sales,2025-03-27,Sick Leave,1.0,Approved,Medical
+LV02295,EMP0249,Sales,2025-05-12,Casual Leave,1.0,Approved,Personal / Vacation
+LV02296,EMP0249,Sales,2025-05-29,Earned Leave,1.0,Approved,Personal / Vacation
+LV02297,EMP0249,Sales,2025-06-19,Casual Leave,1.0,Approved,Personal / Vacation
+LV02298,EMP0249,Sales,2025-07-09,Unpaid Leave,1.0,Approved,Personal / Vacation
+LV02299,EMP0249,Sales,2025-07-11,Sick Leave,1.0,Approved,Medical
+LV02300,EMP0249,Sales,2025-07-24,Casual Leave,1.0,Approved,Personal / Vacation
+LV02301,EMP0249,Sales,2025-08-08,Earned Leave,1.0,Approved,Personal / Vacation
+LV02302,EMP0249,Sales,2025-08-19,Sick Leave,1.0,Approved,Medical
+LV02303,EMP0249,Sales,2025-09-05,Casual Leave,1.0,Approved,Personal / Vacation
+LV02304,EMP0249,Sales,2025-09-17,Earned Leave,1.0,Approved,Personal / Vacation
+LV02305,EMP0249,Sales,2025-09-30,Earned Leave,1.0,Approved,Personal / Vacation
+LV02306,EMP0249,Sales,2025-10-10,Sick Leave,1.0,Approved,Medical
+LV02307,EMP0249,Sales,2025-11-28,Sick Leave,1.0,Approved,Medical
+LV02308,EMP0249,Sales,2025-12-01,Sick Leave,1.0,Approved,Medical
+LV02309,EMP0249,Sales,2025-12-02,Casual Leave,1.0,Approved,Personal / Vacation
